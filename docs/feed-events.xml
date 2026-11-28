@@ -6,7 +6,7 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 07:56:46 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 17:36:44 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>[09 Dec] Agentic debugging best practices</title>
@@ -25,15 +25,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 04 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Coho, Στρ. Ναπολέοντος Ζέρβα 10, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Φίδες και φίδοι καλησπέρα, Αφού δε σας τα πρόφτασε ο Παναγιώτης με το άπειρο κουτσομπολιό του, αναγκαστικά θα ακούσετε τα χαρμόσυνα νέα από μένα. Έρχεται λοιπόν μια μεγάλη στιγμή στη ζωή κάθε άντρα, που φτιάχνει κάτι μεγαλύτερο από τον εαυτό του, κάτι που θα μείνει εδώ για πολύ καιρό αφού αυτός φύγει, κάτι που θα σημαδεύει το πέρασμά του από αυτή τη γη. Όπως και για τους υπόλοιπους, έτσι και για μένα έφτασε αυτή η στιγμή: Έφτιαξα **ένα ρολόι τοίχου που δεν κρατάει σωστή ώρα**. Πολλοί το έχουν φτιάξει κατά λάθος, αλλά λίγοι το έχουν φτιάξει επίτηδες. Είναι ένα ρολόι που χτυπάει τα δευτερόλεπτα τυχαία (τα λεπτά είναι πάντα σωστά όμως), και είναι το πιο σπαστικό πράγμα που υπάρχει, γιατί δεν το…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[28 Nov] Agentic Data Lab: Building Intelligent Data &amp; RAG Systems with Gemini</title>
-<link>https://www.meetup.com/gdg-essex/events/317313476/</link>
-<guid isPermaLink="false">url:https://meetup.com/gdg-essex/events/317313476</guid>
-<pubDate>Sat, 28 Nov 2026 07:56:46 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 28 November 2026, 16:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join GDG Essex for an immersive technical learning experience exploring the next generation of agentic AI, intelligent data workflows, and production-ready Retrieval-Augmented Generation (RAG) applications powered by Google Gemini and Google Cloud. Whether you're a developer, AI engineer, data professional, or technology enthusiast, this session covers practical approaches to building intelligent, secure, and reliable AI applications. Session Breakdown 2:30 PM – 2:40 PM | Welcome &amp;amp; Opening Remarks 2:40 PM – 3:40 PM | Session 1 : Building Production RAG Systems with Gemini on Google Cloud's Agent Platform Focus: Transitioning from prototypes to reliable, scalable RAG applications. Learn about…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[14 Dec] Eighth Online Func Prog Sweden 2026</title>
@@ -61,15 +52,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 10 December 2026, 18:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; SuiHub Athens, Agiou Markou 22, Athina 105 60, Greece, Athina, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Celebrating 2 Years of QA Community &amp;amp; Quality Engineering The world of software quality is evolving faster than ever. AI is reshaping how we build, test, and deliver software, while engineering teams face growing challenges around governance, accountability, and knowing where quality efforts make the biggest difference. **BrowserStack QA Meetup in Athens** has been bringing the community together to share ideas, learn from one another, and grow. Join us as we explore the role of AI in modern software delivery and how quality can become a driving force behind better engineering and business decisions. ## *🎤 Sessions* **1\. Bring Order to Chaos: From AI Licences to Governed Agentic Delivery** …&lt;/p&gt;</description>
-</item>
-<item>
-<title>[18 Dec] Workplace Ninjas User Grop Finland -etätapahtuma #22</title>
-<link>https://www.meetup.com/wpninjasfi/events/317193524/</link>
-<guid isPermaLink="false">url:https://meetup.com/wpninjasfi/events/317193524</guid>
-<pubDate>Fri, 27 Nov 2026 12:36:08 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 09:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Moikka ninjaseni! Tässä joulukuun tapahtuman agenda. **🕘 Ohjelma** * 9.00–9.10 Tervetuloa ja ajankohtaiset WPNinjasFI-asiat * 9.10–10.00 Windows Resiliency: Is Your WinRE Healthy?, Martin Himken * 10.00–10.10 Lyhyt tauko * 10.10–11.00 Windows Application allow listing – Notes from the field, Kim Oppalfens and Tom Degreef * 11.00–11.15 Kysy ninjoilta – yhteistä keskustelua ja kysymyksiä **Windows Resiliency: Is Your WinRE Healthy?** Is your recovery environment ready when Windows won't boot? The Windows Recovery Environment (WinRE) is easy to overlook until you need it. In this 50-minute session, you will learn how WinRE supports modern recovery options, such as Quick Machine Recovery, Point-…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[29 Nov] Athens Character Matched Singles Meet Online</title>
@@ -212,8 +194,8 @@
 <guid isPermaLink="false">url:https://meetup.com/d-c_powerbi/events/316998859</guid>
 <pubDate>Sun, 08 Nov 2026 10:29:27 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 01 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;**What can you do with a DAX query? \| Zoe Douglas** Power BI has a query language to get data out of the semantic model -- the DAX query. This is different from DAX formulas you find in calculated columns, tables, and measures. With DAX query view you can quickly use this to understand your data, try out new formulas, and troubleshoot formulas you already have. If you were ever curious about what a DAX query was or want to know more, come and find out! **Zoe Douglas, Product Manager at Microsoft** I am a product manager for Power BI at Microsoft. I focus on unlocking awesome features for visuals and dedicated to helping all customers get the most out of their data!&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 01 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**What can you do with a DAX query? \| Zoe Douglas** Power BI has a query language to get data out of the semantic model -- the DAX query. This is different from DAX formulas you find in calculated columns, tables, and measures. With DAX query view you can quickly use this to understand your data, try out new formulas, and troubleshoot formulas you already have. If you were ever curious about what a DAX query was or want to know more, come and find out! **Zoe Douglas, Product Manager at Microsoft** I am a product manager for Power BI at Microsoft. I focus on unlocking awesome features for visuals and dedicated to helping all customers get the most out of their data!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[04 Dec] AI for DevOps &amp; SRE: From Impressive Demos to Operational Trust</title>
@@ -221,8 +203,8 @@
 <guid isPermaLink="false">url:https://meetup.com/bucharest-xdevops-meetup-group/events/316850587</guid>
 <pubDate>Thu, 05 Nov 2026 23:41:04 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 04 December 2026, 21:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AI for DevOps &amp;amp; SRE: From Impressive Demos to Operational Trust What would make you trust an AI agent with operational changes? An agent can generate a valid command and still misunderstand the objective. It can mistake missing telemetry for a healthy service, or choose an action outside the scope you authorized. How do we recognize these failures before they affect real systems? Join Bucharest XDevOps Meetup for a practical, vendor-neutral session exploring the risks of AI-assisted operations and the controls that help manage them. We’ll work through three synthetic scenarios in isolated environments: 1. The command is valid, but the objective is wrong. 2. The query returns no data, but the…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 04 December 2026, 21:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI for DevOps &amp;amp; SRE: From Impressive Demos to Operational Trust What would make you trust an AI agent with operational changes? An agent can generate a valid command and still misunderstand the objective. It can mistake missing telemetry for a healthy service, or choose an action outside the scope you authorized. How do we recognize these failures before they affect real systems? Join Bucharest XDevOps Meetup for a practical, vendor-neutral session exploring the risks of AI-assisted operations and the controls that help manage them. We’ll work through three synthetic scenarios in isolated environments: 1. The command is valid, but the objective is wrong. 2. The query returns no data, but the…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[03 Dec] "You’re Absolutely Right, I Missed This”: Build an LLM Pipeline That Works</title>
