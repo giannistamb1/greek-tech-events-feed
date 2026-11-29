@@ -6,7 +6,7 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 07:36:55 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 17:55:57 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>[03 Dec] Mob Programming with Agents</title>
@@ -16,15 +16,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 03 December 2026, 18:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Agile Actors, Eth. Antistaseos 62a, Chalandri 152 31, Greece, Chalandri, Chalandri&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Have you ever tried Mob Programming (also known as Ensemble Programming) ? It may have already sounded like an interesting idea back when we were only dealing with code reviews for human-generated code. As agents outpace humans in generating code, code review is an even bigger bottleneck! Join us for a hands-on exploration of how agent-assisted programming can work **with no code reviews**! (If you've ever found yourself having to review an agent-generated PR/MR in the thousands of lines of code ... this one is for you ! ) **What is Mob/Ensemble Programming ?** *Ensemble programming brings a group of people together—not only programmers—to build part of the product. Programmers share the tas…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[01 Dec] Venture-Backed or Self-Funded? Choosing Your Business Path [ONLINE]</title>
-<link>https://www.meetup.com/manchester-ai-founders-entrepreneurs-society/events/317416988/</link>
-<guid isPermaLink="false">url:https://meetup.com/manchester-ai-founders-entrepreneurs-society/events/317416988</guid>
-<pubDate>Sun, 29 Nov 2026 07:36:55 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 01 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Manchester founders weighing investors against bootstrapping: May breaks down what each path really asks of you, and how AI shifts the maths. **What we'll cover:** • The real difference between a startup and a small business • How each one makes money, raises money and grows • The questions that tell you which one you are building • How AI changes the playbook for both **Format:** Live on Google Meet with business owners from Manchester and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** founders, would-be founders and owners deciding how to grow. **Bring:** your business idea or the business you run today. **Hosted by:** May…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[09 Dec] Agentic debugging best practices</title>
@@ -81,15 +72,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 09:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Moikka ninjaseni! Tässä joulukuun tapahtuman agenda. **🕘 Ohjelma** * 9.00–9.10 Tervetuloa ja ajankohtaiset WPNinjasFI-asiat * 9.10–10.00 Windows Resiliency: Is Your WinRE Healthy?, Martin Himken * 10.00–10.10 Lyhyt tauko * 10.10–11.00 Windows Application allow listing – Notes from the field, Kim Oppalfens and Tom Degreef * 11.00–11.15 Kysy ninjoilta – yhteistä keskustelua ja kysymyksiä **Windows Resiliency: Is Your WinRE Healthy?** Is your recovery environment ready when Windows won't boot? The Windows Recovery Environment (WinRE) is easy to overlook until you need it. In this 50-minute session, you will learn how WinRE supports modern recovery options, such as Quick Machine Recovery, Point-…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[29 Nov] Athens Character Matched Singles Meet Online</title>
-<link>https://www.meetup.com/pixel-novices-play-and-build-club/events/317572920/</link>
-<guid isPermaLink="false">url:https://meetup.com/pixel-novices-play-and-build-club/events/317572920</guid>
-<pubDate>Fri, 27 Nov 2026 01:45:57 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 29 November 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; 36 Chalkokondili, Chalkokondili 36, Athina 104 32, Greece, Athina, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;**✨ Athens Zoom Speed Dating – Personality &amp;amp; Age Matched** Speed dating from home — connect with real Athens singles on Zoom. Each round is a brief one-on-one Zoom chat with a Athens local paired by age and personality. A host keeps the pace comfortable. **Register under your age group:** * **Ages 18-32** → [REGISTER HERE](https://theliveround.com/product?productId=758&amp;amp;productType=onlineSpeedDating&amp;amp;city=Athens&amp;amp;groupurlname=pixel-novices-play-and-build-club&amp;amp;ar=18-32&amp;amp;face_v=5080) * **Ages 30-46** → [REGISTER HERE](https://theliveround.com/product?productId=758&amp;amp;productType=onlineSpeedDating&amp;amp;city=Athens&amp;amp;groupurlname=pixel-novices-play-and-build-club&amp;amp;ar=30-46&amp;amp;face_v=5080) * **Ages 40-58** → [REGI…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[03 Dec] 🌙 Thursday Social Night | Meet New People in Athens@Mint bar</title>
 <link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317414546/</link>
 <guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317414546</guid>
@@ -115,15 +97,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 10 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;🗓️ Το **Causal Data Science Meetup της Αθήνας** σας περιμένει στις **10 Δεκεμβρίου, 7:00 μμ** για την **8η συνάντησή του**! Καλεσμένος μας ο [Ioannis Tsamardinos](https://www.iacm.forth.gr/people/tsama/), με θέμα ομιλίας **"From Data to Decisions: Automating Causal Analysis at Scale"**. Πώς μπορούμε να περάσουμε από την πρόβλεψη στην κατανόηση του γιατί συμβαίνει κάτι και, κυρίως, τι μπορούμε να κάνουμε για να το αλλάξουμε; Η ομιλία θα παρουσιάσει πώς το automated causal discovery μπορεί να απλοποιήσει αυτά τα ερωτήματα, μειώνοντας την ανάγκη για εξειδικευμένη γνώση και manual ανάλυση. Μέσα από το ETIA, μια νέα πλατφόρμα που συνδυάζει causal discovery και conversational AI, θα δούμε πώς μπορ…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[29 Nov] Thessaloniki Verified Locals Meet From Home</title>
-<link>https://www.meetup.com/pixel-novices-play-and-build-club/events/317570881/</link>
-<guid isPermaLink="false">url:https://meetup.com/pixel-novices-play-and-build-club/events/317570881</guid>
-<pubDate>Wed, 25 Nov 2026 08:43:55 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 29 November 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; 34 Vasileos Irakleiou, Vasileos Irakleiou 34, Thessaloniki 546 24, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**❤️‍🔥 Online Speed Dating – Real Thessaloniki Locals, Live on Zoom** Genuine conversations with real locals — all from your living room. Each round is a brief one-on-one Zoom chat with a Thessaloniki local paired by age and personality. A host keeps the pace comfortable. **Pick your age group and sign up:** * **Ages 18-32** → [REGISTER HERE](https://theliveround.com/product?productId=758&amp;amp;productType=onlineSpeedDating&amp;amp;city=Thessaloniki&amp;amp;groupurlname=pixel-novices-play-and-build-club&amp;amp;ar=18-32&amp;amp;face_v=5080) * **Ages 30-46** → [REGISTER HERE](https://theliveround.com/product?productId=758&amp;amp;productType=onlineSpeedDating&amp;amp;city=Thessaloniki&amp;amp;groupurlname=pixel-novices-play-and-build-club&amp;amp;ar=30-46&amp;amp;face_…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[02 Dec] Generative AI - AI As A Scientist</title>
@@ -212,8 +185,8 @@
 <guid isPermaLink="false">url:https://meetup.com/d-c_powerbi/events/316998859</guid>
 <pubDate>Sun, 08 Nov 2026 10:29:27 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 01 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**What can you do with a DAX query? \| Zoe Douglas** Power BI has a query language to get data out of the semantic model -- the DAX query. This is different from DAX formulas you find in calculated columns, tables, and measures. With DAX query view you can quickly use this to understand your data, try out new formulas, and troubleshoot formulas you already have. If you were ever curious about what a DAX query was or want to know more, come and find out! **Zoe Douglas, Product Manager at Microsoft** I am a product manager for Power BI at Microsoft. I focus on unlocking awesome features for visuals and dedicated to helping all customers get the most out of their data!&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 01 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;**What can you do with a DAX query? \| Zoe Douglas** Power BI has a query language to get data out of the semantic model -- the DAX query. This is different from DAX formulas you find in calculated columns, tables, and measures. With DAX query view you can quickly use this to understand your data, try out new formulas, and troubleshoot formulas you already have. If you were ever curious about what a DAX query was or want to know more, come and find out! **Zoe Douglas, Product Manager at Microsoft** I am a product manager for Power BI at Microsoft. I focus on unlocking awesome features for visuals and dedicated to helping all customers get the most out of their data!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[04 Dec] AI for DevOps &amp; SRE: From Impressive Demos to Operational Trust</title>

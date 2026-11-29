@@ -1,7 +1,59 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-11-29T07:36:55.642871+00:00",
+ "built": "2026-11-29T17:55:57.188703+00:00",
  "items": [
+  {
+   "key": "url:https://fortunegreece.com/article/samsung-etoimazei-to-proto-tis-anthropoeides-rompot-pote-tha-to-parousiasei",
+   "title": "Samsung: Ετοιμάζει το πρώτο της ανθρωποειδές ρομπότ – Πότε θα το παρουσιάσει",
+   "link": "https://www.fortunegreece.com/article/samsung-etoimazei-to-proto-tis-anthropoeides-rompot-pote-tha-to-parousiasei/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Το πρωτότυπο είδαν τα μέλη του διοικητικού συμβουλίου της Samsung Electronics – Στόχος η αξιοποίηση ανθρωποειδών ρομπότ στα εργοστάσια του ομίλου",
+   "first_seen": "2026-11-29T12:49:17+00:00"
+  },
+  {
+   "key": "url:https://insider.gr/epiheiriseis/434655/samsung-paroysiase-sto-dioikitiko-tis-symboylio-prototypo-anthropoeidoys-rompot",
+   "title": "Samsung: Παρουσίασε στο διοικητικό της συμβούλιο το πρωτότυπο ανθρωποειδούς ρομπότ",
+   "link": "https://www.insider.gr/epiheiriseis/434655/samsung-paroysiase-sto-dioikitiko-tis-symboylio-prototypo-anthropoeidoys-rompot",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Insider.gr",
+   "source_url": "https://www.insider.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Οι μακροπρόθεσμες φιλοδοξίες της Samsung περιλαμβάνουν την ανάπτυξη καταναλωτικών ρομπότ, ικανών να ...",
+   "first_seen": "2026-11-29T10:34:22+00:00"
+  },
+  {
+   "key": "url:https://techblog.gr/gadgets/samsung-anthropoeides-robot-sti-ces-2027-ton-ianouario",
+   "title": "Samsung: Ανθρωποειδές ρομπότ στη CES 2027 τον Ιανουάριο",
+   "link": "https://techblog.gr/gadgets/samsung-anthropoeides-robot-sti-ces-2027-ton-ianouario/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techblog",
+   "source_url": "https://techblog.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η Samsung έδειξε στο ΔΣ της πρωτότυπο ανθρωποειδές ρομπότ και σχεδιάζει να το παρουσιάσει στη CES 2027 τον Ιανουάριο, σύμφωνα με το Reuters. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Samsung: Ανθρωποειδές ρομπότ στη CES 2027 τον Ιανουάριο )",
+   "first_seen": "2026-11-29T08:37:38+00:00"
+  },
+  {
+   "key": "url:https://startupper.gr/news/287868/avrio-ston-elliniko-kosmo-apokalyptontai-oi-protagonistes-ton-startupper-awards-2026",
+   "title": "Αύριο στον «Ελληνικό Κόσμο» αποκαλύπτονται οι πρωταγωνιστές των Startupper Awards 2026",
+   "link": "https://startupper.gr/news/287868/avrio-ston-elliniko-kosmo-apokalyptontai-oi-protagonistes-ton-startupper-awards-2026/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Περισσότερες από 20 κατηγορίες, η αγωνία στο κόκκινο για τις κορυφαίες διακρίσεις Startup και Scaleup της Χρονιάς και η ετυμηγορία της κοινότητας συνθέτουν το σκηνικό της αυριανής μεγάλης βραδιάς της ελληνικής καινοτομίας The post Αύριο στον «Ελληνικό Κόσμο» αποκαλύπτονται οι πρωταγωνιστές των Startupper Awards 2026 appeared first on STARTUPPER .",
+   "first_seen": "2026-11-29T08:02:55+00:00"
+  },
   {
    "key": "url:https://meetup.com/athens-software-crafters/events/317615529",
    "title": "Mob Programming with Agents",
@@ -16,32 +68,6 @@
    "first_seen": "2026-11-29T07:36:55.642871+00:00"
   },
   {
-   "key": "url:https://meetup.com/manchester-ai-founders-entrepreneurs-society/events/317416988",
-   "title": "Venture-Backed or Self-Funded? Choosing Your Business Path [ONLINE]",
-   "link": "https://www.meetup.com/manchester-ai-founders-entrepreneurs-society/events/317416988/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-01T20:00:00+02:00",
-   "location": "Online",
-   "summary": "Manchester founders weighing investors against bootstrapping: May breaks down what each path really asks of you, and how AI shifts the maths. **What we'll cover:** • The real difference between a startup and a small business • How each one makes money, raises money and grows • The questions that tell you which one you are building • How AI changes the playbook for both **Format:** Live on Google Meet with business owners from Manchester and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** founders, would-be founders and owners deciding how to grow. **Bring:** your business idea or the business you run today. **Hosted by:** May…",
-   "first_seen": "2026-11-29T07:36:55.642871+00:00"
-  },
-  {
-   "key": "url:https://insider.gr/eidiseis/434610/elas-stis-19-21-febroyarioy-idrytiko-synedrio",
-   "title": "ΕΛΑΣ: Στις 19 - 21 Φεβρουαρίου το ιδρυτικό Συνέδριο",
-   "link": "https://www.insider.gr/eidiseis/434610/elas-stis-19-21-febroyarioy-idrytiko-synedrio",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Insider.gr",
-   "source_url": "https://www.insider.gr/rss.xml",
-   "starts": null,
-   "location": "",
-   "summary": "Την ημερομηνία διεξαγωγής του ιδρυτικού Συνεδρίου της Ελληνικής Αριστερής Συμπαράταξης προσδιόρισε ε...",
-   "first_seen": "2026-11-28T16:22:57+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/epistrofi-enoikiou-poioi-den-plirothikan-prothesmia-gia-diorthosi-lathon-eos-30-12",
    "title": "Επιστροφή ενοικίου: Ποιοι δεν πληρώθηκαν – Προθεσμία για διόρθωση λαθών έως 30/12",
    "link": "https://www.fortunegreece.com/article/epistrofi-enoikiou-poioi-den-plirothikan-prothesmia-gia-diorthosi-lathon-eos-30-12/",
@@ -53,19 +79,6 @@
    "location": "",
    "summary": "Η επιστροφή ενοικίου καταβλήθηκε νωρίτερα από τον αρχικό προγραμματισμό σε 932.652 δικαιούχους, με αυτόματη πίστωση στους δηλωμένους λογαριασμούς IBAN και χωρίς την υποβολή αίτησης.",
    "first_seen": "2026-11-28T15:15:30+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/euro-7-mplokarisma-ekkinisis-kinitira-rypoi",
-   "title": "Euro 7: Πότε δεν θα παίρνει μπροστά το αυτοκίνητο και τι αλλάζει από τις 29 Νοεμβρίου",
-   "link": "https://techmaniacs.gr/euro-7-mplokarisma-ekkinisis-kinitira-rypoi/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Μεγάλες αλλαγές έρχονται από αύριο, Κυριακή 29 Νοεμβρίου, στον τρόπο που λειτουργούν τα οχήματά μας. Αυτό γιατί ξεκινάει η πρώτη φάση του Euro 7, για τους νέους τύπους επιβατικών αυτοκινήτων και ελαφρών επαγγελματικών οχημάτων στην Ευρωπαϊκή Ένωση. Η νέα νομοθεσία φέρνει νέες απαιτήσεις, ανάμεσα στις οποίες θα βρούμε και ένα σύστημα παρακολούθησης εκπομπών, που θα […] The post Euro 7: Πότε δεν θα παίρνει μπροστά το αυτοκίνητο και τι αλλάζει από τις 29 Νοεμβρίου appeared first on Techmaniacs .",
-   "first_seen": "2026-11-28T13:42:48+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/business-monitor-antistrofi-metrisi-gia-to-ceo-initiative-i-epoxi-ton-rompot-kai-ta-epixeirimatika-mathimata-tis-formula-1",
@@ -92,19 +105,6 @@
    "location": "",
    "summary": "Νέα καθυστέρηση για iPhone 18 και iPhone 18e: η μαζική παραγωγή πάει γύρω στην Πρωτοχρονιά του 2027, λέει διαρροή. Παρουσίαση τον Φεβρουάριο ή τον Μάρτιο. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( iPhone 18 και 18e: Η μαζική παραγωγή πάει για Ιανουάριο του 2027 )",
    "first_seen": "2026-11-28T09:32:14+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/nova-i-nea-diadikasia-taytopoiisis-apo-1i-ianoyarioy-2027",
-   "title": "Nova: Η νέα διαδικασία ταυτοποίησης από 1η Ιανουαρίου 2027",
-   "link": "https://techmaniacs.gr/nova-i-nea-diadikasia-taytopoiisis-apo-1i-ianoyarioy-2027/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η Nova, εκτός από την αύξηση της ελάχιστης κάρτας ανανέωσης χρόνου ομιλίας στην καρτοκινητή Free2Go, θα αλλάξει και τη διαδικασία ταυτοποίησης των συνδρομητών για την πραγματοποίηση διαφόρων ενεργειών. Οι αλλαγές αυτές τίθενται σε ισχύ από τον Ιανουάριο του 2027 και αποτελούν ουσιαστικά την έναρξη μιας νέας διαδικασίας ταυτοποίησης των συνδρομητών, με στόχο τη συμμόρφωση με […] The post Nova: Η νέα διαδικασία ταυτοποίησης από 1η Ιανουαρίου 2027 appeared first on Techmaniacs .",
-   "first_seen": "2026-11-28T08:55:15+00:00"
   },
   {
    "key": "url:https://meetup.com/athens-java/events/317605385",
@@ -144,6 +144,19 @@
    "location": "",
    "summary": "Το Πεντάγωνο διαβεβαιώνει ότι τα πληροφοριακά του συστήματα παραμένουν ασφαλή, χωρίς ωστόσο να διαψεύδει ευθέως τις αναφορές περί παραβίασης του cloud της Πολεμικής Αεροπορίας και πιθανής έκθεσης ευαίσθητων στρατιωτικών δεδομένων.",
    "first_seen": "2026-11-28T07:56:46.684052+00:00"
+  },
+  {
+   "key": "url:https://startupper.gr/international/287887/spacex-i-google-exetazei-nea-misthosi-ypologistikis-ischyos-ai",
+   "title": "SpaceX: Η Google εξετάζει νέα μίσθωση υπολογιστικής ισχύος AI",
+   "link": "https://startupper.gr/international/287887/spacex-i-google-exetazei-nea-misthosi-ypologistikis-ischyos-ai/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Η θυγατρική της Alphabet εξετάζει το ενδεχόμενο να μισθώσει επιπλέον υπολογιστική δυναμικότητα από τη SpaceX, διευρύνοντας την πολυετή συμφωνία που υπογράφηκε τον Ιούνιο, πριν από τη δημόσια εγγραφή (IPO) της διαστημικής εταιρείας The post SpaceX: Η Google εξετάζει νέα μίσθωση υπολογιστικής ισχύος AI appeared first on STARTUPPER .",
+   "first_seen": "2026-11-28T06:02:42+00:00"
   },
   {
    "key": "url:https://meetup.com/func-prog-sweden/events/317047537",
@@ -263,19 +276,6 @@
    "first_seen": "2026-11-27T09:46:39+00:00"
   },
   {
-   "key": "url:https://meetup.com/pixel-novices-play-and-build-club/events/317572920",
-   "title": "Athens Character Matched Singles Meet Online",
-   "link": "https://www.meetup.com/pixel-novices-play-and-build-club/events/317572920/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-11-29T19:00:00+02:00",
-   "location": "36 Chalkokondili, Chalkokondili 36, Athina 104 32, Greece, Athina, Athina",
-   "summary": "**✨ Athens Zoom Speed Dating – Personality & Age Matched** Speed dating from home — connect with real Athens singles on Zoom. Each round is a brief one-on-one Zoom chat with a Athens local paired by age and personality. A host keeps the pace comfortable. **Register under your age group:** * **Ages 18-32** → [REGISTER HERE](https://theliveround.com/product?productId=758&productType=onlineSpeedDating&city=Athens&groupurlname=pixel-novices-play-and-build-club&ar=18-32&face_v=5080) * **Ages 30-46** → [REGISTER HERE](https://theliveround.com/product?productId=758&productType=onlineSpeedDating&city=Athens&groupurlname=pixel-novices-play-and-build-club&ar=30-46&face_v=5080) * **Ages 40-58** → [REGI…",
-   "first_seen": "2026-11-27T01:45:57.096878+00:00"
-  },
-  {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317414546",
    "title": "🌙 Thursday Social Night | Meet New People in Athens@Mint bar",
    "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317414546/",
@@ -312,19 +312,6 @@
    "starts": "2026-12-10T19:00:00+02:00",
    "location": "Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens",
    "summary": "🗓️ Το **Causal Data Science Meetup της Αθήνας** σας περιμένει στις **10 Δεκεμβρίου, 7:00 μμ** για την **8η συνάντησή του**! Καλεσμένος μας ο [Ioannis Tsamardinos](https://www.iacm.forth.gr/people/tsama/), με θέμα ομιλίας **\"From Data to Decisions: Automating Causal Analysis at Scale\"**. Πώς μπορούμε να περάσουμε από την πρόβλεψη στην κατανόηση του γιατί συμβαίνει κάτι και, κυρίως, τι μπορούμε να κάνουμε για να το αλλάξουμε; Η ομιλία θα παρουσιάσει πώς το automated causal discovery μπορεί να απλοποιήσει αυτά τα ερωτήματα, μειώνοντας την ανάγκη για εξειδικευμένη γνώση και manual ανάλυση. Μέσα από το ETIA, μια νέα πλατφόρμα που συνδυάζει causal discovery και conversational AI, θα δούμε πώς μπορ…",
-   "first_seen": "2026-11-25T08:43:55.583188+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/pixel-novices-play-and-build-club/events/317570881",
-   "title": "Thessaloniki Verified Locals Meet From Home",
-   "link": "https://www.meetup.com/pixel-novices-play-and-build-club/events/317570881/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-11-29T19:00:00+02:00",
-   "location": "34 Vasileos Irakleiou, Vasileos Irakleiou 34, Thessaloniki 546 24, Greece, Thessaloniki, Thessaloniki",
-   "summary": "**❤️‍🔥 Online Speed Dating – Real Thessaloniki Locals, Live on Zoom** Genuine conversations with real locals — all from your living room. Each round is a brief one-on-one Zoom chat with a Thessaloniki local paired by age and personality. A host keeps the pace comfortable. **Pick your age group and sign up:** * **Ages 18-32** → [REGISTER HERE](https://theliveround.com/product?productId=758&productType=onlineSpeedDating&city=Thessaloniki&groupurlname=pixel-novices-play-and-build-club&ar=18-32&face_v=5080) * **Ages 30-46** → [REGISTER HERE](https://theliveround.com/product?productId=758&productType=onlineSpeedDating&city=Thessaloniki&groupurlname=pixel-novices-play-and-build-club&ar=30-46&face_…",
    "first_seen": "2026-11-25T08:43:55.583188+00:00"
   },
   {
@@ -450,8 +437,8 @@
    "link": "https://www.meetup.com/d-c_powerbi/events/316998859/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-01T20:00:00+02:00",
    "location": "Online",
    "summary": "**What can you do with a DAX query? \\| Zoe Douglas** Power BI has a query language to get data out of the semantic model -- the DAX query. This is different from DAX formulas you find in calculated columns, tables, and measures. With DAX query view you can quickly use this to understand your data, try out new formulas, and troubleshoot formulas you already have. If you were ever curious about what a DAX query was or want to know more, come and find out! **Zoe Douglas, Product Manager at Microsoft** I am a product manager for Power BI at Microsoft. I focus on unlocking awesome features for visuals and dedicated to helping all customers get the most out of their data!",
