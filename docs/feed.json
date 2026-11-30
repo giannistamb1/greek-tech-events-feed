@@ -1,7 +1,59 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-11-29T17:55:57.188703+00:00",
+ "built": "2026-11-30T00:23:34.142057+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/athens-software-crafters/events/317604990",
+   "title": "Local AI Installfest",
+   "link": "https://www.meetup.com/athens-software-crafters/events/317604990/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2026-12-15T18:30:00+02:00",
+   "location": "Agile Actors, Eth. Antistaseos 62a, Chalandri 152 31, Greece, Chalandri, Chalandri",
+   "summary": "The big AI Labs have taken the world by storm. AI is being used everywhere - not just for writing code. But while frontier models only run in data centers, we don't need frontier models for our everyday tasks! And we certainly don't need to give *ALL* of our personal data to the AI Labs. Come see first hand what you can do with a model you can run at home, today! All you need is some curiosity and the will to explore alternatives ! Remember: there is always another way! ;) We've been using self-hosted models for: * web research, * online shopping, * groceries, * debugging home automations / homelab, * general fun with AI (just ask your (friends') kids!) **How we'll spend the evening** * **Br…",
+   "first_seen": "2026-11-30T00:23:34.142057+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316060527",
+   "title": "Women On the RISE Speed Networking",
+   "link": "https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316060527/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-14T20:00:00+02:00",
+   "location": "Online",
+   "summary": "Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!",
+   "first_seen": "2026-11-30T00:23:34.142057+00:00"
+  },
+  {
+   "key": "url:https://insider.gr/eidiseis/434710/papastayroy-tha-symmetehei-sto-ependytiko-synedrio-5th-morgan-stanley-euronext",
+   "title": "Παπασταύρου: Θα συμμετέχει στο Επενδυτικό Συνέδριο «5th Morgan Stanley &amp; Euronext AthensGreek Investment Conference» στο Λονδίνο",
+   "link": "https://www.insider.gr/eidiseis/434710/papastayroy-tha-symmetehei-sto-ependytiko-synedrio-5th-morgan-stanley-euronext",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Insider.gr",
+   "source_url": "https://www.insider.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Στο διήμερο συνέδριο αναμένεται να δώσουν το «παρών» κορυφαία κυβερνητικά στελέχη, καθώς και εκπρόσω...",
+   "first_seen": "2026-11-29T18:36:33+00:00"
+  },
+  {
+   "key": "url:https://businessdaily.gr/politiki/246271_o-stayros-papastayroy-sto-5o-morgan-stanley-euronext-athens-greek-investment",
+   "title": "O Παπασταύρου στο 5ο Επενδυτικό Συνέδριο Morgan Stanley & Euronext Athens στο Λονδίνο",
+   "link": "https://www.businessdaily.gr/politiki/246271_o-stayros-papastayroy-sto-5o-morgan-stanley-euronext-athens-greek-investment?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=Sokratis%20Psaltis",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Business Daily",
+   "source_url": "https://www.businessdaily.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Ο υπουργός Περιβάλλοντος και Ενέργειας, Σταύρος Παπασταύρου, θα συμμετάσχει στο 5ο συνέδριο Morgan Stanley & Euronext Athens στο Λονδίνο, με διμερείς...",
+   "first_seen": "2026-11-29T18:22:13+00:00"
+  },
   {
    "key": "url:https://fortunegreece.com/article/samsung-etoimazei-to-proto-tis-anthropoeides-rompot-pote-tha-to-parousiasei",
    "title": "Samsung: Ετοιμάζει το πρώτο της ανθρωποειδές ρομπότ – Πότε θα το παρουσιάσει",
@@ -65,6 +117,19 @@
    "starts": "2026-12-03T18:30:00+02:00",
    "location": "Agile Actors, Eth. Antistaseos 62a, Chalandri 152 31, Greece, Chalandri, Chalandri",
    "summary": "Have you ever tried Mob Programming (also known as Ensemble Programming) ? It may have already sounded like an interesting idea back when we were only dealing with code reviews for human-generated code. As agents outpace humans in generating code, code review is an even bigger bottleneck! Join us for a hands-on exploration of how agent-assisted programming can work **with no code reviews**! (If you've ever found yourself having to review an agent-generated PR/MR in the thousands of lines of code ... this one is for you ! ) **What is Mob/Ensemble Programming ?** *Ensemble programming brings a group of people together—not only programmers—to build part of the product. Programmers share the tas…",
+   "first_seen": "2026-11-29T07:36:55.642871+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/manchester-ai-founders-entrepreneurs-society/events/317416988",
+   "title": "Venture-Backed or Self-Funded? Choosing Your Business Path [ONLINE]",
+   "link": "https://www.meetup.com/manchester-ai-founders-entrepreneurs-society/events/317416988/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-01T20:00:00+02:00",
+   "location": "Online",
+   "summary": "Manchester founders weighing investors against bootstrapping: May breaks down what each path really asks of you, and how AI shifts the maths. **What we'll cover:** • The real difference between a startup and a small business • How each one makes money, raises money and grows • The questions that tell you which one you are building • How AI changes the playbook for both **Format:** Live on Google Meet with business owners from Manchester and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** founders, would-be founders and owners deciding how to grow. **Bring:** your business idea or the business you run today. **Hosted by:** May…",
    "first_seen": "2026-11-29T07:36:55.642871+00:00"
   },
   {
@@ -437,8 +502,8 @@
    "link": "https://www.meetup.com/d-c_powerbi/events/316998859/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
    "starts": "2026-12-01T20:00:00+02:00",
    "location": "Online",
    "summary": "**What can you do with a DAX query? \\| Zoe Douglas** Power BI has a query language to get data out of the semantic model -- the DAX query. This is different from DAX formulas you find in calculated columns, tables, and measures. With DAX query view you can quickly use this to understand your data, try out new formulas, and troubleshoot formulas you already have. If you were ever curious about what a DAX query was or want to know more, come and find out! **Zoe Douglas, Product Manager at Microsoft** I am a product manager for Power BI at Microsoft. I focus on unlocking awesome features for visuals and dedicated to helping all customers get the most out of their data!",
