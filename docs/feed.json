@@ -1,7 +1,111 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-01T05:50:53.286130+00:00",
+ "built": "2026-12-02T02:49:40.665674+00:00",
  "items": [
+  {
+   "key": "url:https://techmaniacs.gr/spor-fm-tv-samsung-tv-dorean-eggrafi",
+   "title": "ΣΠΟΡ FM TV: Κυκλοφόρησε για τηλεοράσεις Samsung, θέλει εγγραφή για όλους",
+   "link": "https://techmaniacs.gr/spor-fm-tv-samsung-tv-dorean-eggrafi/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Διαθέσιμο είναι από σήμερα το ΣΠΟΡ FM TV και στις τηλεοράσεις της Samsung, συγκεκριμένα στα μοντέλα από το 2022 και στο εξής. Η θέαση περιεχομένου παραμένει δωρεάν για όλους τους χρήστες, όμως από τις 3 Δεκεμβρίου 2026, σύμφωνα με την επίσημη ανακοίνωση, θα χρειαστεί δωρεάν εγγραφή για να μπορεί κανείς να συνεχίσει να βλέπει. Το […] The post ΣΠΟΡ FM TV: Κυκλοφόρησε για τηλεοράσεις Samsung, θέλει εγγραφή για όλους appeared first on Techmaniacs .",
+   "first_seen": "2026-12-01T20:50:35+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/diarroi-karton-ellinikes-trapezes-revolut",
+   "title": "Μαζική διαρροή καρτών μέσω AI agents: Εντοπίστηκαν κάρτες Πειραιώς, Εθνικής, Eurobank και Revolut",
+   "link": "https://techmaniacs.gr/diarroi-karton-ellinikes-trapezes-revolut/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Σοβαρές διαστάσεις φαίνεται να λαμβάνει η πρόσφατη υπόθεση με τη διαρροή καρτών εκατοντάδων χιλιάδων χρηστών, καθώς στα δεδομένα που εντόπισαν οι ερευνητές κυβερνοασφαλείας περιλαμβάνονται και κάρτες που έχουν εκδοθεί από ελληνικές τράπεζες. Ειδικότερα, στην ανάλυση της SOCRadar εμφανίζονται εγγραφές, μέσα στις οποίες βρίσκονται αριθμοί καρτών της Τράπεζας Πειραιώς, της Εθνικής Τράπεζας και της Eurobank, ενώ […] The post Μαζική διαρροή καρτών μέσω AI agents: Εντοπίστηκαν κάρτες Πειραιώς, Εθνικής, Eurobank και Revolut appeared first on Techmaniacs .",
+   "first_seen": "2026-12-01T14:23:26+00:00"
+  },
+  {
+   "key": "url:https://fortunegreece.com/article/ceo-initiative-forum-2026-ti-xreiazetai-gia-na-sinexistei-i-ependitiki-dinamiki-meta-to-2026",
+   "title": "CEO Initiative Forum 2026: Τι χρειάζεται για να συνεχιστεί η επενδυτική δυναμική στην Ελλάδα",
+   "link": "https://www.fortunegreece.com/article/ceo-initiative-forum-2026-ti-xreiazetai-gia-na-sinexistei-i-ependitiki-dinamiki-meta-to-2026/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Τα χρηματοδοτικά εργαλεία, η δημόσια περιουσία και το επενδυτικό ενδιαφέρον δημιουργούν ευκαιρίες. Η συζήτηση στο CEO Initiative Forum 2026 ανέδειξε τις προϋποθέσεις για να μετατραπούν σε μεγαλύτερες επιχειρήσεις, εξαγωγές και παραγωγικές επενδύσεις.",
+   "first_seen": "2026-12-01T14:20:02+00:00"
+  },
+  {
+   "key": "url:https://startupper.gr/international/288254/symfonies-mamouth-133-dis-dolarion-gia-epexergastes-nvidia-blackwell-apokalyptoun-engrafa-tis-megaspeed",
+   "title": "Συμφωνίες μαμούθ 13,3 δισ. δολαρίων για επεξεργαστές Nvidia Blackwell αποκαλύπτουν έγγραφα της Megaspeed",
+   "link": "https://startupper.gr/international/288254/symfonies-mamouth-133-dis-dolarion-gia-epexergastes-nvidia-blackwell-apokalyptoun-engrafa-tis-megaspeed/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Κεντρικό ρόλο στις μεγαλύτερες συμφωνίες διαδραματίζει η Apex Enterprise Solutions (θυγατρική της Alibaba στη Σιγκαπούρη) μέσω μίσθωσης υπολογιστικής ισχύος σε data centers της Νοτιοανατολικής Ασίας The post Συμφωνίες μαμούθ 13,3 δισ. δολαρίων για επεξεργαστές Nvidia Blackwell αποκαλύπτουν έγγραφα της Megaspeed appeared first on STARTUPPER .",
+   "first_seen": "2026-12-01T14:06:57+00:00"
+  },
+  {
+   "key": "url:https://startupper.gr/slider/288166/anoigei-i-symmachia-tis-ee-kai-tis-oukranias-gia-ta-drones-ti-kerdizoun-ta-meli-kai-poies-ellinikes-startups-diekdikoun-thesi",
+   "title": "Ανοίγει η συμμαχία της ΕΕ και της Ουκρανίας για τα drones, τι κερδίζουν τα μέλη και ποιες ελληνικές Startups διεκδικούν θέση",
+   "link": "https://startupper.gr/slider/288166/anoigei-i-symmachia-tis-ee-kai-tis-oukranias-gia-ta-drones-ti-kerdizoun-ta-meli-kai-poies-ellinikes-startups-diekdikoun-thesi/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Η Ευρωπαϊκή Επιτροπή δημοσίευσε επίσημα την πρόσκληση εκδήλωσης ενδιαφέροντος για την ένταξη νέων τακτικών μελών στη συμμαχία EU Ukraine Drone Alliance, με την προθεσμία των αιτήσεων να λήγει στις 15 Ιανουαρίου 2027. Η βιομηχανική πρωτοβουλία στοχεύει στην επιτάχυνση της παραγωγής μη επανδρωμένων αεροσκαφών και συστημάτων αντιμετώπισής τους, απαντώντας στις επαναλαμβανόμενες παραβιάσεις του ευρωπαϊκού εναέριου χώρου […] The post Ανοίγει η συμμαχία της ΕΕ και της Ουκρανίας για τα drones, τι κερδίζουν τα μέλη και ποιες ελληνικές Startups διεκδικούν θέση appeared first on STARTUPPER .",
+   "first_seen": "2026-12-01T11:30:45+00:00"
+  },
+  {
+   "key": "url:https://fortunegreece.com/article/kivernoepithesi-sto-ipex-kinezika-ixni-vlepei-o-epikefalis-tis-ethnikis-arxis-kivernoasfaleias",
+   "title": "Κυβερνοεπίθεση στο ΥΠΕΞ: Κινεζικά ίχνη «βλέπει» ο επικεφαλής της Εθνικής Αρχής Κυβερνοασφάλειας",
+   "link": "https://www.fortunegreece.com/article/kivernoepithesi-sto-ipex-kinezika-ixni-vlepei-o-epikefalis-tis-ethnikis-arxis-kivernoasfaleias/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η εκτίμηση για την προέλευση της επίθεσης, η εντατικοποίηση των προσπαθειών παραβίασης και η απαίτηση για σαφή κατανομή ευθυνών στις κρίσιμες κρατικές υποδομές.",
+   "first_seen": "2026-12-01T10:31:15+00:00"
+  },
+  {
+   "key": "url:https://ictplus.gr/pierrakakis-ta-tria-sok-tis-tn-kai-oi-kindynoi-gia-ti-chrimatopistotiki-statherotita",
+   "title": "Πιερρακάκης: Τα τρία σοκ της ΤΝ και οι κίνδυνοι για τη χρηματοπιστωτική σταθερότητα",
+   "link": "https://www.ictplus.gr/pierrakakis-ta-tria-sok-tis-tn-kai-oi-kindynoi-gia-ti-chrimatopistotiki-statherotita/",
+   "kind": "news",
+   "category": "Enterprise IT",
+   "source": "ICT Plus",
+   "source_url": "https://www.ictplus.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "«Η Τεχνητή Νοημοσύνη δεν αποτελεί απλώς τεχνολογική επανάσταση. Αποτελεί επίσης μακροοικονομική δύναμη που θα καθορίσει την εποχή μας», επισήμανε, μεταξύ άλλων, ο υπουργός Εθνικής Οικονομίας και Οικονομικών και πρόεδρος του Eurogroup Κυριάκος Πιερρακάκης, σε ομιλία του τη Δευτέρα, στο London Business School στο Λονδίνο, με θέμα «Frontier AI: Global Governance, Political Economy and Financial Stability». […] Το άρθρο Πιερρακάκης: Τα τρία σοκ της ΤΝ και οι κίνδυνοι για τη χρηματοπιστωτική σταθερότητα εμφανίστηκε πρώτα στο ICTPLUS .",
+   "first_seen": "2026-12-01T10:09:28+00:00"
+  },
+  {
+   "key": "url:https://fortunegreece.com/article/ceo-initiative-forum-2026-oi-anakoinoseis-pou-erxontai-kai-oi-proteraiotites-mitsotaki-gia-tin-epixeirimatikotita",
+   "title": "CEO Initiative Forum 2026: Οι ανακοινώσεις που έρχονται και οι προτεραιότητες Μητσοτάκη για την επιχειρηματικότητα",
+   "link": "https://www.fortunegreece.com/article/ceo-initiative-forum-2026-oi-anakoinoseis-pou-erxontai-kai-oi-proteraiotites-mitsotaki-gia-tin-epixeirimatikotita/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η προαναγγελία στήριξης για το ενεργειακό κόστος, το χρηματοδοτικό κενό των αναπτυσσόμενων επιχειρήσεων και το σχέδιο για την περιφέρεια. Τι προκύπτει από τη συζήτηση του Πρωθυπουργού με επτά εκπροσώπους της λίστας Fortune Greece 40 Under 40.",
+   "first_seen": "2026-12-01T08:30:33+00:00"
+  },
   {
    "key": "url:https://meetup.com/aws-aleppo-user-group/events/317615679",
    "title": "AI on AWS from Concept to Application",
@@ -14,32 +118,6 @@
    "location": "Online",
    "summary": "AWS User Group Aleppo | Meetup 8 Join us online on Saturday, December 19, 2026, at 11:00 AM (Syria Time) for an exciting technical meetup titled: *AI on AWS from Concept to Application* An interactive technical session exploring Artificial Intelligence, Machine Learning, and Generative AI. We will discover how to select the right AWS AI services for different business requirements through practical scenarios that bridge theoretical concepts and real-world applications. 🎯 Agenda • AI, Machine Learning, Generative AI & RAG. • Choosing the Right AWS AI Services. • Amazon Bedrock & Foundation Models. • Amazon Q Developer & Amazon SageMaker AI. • Responsible AI & Security. • Scenario Quiz & Q&A. …",
    "first_seen": "2026-12-01T05:50:53.286130+00:00"
-  },
-  {
-   "key": "url:https://naftemporiki.gr/finance/markets/2196701/wall-street-ischyri-anodos-gia-ton-nasdaq-me-kaysimo-tis-technologikes-metoches-apoleies-38-ton-noemvrio",
-   "title": "Wall Street: Ισχυρή άνοδος για τον Nasdaq με «καύσιμο» τις τεχνολογικές μετοχές – Απώλειες 3,8% τον Νοέμβριο",
-   "link": "https://www.naftemporiki.gr/finance/markets/2196701/wall-street-ischyri-anodos-gia-ton-nasdaq-me-kaysimo-tis-technologikes-metoches-apoleies-38-ton-noemvrio/?utm_source=rss&utm_medium=rss&utm_campaign=wall-street-ischyri-anodos-gia-ton-nasdaq-me-kaysimo-tis-technologikes-metoches-apoleies-38-ton-noemvrio",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Naftemporiki",
-   "source_url": "https://www.naftemporiki.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Ο Nasdaq ενισχύθηκε στη σημερινή συνεδρίαση, διευρύνοντας τα ισχυρά κέρδη της προηγούμενης εβδομάδας, καθώς οι τεχνολογικές μετοχές συνέχισαν να κινούνται ανοδικά. Ωστόσο, ο δείκτης υψηλής τεχνολογίας έκλεισε τον Νοέμβριο με… Wall Street: Ισχυρή άνοδος για τον Nasdaq με «καύσιμο» τις τεχνολογικές μετοχές – Απώλειες 3,8% τον Νοέμβριο - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
-   "first_seen": "2026-11-30T21:42:59+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/samsung-galaxy-s27-ultra-pro-selfie-16mp-open-gate",
-   "title": "Galaxy S27 Ultra & Pro: Αναβάθμιση για τη selfie κάμερα και εγγραφή βίντεο Open Gate",
-   "link": "https://techmaniacs.gr/samsung-galaxy-s27-ultra-pro-selfie-16mp-open-gate/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η Samsung φαίνεται πως ετοιμάζει μια ουσιαστική αλλαγή στον τρόπο με τον οποίο τα κορυφαία Galaxy καταγράφουν βίντεο. Τα Galaxy S27 Pro και Galaxy S27 Ultra ενδέχεται να αποκτήσουν αναβαθμισμένη μπροστινή κάμερα 16MP, ενώ η εφαρμογή κάμερας της εταιρείας προδίδει ότι η επόμενη γενιά θα υποστηρίζει και λήψη βίντεο Open Gate. Τα στοιχεία ήρθαν στην […] The post Galaxy S27 Ultra & Pro: Αναβάθμιση για τη selfie κάμερα και εγγραφή βίντεο Open Gate appeared first on Techmaniacs .",
-   "first_seen": "2026-11-30T21:32:47+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/ceo-initiative-forum-2026-i-elliniki-epixeirimatikotita-apanta-stis-prokliseis-tis-megalis-anadiataxis",
@@ -55,19 +133,6 @@
    "first_seen": "2026-11-30T21:15:30+00:00"
   },
   {
-   "key": "url:https://techmaniacs.gr/hacker-20-lepta-palio-email-diarroi-kodikon",
-   "title": "Αρκούν 20 λεπτά και ένα ξεχασμένο email: Η επίδειξη κυβερνοασφάλειας που εξέθεσε μια ολόκληρη ψηφιακή ζωή",
-   "link": "https://techmaniacs.gr/hacker-20-lepta-palio-email-diarroi-kodikon/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η μεγαλύτερη μερίδα του κοινού έχει την αίσθηση πως είναι απόλυτα ασφαλής στο διαδίκτυο και στα μέσα κοινωνικής δικτύωσης, όμως ένας διάσημος hacker απέδειξε πως αυτό είναι εντελώς λάθος. Μέσα σε 20 λεπτά και μπροστά στις κάμερες κατάφερε να βρει πολλά περισσότερα απ’ όσα θα ήθελε ο παρουσιαστής του podcast «The Diary of a CEO». […] The post Αρκούν 20 λεπτά και ένα ξεχασμένο email: Η επίδειξη κυβερνοασφάλειας που εξέθεσε μια ολόκληρη ψηφιακή ζωή appeared first on Techmaniacs .",
-   "first_seen": "2026-11-30T20:57:43+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/ceo-initiative-2026-i-aftofrontida-os-ependisi-stin-prolipsi",
    "title": "CEO Initiative Forum 2026: Η αυτοφροντίδα ως επένδυση στην πρόληψη",
    "link": "https://www.fortunegreece.com/article/ceo-initiative-2026-i-aftofrontida-os-ependisi-stin-prolipsi/",
@@ -79,32 +144,6 @@
    "location": "",
    "summary": "Η έγκαιρη διάγνωση, οι εμβολιασμοί, η αξιόπιστη ενημέρωση και η αξιοποίηση δεδομένων αναδείχθηκαν ως βασικοί άξονες για τη μετάβαση από τη θεραπεία στην πρόληψη.",
    "first_seen": "2026-11-30T17:17:08+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/news/288016/startupper-awards-2026-apopse-i-megali-giorti-tis-ellinikis-kainotomias-ston-elliniko-kosmo",
-   "title": "Startupper Awards 2026: Απόψε η μεγάλη γιορτή της ελληνικής καινοτομίας στον «Ελληνικό Κόσμο»",
-   "link": "https://startupper.gr/news/288016/startupper-awards-2026-apopse-i-megali-giorti-tis-ellinikis-kainotomias-ston-elliniko-kosmo/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Το Κέντρο Πολιτισμού «Ελληνικός Κόσμος» υποδέχεται τη μεγαλύτερη γιορτή της ελληνικής καινοτομίας, με περισσότερες από 20 κατηγορίες, τα κορυφαία βραβεία Startup και Scaleup της Χρονιάς και το Βραβείο Κοινού The post Startupper Awards 2026: Απόψε η μεγάλη γιορτή της ελληνικής καινοτομίας στον «Ελληνικό Κόσμο» appeared first on STARTUPPER .",
-   "first_seen": "2026-11-30T16:10:54+00:00"
-  },
-  {
-   "key": "url:https://ictplus.gr/ktimatologio-nea-prothesmia-diorthosis-ton-proton-engrafon-tou-2018-gia-perioches-tis-attikis-arkadias-argolidas",
-   "title": "Κτηματολόγιο: Νέα προθεσμία διόρθωσης των πρώτων εγγραφών του 2018 για περιοχές της Αττικής – Αρκαδίας – Αργολίδας",
-   "link": "https://www.ictplus.gr/ktimatologio-nea-prothesmia-diorthosis-ton-proton-engrafon-tou-2018-gia-perioches-tis-attikis-arkadias-argolidas/",
-   "kind": "news",
-   "category": "Enterprise IT",
-   "source": "ICT Plus",
-   "source_url": "https://www.ictplus.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Με διάταξη του Υπουργείου Ψηφιακής Διακυβέρνησης, στο νομοσχέδιο του ίδιου Υπουργείου με τίτλο «Μεταφορά της Κοινοπραξίας Ευρωπαϊκής Ψηφιακής Υποδομής «IMPACTS- EDIC» στην ελληνική έννομη τάξη και λοιπές διατάξεις», που ψηφίστηκε από τη Βουλή την Παρασκευή 27 Νοεμβρίου 2026, παρατείνεται η προθεσμία διόρθωσης αρχικών εγγραφών για περιοχές της Αττικής, Αρκαδίας και Αργολίδας, που η έναρξη λειτουργίας […] Το άρθρο Κτηματολόγιο: Νέα προθεσμία διόρθωσης των πρώτων εγγραφών του 2018 για περιοχές της Αττικής – Αρκαδίας – Αργολίδας εμφανίστηκε πρώτα στο ICTPLUS .",
-   "first_seen": "2026-11-30T14:03:29+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/ceo-initiative-forum-2026-i-oikonomia-tis-kainotomias-stin-igeia",
@@ -185,32 +224,6 @@
    "first_seen": "2026-11-30T13:33:54+00:00"
   },
   {
-   "key": "url:https://startupper.gr/news/288027/ekkomed-anoigoun-tin-1i-dekemvriou-oi-aitiseis-gia-to-programma-exostrefeias-2027-ypsous-2-ekat-evro",
-   "title": "ΕΚΚΟΜΕΔ: Ανοίγουν την 1η Δεκεμβρίου οι αιτήσεις για το Πρόγραμμα Εξωστρέφειας 2027 ύψους 2 εκατ. ευρώ",
-   "link": "https://startupper.gr/news/288027/ekkomed-anoigoun-tin-1i-dekemvriou-oi-aitiseis-gia-to-programma-exostrefeias-2027-ypsous-2-ekat-evro/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Με αυξημένο προϋπολογισμό κατά 200.000 ευρώ (φτάνοντας συνολικά τα 2 εκατ. ευρώ) και ενιαίο ετήσιο ανώτατο όριο ενίσχυσης 60.000 ευρώ ανά δικαιούχο, το Ελληνικό Κέντρο Κινηματογράφου, Οπτικοακουστικών Μέσων και Δημιουργίας θέτει σε τροχιά υλοποίησης το Πρόγραμμα Εξωστρέφειας 2027 στο πλαίσιο του Εθνικού Σχεδίου Δράσης «Greece on Screen» The post ΕΚΚΟΜΕΔ: Ανοίγουν την 1η Δεκεμβρίου οι αιτήσεις για το Πρόγραμμα Εξωστρέφειας 2027 ύψους 2 εκατ. ευρώ appeared first on STARTUPPER .",
-   "first_seen": "2026-11-30T13:32:28+00:00"
-  },
-  {
-   "key": "url:https://ictplus.gr/vraveia-tou-diethnous-mathitikou-diagonismou-psifiakis-dimiourgias-mesolongi-1826-i-exodos-ena-gegonos-ethniko-kai-evropaiko-sch-etos-2025-2026",
-   "title": "Βραβεία του Διεθνούς Μαθητικού Διαγωνισμού Ψηφιακής Δημιουργίας «Μεσολόγγι 1826 – Η Έξοδος: ένα γεγονός εθνικό και ευρωπαϊκό» σχ. έτος 2025–2026",
-   "link": "https://www.ictplus.gr/vraveia-tou-diethnous-mathitikou-diagonismou-psifiakis-dimiourgias-mesolongi-1826-i-exodos-ena-gegonos-ethniko-kai-evropaiko-sch-etos-2025-2026/",
-   "kind": "news",
-   "category": "Enterprise IT",
-   "source": "ICT Plus",
-   "source_url": "https://www.ictplus.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Με την ολοκλήρωση του Διεθνούς Μαθητικού Διαγωνισμού Ψηφιακής Δημιουργίας «Μεσολόγγι 1826 – Η Έξοδος: ένα γεγονός εθνικό και ευρωπαϊκό», για το σχολικό έτος 2025–2026, ανακοινώνονται οι βραβευμένες μαθητικές δημιουργίες. Ο Διαγωνισμός συνδιοργανώθηκε από το Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού (Υ.ΠΑΙ.Θ.Α.), διά της Διεύθυνσης Υποστήριξης Προγραμμάτων και του Τμήματος Δ΄ Εκπαιδευτικής Ραδιοτηλεόρασης και Ψηφιακών Μέσων, τα […] Το άρθρο Βραβεία του Διεθνούς Μαθητικού Διαγωνισμού Ψηφιακής Δημιουργίας «Μεσολόγγι 1826 – Η Έξοδος: ένα γεγονός εθνικό και ευρωπαϊκό» σχ. έτος 2025–2026 εμφανίστηκε πρώτα στο ICTPLUS .",
-   "first_seen": "2026-11-30T13:07:14+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/ceo-initiative-2026-i-empistosini-dokimazetai-stis-apofaseis-tis-protis-grammis",
    "title": "CEO Initiative Forum 2026: Η εμπιστοσύνη δοκιμάζεται στις αποφάσεις της πρώτης γραμμής",
    "link": "https://www.fortunegreece.com/article/ceo-initiative-2026-i-empistosini-dokimazetai-stis-apofaseis-tis-protis-grammis/",
@@ -222,19 +235,6 @@
    "location": "",
    "summary": "Η εμπιστοσύνη πελατών και εργαζομένων, οι δύσκολες αποφάσεις που τη δοκιμάζουν και ο ρόλος της ανθρώπινης κρίσης στην εποχή της τεχνητής νοημοσύνης βρέθηκαν στο επίκεντρο του πάνελ «The Trust Contract» του CEO Initiative Forum 2026.",
    "first_seen": "2026-11-30T13:02:43+00:00"
-  },
-  {
-   "key": "url:https://ictplus.gr/me-epitychia-oloklirothike-o-imitelikos-tou-greece-turkiye-hackathon-2026-stin-athina",
-   "title": "Με επιτυχία ολοκληρώθηκε ο Ημιτελικός του «Greece – Türkiye Hackathon 2026» στην Αθήνα",
-   "link": "https://www.ictplus.gr/me-epitychia-oloklirothike-o-imitelikos-tou-greece-turkiye-hackathon-2026-stin-athina/",
-   "kind": "news",
-   "category": "Enterprise IT",
-   "source": "ICT Plus",
-   "source_url": "https://www.ictplus.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Γιάννης Μπρατάκος: «Στηρίζουμε έμπρακτα την εξωστρέφεια της νεοφυούς επιχειρηματικότητας» Το άρθρο Με επιτυχία ολοκληρώθηκε ο Ημιτελικός του «Greece – Türkiye Hackathon 2026» στην Αθήνα εμφανίστηκε πρώτα στο ICTPLUS .",
-   "first_seen": "2026-11-30T12:45:24+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/ceo-initiative-forum-2026-i-exisosi-tis-anaptixis-stin-epoxi-tis-megalis-anadiataxis",
@@ -250,19 +250,6 @@
    "first_seen": "2026-11-30T11:50:17+00:00"
   },
   {
-   "key": "url:https://ictplus.gr/i-eellak-sto-2o-athens-ai-summit-i-anoikti-ai-apo-to-pilotiko-ergo-stin-paragogi",
-   "title": "Η ΕΕΛΛΑΚ στο 2ο Athens AI Summit: η «Ανοικτή ΑΙ» από το πιλοτικό έργο στην παραγωγή",
-   "link": "https://www.ictplus.gr/i-eellak-sto-2o-athens-ai-summit-i-anoikti-ai-apo-to-pilotiko-ergo-stin-paragogi/",
-   "kind": "news",
-   "category": "Enterprise IT",
-   "source": "ICT Plus",
-   "source_url": "https://www.ictplus.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Ο Οργανισμός Ανοιχτών Τεχνολογιών (ΕΕΛΛΑΚ) συμμετείχε στο 2ο Athens AI Summit, που πραγματοποιήθηκε την Τετάρτη 11 Νοεμβρίου 2026 στο ξενοδοχείο Divani Caravel με κεντρικό θέμα «ΑΙ: Από τη στρατηγική στην παραγωγική λειτουργία», διοργανώνοντας τη θεματική συνεδρία «Ανοικτή ΑΙ» στην πράξη: Από το πιλοτικό έργο στην παραγωγή για το Δημόσιο και τις Επιχειρήσεις. Στη συνεδρία, που […] Το άρθρο Η ΕΕΛΛΑΚ στο 2ο Athens AI Summit: η «Ανοικτή ΑΙ» από το πιλοτικό έργο στην παραγωγή εμφανίστηκε πρώτα στο ICTPLUS .",
-   "first_seen": "2026-11-30T10:10:46+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/o-kiriakos-pierrakakis-sto-londino-gia-ependiseis-stin-ellada-evropaiki-oikonomia-kai-texniti-noimosini",
    "title": "O Κυριάκος Πιερρακάκης στο Λονδίνο για επενδύσεις στην Ελλάδα, ευρωπαϊκή οικονομία και τεχνητή νοημοσύνη",
    "link": "https://www.fortunegreece.com/article/o-kiriakos-pierrakakis-sto-londino-gia-ependiseis-stin-ellada-evropaiki-oikonomia-kai-texniti-noimosini/",
@@ -274,19 +261,6 @@
    "location": "",
    "summary": "Διήμερη επίσκεψη του Προέδρου του Eurogroup στη βρετανική πρωτεύουσα με συναντήσεις κορυφαίων οικονομικών παραγόντων και συμμετοχή στο 5ο Επενδυτικό Συνέδριο για την Ελλάδα.",
    "first_seen": "2026-11-30T09:50:08+00:00"
-  },
-  {
-   "key": "url:https://ictplus.gr/elkak-perissoteres-amyntikes-symvaseis-gia-ellinikes-epicheiriseis-tria-nea-ucav-to-2027",
-   "title": "ΕΛΚΑΚ: Περισσότερες αμυντικές συμβάσεις για ελληνικές επιχειρήσεις – Τρία νέα UCAV το 2027",
-   "link": "https://www.ictplus.gr/elkak-perissoteres-amyntikes-symvaseis-gia-ellinikes-epicheiriseis-tria-nea-ucav-to-2027/",
-   "kind": "news",
-   "category": "Enterprise IT",
-   "source": "ICT Plus",
-   "source_url": "https://www.ictplus.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Το μοντέλο των αμυντικών διαγωνισμών αλλάζει από το 2027, με το Ελληνικό Κέντρο Αμυντικής Καινοτομίας (ΕΛΚΑΚ) να σχεδιάζει περισσότερες προσκλήσεις μικρότερου προϋπολογισμού, πολλαπλές αναθέσεις και επιτάχυνση των διαδικασιών. Η νέα προσέγγιση δημιουργεί μεγαλύτερο πεδίο συμμετοχής για ελληνικές startups, εταιρείες Πληροφορικής και μικρομεσαίες επιχειρήσεις, ενώ στον σχεδιασμό περιλαμβάνεται και η παρουσίαση τριών νέων ελληνικών μη επανδρωμένων […] Το άρθρο ΕΛΚΑΚ: Περισσότερες αμυντικές συμβάσεις για ελληνικές επιχειρήσεις – Τρία νέα UCAV το 2027 εμφανίστηκε πρώτα στο ICTPLUS .",
-   "first_seen": "2026-11-30T09:42:35+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/evropi-pos-xanei-edafos-sti-maxi-tis-kainotomias-apenanti-stin-asia",
@@ -315,45 +289,6 @@
    "first_seen": "2026-11-30T08:31:11+00:00"
   },
   {
-   "key": "url:https://startupper.gr/news/287927/startupper-awards-2026-simera-ston-elliniko-kosmo-i-megali-vradia-tis-epicheirimatikotitas",
-   "title": "Startupper Awards 2026: Σήμερα στον «Ελληνικό Κόσμο» η μεγάλη βραδιά της επιχειρηματικότητας",
-   "link": "https://startupper.gr/news/287927/startupper-awards-2026-simera-ston-elliniko-kosmo-i-megali-vradia-tis-epicheirimatikotitas/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Σε λίγες ώρες ανοίγουν οι πόρτες του Κέντρου Πολιτισμού «Ελληνικός Κόσμος» για την τελετή απονομής των Startupper Awards 2026. Περισσότερες από 20 διαφορετικές κατηγορίες, η αγωνία για τους τίτλους Startup και Scaleup της Χρονιάς και η ετυμηγορία του Βραβείου Κοινού συνθέτουν το σκηνικό της αποψινής βραδιάς που αναδεικνύει τους πρωταγωνιστές της εγχώριας καινοτομίας The post Startupper Awards 2026: Σήμερα στον «Ελληνικό Κόσμο» η μεγάλη βραδιά της επιχειρηματικότητας appeared first on STARTUPPER .",
-   "first_seen": "2026-11-30T07:03:53+00:00"
-  },
-  {
-   "key": "url:https://techblog.gr/internet/se-dimoprasia-idiotikes-synomilies-21-ekat-logariasmon-anilikon",
-   "title": "Σε δημοπρασία, ιδιωτικές συνομιλίες 2,1 εκατ. λογαριασμών ανηλίκων",
-   "link": "https://techblog.gr/internet/se-dimoprasia-idiotikes-synomilies-21-ekat-logariasmon-anilikon/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techblog",
-   "source_url": "https://techblog.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Οι συνομιλίες 21 εκατ. λογαριασμών του Character.AI βγαίνουν σε πλειστηριασμό την 1η Δεκεμβρίου. 42 γενικοί εισαγγελείς των ΗΠΑ ζητούν να μπλοκαριστεί. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Σε δημοπρασία, ιδιωτικές συνομιλίες 2,1 εκατ. λογαριασμών ανηλίκων )",
-   "first_seen": "2026-11-30T06:05:35+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/international/287940/samsung-bainei-sti-machi-me-tesla-kai-boston-dynamics-me-anthropoeides-robot",
-   "title": "Samsung: Μπαίνει στη μάχη με Tesla και Boston Dynamics με ανθρωποειδές ρομπότ",
-   "link": "https://startupper.gr/international/287940/samsung-bainei-sti-machi-me-tesla-kai-boston-dynamics-me-anthropoeides-robot/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Στη ραγδαία αναπτυσσόμενη αγορά των ανθρωποειδών ρομπότ εισέρχεται δυναμικά η Samsung Electronics, ετοιμάζοντας τα αποκαλυπτήρια του πρώτου της πρωτοτύπου τον Ιανουάριο του 2027 στη διεθνή έκθεση CES στο Λας Βέγκας, έπειτα από εσωτερική επίδειξη στο διοικητικό της συμβούλιο την περασμένη εβδομάδα στη Σεούλ The post Samsung: Μπαίνει στη μάχη με Tesla και Boston Dynamics με ανθρωποειδές ρομπότ appeared first on STARTUPPER .",
-   "first_seen": "2026-11-30T06:02:22+00:00"
-  },
-  {
    "key": "url:https://meetup.com/athens-software-crafters/events/317604990",
    "title": "Local AI Installfest",
    "link": "https://www.meetup.com/athens-software-crafters/events/317604990/",
@@ -380,43 +315,17 @@
    "first_seen": "2026-11-29T12:49:17+00:00"
   },
   {
-   "key": "url:https://meetup.com/manchester-ai-founders-entrepreneurs-society/events/317416988",
-   "title": "Venture-Backed or Self-Funded? Choosing Your Business Path [ONLINE]",
-   "link": "https://www.meetup.com/manchester-ai-founders-entrepreneurs-society/events/317416988/",
+   "key": "url:https://meetup.com/athens-software-crafters/events/317615529",
+   "title": "Mob Programming with Agents",
+   "link": "https://www.meetup.com/athens-software-crafters/events/317615529/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-01T20:00:00+02:00",
-   "location": "Online",
-   "summary": "Manchester founders weighing investors against bootstrapping: May breaks down what each path really asks of you, and how AI shifts the maths. **What we'll cover:** • The real difference between a startup and a small business • How each one makes money, raises money and grows • The questions that tell you which one you are building • How AI changes the playbook for both **Format:** Live on Google Meet with business owners from Manchester and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** founders, would-be founders and owners deciding how to grow. **Bring:** your business idea or the business you run today. **Hosted by:** May…",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2026-12-03T18:30:00+02:00",
+   "location": "Agile Actors, Eth. Antistaseos 62a, Chalandri 152 31, Greece, Chalandri, Chalandri",
+   "summary": "Have you ever tried Mob Programming (also known as Ensemble Programming) ? It may have already sounded like an interesting idea back when we were only dealing with code reviews for human-generated code. As agents outpace humans in generating code, code review is an even bigger bottleneck! Join us for a hands-on exploration of how agent-assisted programming can work **with no code reviews**! (If you've ever found yourself having to review an agent-generated PR/MR in the thousands of lines of code ... this one is for you ! ) **What is Mob/Ensemble Programming ?** *Ensemble programming brings a group of people together—not only programmers—to build part of the product. Programmers share the tas…",
    "first_seen": "2026-11-29T07:36:55.642871+00:00"
-  },
-  {
-   "key": "url:https://fortunegreece.com/article/epistrofi-enoikiou-poioi-den-plirothikan-prothesmia-gia-diorthosi-lathon-eos-30-12",
-   "title": "Επιστροφή ενοικίου: Ποιοι δεν πληρώθηκαν – Προθεσμία για διόρθωση λαθών έως 30/12",
-   "link": "https://www.fortunegreece.com/article/epistrofi-enoikiou-poioi-den-plirothikan-prothesmia-gia-diorthosi-lathon-eos-30-12/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η επιστροφή ενοικίου καταβλήθηκε νωρίτερα από τον αρχικό προγραμματισμό σε 932.652 δικαιούχους, με αυτόματη πίστωση στους δηλωμένους λογαριασμούς IBAN και χωρίς την υποβολή αίτησης.",
-   "first_seen": "2026-11-28T15:15:30+00:00"
-  },
-  {
-   "key": "url:https://fortunegreece.com/article/business-monitor-antistrofi-metrisi-gia-to-ceo-initiative-i-epoxi-ton-rompot-kai-ta-epixeirimatika-mathimata-tis-formula-1",
-   "title": "Business Monitor: Αντίστροφη μέτρηση για το CEO Initiative, η εποχή των ρομπότ και τα επιχειρηματικά μαθήματα της Formula 1",
-   "link": "https://www.fortunegreece.com/article/business-monitor-antistrofi-metrisi-gia-to-ceo-initiative-i-epoxi-ton-rompot-kai-ta-epixeirimatika-mathimata-tis-formula-1/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Δύο ημέρες πριν από το CEO Initiative Forum 2026, το Business Monitor ανοίγει τη συζήτηση για τις μεγάλες αλλαγές στην οικονομία, την επόμενη εποχή της ρομποτικής και τις αρχές της επιχειρηματικής αριστείας μέσα από τον κόσμο της Formula 1.",
-   "first_seen": "2026-11-28T13:11:36+00:00"
   },
   {
    "key": "url:https://meetup.com/athens-java/events/317605385",
@@ -445,26 +354,13 @@
    "first_seen": "2026-11-28T07:56:46.684052+00:00"
   },
   {
-   "key": "url:https://fortunegreece.com/article/ipa-anafores-gia-paraviasi-tou-cloud-tis-polemikis-aeroporias-ti-apanta-to-pentagono",
-   "title": "ΗΠΑ: Αναφορές για παραβίαση του cloud της Πολεμικής Αεροπορίας – Τι απαντά το Πεντάγωνο",
-   "link": "https://www.fortunegreece.com/article/ipa-anafores-gia-paraviasi-tou-cloud-tis-polemikis-aeroporias-ti-apanta-to-pentagono/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Το Πεντάγωνο διαβεβαιώνει ότι τα πληροφοριακά του συστήματα παραμένουν ασφαλή, χωρίς ωστόσο να διαψεύδει ευθέως τις αναφορές περί παραβίασης του cloud της Πολεμικής Αεροπορίας και πιθανής έκθεσης ευαίσθητων στρατιωτικών δεδομένων.",
-   "first_seen": "2026-11-28T07:56:46.684052+00:00"
-  },
-  {
    "key": "url:https://meetup.com/func-prog-sweden/events/317047537",
    "title": "Eighth Online Func Prog Sweden 2026",
    "link": "https://www.meetup.com/func-prog-sweden/events/317047537/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
    "starts": "2026-12-14T19:00:00+02:00",
    "location": "Online",
    "summary": "Welcome to the eighth online Func Prog Sweden MeetUp 2026 This MeetUp will be streamed live online on the Func Prog Sweden YouTube channel: https://www.youtube.com/c/FuncProgSweden The program starts at 18:00. * Intro by Magnus Sedlacek * Soccer Analytics with F# by Sudipta Mukherjee * Welcome to Karuta: Logic Programming on the BEAM! by Eduardo Lemos **Soccer Analytics with F#** Modern soccer generates vast amounts of spatial and event-based tracking data, yet transforming raw coordinates into meaningful tactical insight is often hindered by mutable state and brittle imperative scripts. This talk explores how F# and Plotly.NET enable a clean, composable, and reproducible pipeline for explor…",
@@ -523,16 +419,16 @@
    "first_seen": "2026-11-27T12:36:08.638804+00:00"
   },
   {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317414546",
-   "title": "🌙 Thursday Social Night | Meet New People in Athens@Mint bar",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317414546/",
+   "key": "url:https://meetup.com/llm-reading-club/events/317550479",
+   "title": "Build a Reasoning Model (From Scratch)",
+   "link": "https://www.meetup.com/llm-reading-club/events/317550479/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-03T20:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🤍 A new season of meeting people starts here. Coming alone? New in Athens? Shy or a little introverted? You’re exactly who we want to welcome. ✨ Every Thursday, we meet at Mint Bar for a relaxed social night where you can come alone, meet new people, and feel comfortable from the moment you arrive. No need to bring friends. No need to be super outgoing. Just come as you are. 🫶 🌍 Locals • Travellers • Expats • Couples • Friends • Solo people Everyone is welcome. Come for good conversati…",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-13T17:30:00+02:00",
+   "location": "Online",
+   "summary": "We are working through *Build a Reasoning Model (From Scratch)* by Sebastian Raschka. During each meetup, we will discuss the key concepts from the chapter or pages under review. In this session we'll discuss the **Chapter 8. Distilling Reasoning Models for Efficient Reasoning.** Raschka provides a hands-on guide to understanding and building modern reasoning models. Starting with a conventional pretrained LLM, the book explores evaluation, inference-time reasoning techniques, reinforcement learning with verifiable rewards, and knowledge distillation. Please note that the session is not recorded, and participants are responsible for obtaining their own copy of the book. **Buy the book** (aff…",
    "first_seen": "2026-11-27T01:45:57.096878+00:00"
   },
   {
@@ -560,6 +456,32 @@
    "location": "Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens",
    "summary": "🗓️ Το **Causal Data Science Meetup της Αθήνας** σας περιμένει στις **10 Δεκεμβρίου, 7:00 μμ** για την **8η συνάντησή του**! Καλεσμένος μας ο [Ioannis Tsamardinos](https://www.iacm.forth.gr/people/tsama/), με θέμα ομιλίας **\"From Data to Decisions: Automating Causal Analysis at Scale\"**. Πώς μπορούμε να περάσουμε από την πρόβλεψη στην κατανόηση του γιατί συμβαίνει κάτι και, κυρίως, τι μπορούμε να κάνουμε για να το αλλάξουμε; Η ομιλία θα παρουσιάσει πώς το automated causal discovery μπορεί να απλοποιήσει αυτά τα ερωτήματα, μειώνοντας την ανάγκη για εξειδικευμένη γνώση και manual ανάλυση. Μέσα από το ETIA, μια νέα πλατφόρμα που συνδυάζει causal discovery και conversational AI, θα δούμε πώς μπορ…",
    "first_seen": "2026-11-25T08:43:55.583188+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/generative-ai-belgium/events/317367666",
+   "title": "Generative AI - AI As A Scientist",
+   "link": "https://www.meetup.com/generative-ai-belgium/events/317367666/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2026-12-02T19:30:00+02:00",
+   "location": "Online",
+   "summary": "Hey Everyone! 👋 **Location:** * On-site: Wintercircus, Miriam Makebaplein 2, 9000 Gent (next to De Krook) * Public Transport: 30 min. walk from Ghent Sint Pieters & Ghent Dampoort with public transport to \"Zuid\". * By bike: Parking on the street available. * By Car: Paid parking at Parking Zuid * Online: Zoom link in the event page. **Practicalities for the evening on Wednesday, December 2:** * 18:30: Doors Open, drinks * 19:00: Speaker Talks * 20:30: Networking & Drinks **Welcome to edition 17 of the Generative AI Belgium Meetup! 🚀** What should be the role of AI in scientific discovery? 🧬🧮 From AlphaFold 2's breakthrough in protein structure prediction in 2020 to AI systems tackling mathem…",
+   "first_seen": "2026-11-23T01:47:28.489831+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/woman-in-technogy-barcelona/events/315794325",
+   "title": "Online Networking for Woman in Tech (Europe)",
+   "link": "https://www.meetup.com/woman-in-technogy-barcelona/events/315794325/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2026-12-02T19:00:00+02:00",
+   "location": "Online",
+   "summary": "**Event Summary** 5 minutes. Two women. One spark. Online. Rotate through 1-on-1 video conversations with 15+ women in tech and find your next partner, mentor, co-founder, or collaborator, from wherever you are. **Description** Want to meet interesting women in tech without the pressure, and without leaving home? This is online speed networking: a gentle, human format where you have 1-on-1 conversations with women you’d actually want to know. No pitches. No performing. Just real talks with real people. **How it works:** We all meet in a group video call to say hello and set the tone. Then the platform pairs you with another woman in a private video room. You have 5 minutes to talk. Ask each …",
+   "first_seen": "2026-11-22T01:23:11.046598+00:00"
   },
   {
    "key": "url:https://meetup.com/club-futuristico-thessaloniki/events/317159503",
@@ -664,19 +586,6 @@
    "location": "Crete, Greece, Crete",
    "summary": "Tech conference in Crete, Greece",
    "first_seen": "2026-11-10T14:58:27.318863+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/d-c_powerbi/events/316998859",
-   "title": "What can you do with a DAX query? | Zoe Douglas",
-   "link": "https://www.meetup.com/d-c_powerbi/events/316998859/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-01T20:00:00+02:00",
-   "location": "Online",
-   "summary": "**What can you do with a DAX query? \\| Zoe Douglas** Power BI has a query language to get data out of the semantic model -- the DAX query. This is different from DAX formulas you find in calculated columns, tables, and measures. With DAX query view you can quickly use this to understand your data, try out new formulas, and troubleshoot formulas you already have. If you were ever curious about what a DAX query was or want to know more, come and find out! **Zoe Douglas, Product Manager at Microsoft** I am a product manager for Power BI at Microsoft. I focus on unlocking awesome features for visuals and dedicated to helping all customers get the most out of their data!",
-   "first_seen": "2026-11-08T10:29:27.370401+00:00"
   },
   {
    "key": "url:https://meetup.com/bucharest-xdevops-meetup-group/events/316850587",
