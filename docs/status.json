@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-02T02:49:40.665674+00:00",
-  "items": 53,
+  "built": "2026-12-03T02:31:00.471793+00:00",
+  "items": 63,
   "sources": [
     {
       "name": "Meetup — Athens tech",
@@ -53,13 +53,13 @@
     {
       "name": "ICT Plus",
       "fetched": 21,
-      "kept": 1,
+      "kept": 6,
       "error": ""
     },
     {
       "name": "Techgear",
       "fetched": 50,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
@@ -77,19 +77,19 @@
     {
       "name": "Naftemporiki",
       "fetched": 30,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
       "name": "Insider.gr",
       "fetched": 60,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
       "name": "Fortune Greece",
-      "fetched": 188,
-      "kept": 17,
+      "fetched": 232,
+      "kept": 19,
       "error": ""
     },
     {
@@ -107,7 +107,7 @@
     {
       "name": "Techmaniacs",
       "fetched": 12,
-      "kept": 2,
+      "kept": 3,
       "error": ""
     },
     {
