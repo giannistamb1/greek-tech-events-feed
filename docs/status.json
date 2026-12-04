@@ -1,11 +1,11 @@
 {
-  "built": "2026-12-03T02:31:00.471793+00:00",
-  "items": 63,
+  "built": "2026-12-04T04:27:22.993880+00:00",
+  "items": 50,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 12,
-      "kept": 12,
+      "fetched": 11,
+      "kept": 11,
       "error": ""
     },
     {
@@ -53,13 +53,13 @@
     {
       "name": "ICT Plus",
       "fetched": 21,
-      "kept": 6,
+      "kept": 3,
       "error": ""
     },
     {
       "name": "Techgear",
       "fetched": 50,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
@@ -71,25 +71,25 @@
     {
       "name": "EMEA.gr",
       "fetched": 15,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
       "name": "Naftemporiki",
       "fetched": 30,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
       "name": "Insider.gr",
       "fetched": 60,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
       "name": "Fortune Greece",
-      "fetched": 232,
-      "kept": 19,
+      "fetched": 216,
+      "kept": 10,
       "error": ""
     },
     {
@@ -101,13 +101,13 @@
     {
       "name": "Techblog",
       "fetched": 20,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
       "name": "Techmaniacs",
       "fetched": 12,
-      "kept": 3,
+      "kept": 2,
       "error": ""
     },
     {
@@ -118,9 +118,9 @@
     },
     {
       "name": "EU-Startups",
-      "fetched": 0,
+      "fetched": 10,
       "kept": 0,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.eu-startups.com/feed/"
+      "error": ""
     },
     {
       "name": "Tech.eu",
