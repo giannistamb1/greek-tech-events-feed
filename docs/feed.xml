@@ -6,25 +6,34 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 22:33:07 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 07:56:40 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
-<title>[05 Dec] Frontier AI, live: what changed this month and what holds up</title>
-<link>https://www.meetup.com/aumos-amsterdam-ai-builders-open-source/events/317491573/</link>
-<guid isPermaLink="false">url:https://meetup.com/aumos-amsterdam-ai-builders-open-source/events/317491573</guid>
-<pubDate>Fri, 04 Dec 2026 22:33:07 +0000</pubDate>
+<title>[18 Dec] Open Coffee Athens #131</title>
+<link>https://www.meetup.com/open-coffee-athens/events/317700093/</link>
+<guid isPermaLink="false">url:https://meetup.com/open-coffee-athens/events/317700093</guid>
+<pubDate>Sat, 05 Dec 2026 07:56:40 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 05 December 2026, 13:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;A live AumOS session for experienced engineers, researchers and senior practitioners. Level: Frontier. **What you will do:** Take apart two or three recent results in models, reasoning, agents or on-device AI; test one claim live on open models; and agree on the open research questions the community works on next. **Prerequisites:** Working knowledge of machine learning or LLM systems. A short pre-read goes to everyone who RSVPs. Newcomers are welcome to listen. **Take-away:** Shared notes, a reproduction notebook and a list of open research tracks you can join or lead. **Format:** 90 minutes, live online: a short teardown, a live test and open discussion. Want to present a result at a futur…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Benaki Museum - Pireos, Pireos 138, Athina 118 54, Greece, Athina, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Παρασκευή 18 Δεκεμβρίου, από τις 6 το απόγευμα ως αργά, σας περιμένουμε στο Μουσείο Μπενάκη της οδού Πειραιώς για καφέ και πολύ startup networking με εορταστική διάθεση! Επί σκηνής θα βρεθούν: – Ο **[Γιώργος Δημοσθένους](https://www.linkedin.com/in/georgedemosthenous/)**, ιδρυτής &amp;amp; CEO, Θα παρουσιάσει την **[Voda AI](https://voda.ai/)**. Η εταιρεία, με συνολική χρηματοδότηση $26 εκ. και 70 εργαζομένους, οι μισοί εκ των οποίων στην Ελλάδα και την Κύπρο, εξασφαλίζει την καλή λειτουργία δικτύων ύδρευσης σε 31 πολιτείες και 8 χώρες με την χρήση ΑΙ. – Η **[Ειρήνη Σλόσερ](https://www.linkedin.com/in/eirini-schlosser-60469916/)**, ιδρυτής &amp;amp; CEO, θα παρουσιάσει την **[Dyania Health](https://dyaniahe…&lt;/p&gt;</description>
 </item>
 <item>
-<title>Βουτιά στη Wall Street με βαρίδι την Nvidia και τις μετοχές τεχνητής νοημοσύνης</title>
-<link>https://www.naftemporiki.gr/finance/markets/2198842/voytia-sti-wall-street-me-varidi-tin-nvidia-kai-tis-metoches-technitis-noimosynis/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=voytia-sti-wall-street-me-varidi-tin-nvidia-kai-tis-metoches-technitis-noimosynis</link>
-<guid isPermaLink="false">url:https://naftemporiki.gr/finance/markets/2198842/voytia-sti-wall-street-me-varidi-tin-nvidia-kai-tis-metoches-technitis-noimosynis</guid>
-<pubDate>Fri, 04 Dec 2026 21:37:29 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.naftemporiki.gr/feed/">Naftemporiki</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Naftemporiki · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Στο «κόκκινο» έκλεισαν και οι τρεις βασικοί χρηματιστηριακοί δείκτες στη Wall Street στην τελευταία συνεδρίαση της εβδομάδας, καθώς εντάθηκαν οι πιέσεις στις μετοχές που συνδέονται με την τεχνητή νοημοσύνη. Ο… Βουτιά στη Wall Street με βαρίδι την Nvidia και τις μετοχές τεχνητής νοημοσύνης - Η ΝΑΥΤΕΜΠΟΡΙΚΗ&lt;/p&gt;</description>
+<title>[05 Dec] Azure Databricks Data Engineering Workshop (Part1: Setup)</title>
+<link>https://www.meetup.com/azure-databricks-in-60-days/events/317564520/</link>
+<guid isPermaLink="false">url:https://meetup.com/azure-databricks-in-60-days/events/317564520</guid>
+<pubDate>Sat, 05 Dec 2026 07:56:40 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 05 December 2026, 15:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;**Unlock the Power of Azure Databricks + Cloud Storage** **If you're a Data Professional (or aspiring to be one)** **We'll walk through:** **→ Set Up Databricks &amp;amp; connect cloud storage** **→ Real world data ingestion patterns** **→ Integrating Power Bl to Databricks** **→ Integrating GitHub to Databricks for CI/CD** **→ Best practices for scaling your data architecture**&lt;/p&gt;</description>
+</item>
+<item>
+<title>[14 Dec] AI Builders SKG - Meetup #3</title>
+<link>https://www.meetup.com/ai-builders-skg/events/317703447/</link>
+<guid isPermaLink="false">url:https://meetup.com/ai-builders-skg/events/317703447</guid>
+<pubDate>Sat, 05 Dec 2026 07:56:40 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 14 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; OK!Thess, ΚΥΔΩΝΙΩΝ 2, όπισθεν Σοφούλη 30, Thessaloniki 546 55, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;This time, at **AI Builders SKG** we'll try something a little different. On Monday, December 14. Two live follow-along sessions, both starting at 18:15. Pick whichever sounds more fun. We'll go step by step, so you can try things as we go or just watch and ask questions. It's fine if the tools are new to you. **Can your agent run the playbook? - Software Factories** Your team has a playbook for shipping software, even if half of it lives in your head. What if an agent could run those plays? Follow along and see how much of your everyday routine you could hand over to a software factory while you call the shots on what to build and why. **A match made in SQL? - Apache Gravitino** Your agent …&lt;/p&gt;</description>
 </item>
 <item>
 <title>Ο Χάρης Θεοχάρης στο 2ο Greece - Türkiye Hackathon στην Κωνσταντινούπολη</title>
@@ -252,15 +261,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 05 December 2026, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[18 Dec] AI Reliability On-Call Handoffs + Sovereign Open-Weight AI in Europe</title>
-<link>https://www.meetup.com/the-devops-world-meetup-group/events/317409557/</link>
-<guid isPermaLink="false">url:https://meetup.com/the-devops-world-meetup-group/events/317409557</guid>
-<pubDate>Fri, 04 Dec 2026 04:27:22 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 19:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;* 18:30 - 18:35 – Welcome, Community updates and Intro * 18:35 - 19:10 – Topic 1 **Speaker**: Max Karambelas and George Trammell **Topic Title:** Can Your AI Assistant Pass the On-Call Handoff? The runbook says “roll out to everyone.” Last week's postmortem says “start at 5%.” Which one will your AI follow? **Details**: Your AI assistant can read the payments runbook. It can't know what you learned on call last Friday until you tell it. The runbook says to roll out to everyone. You know to start with 5% of traffic and watch the payment error rate before going further. Re-prompting fixes the plan in front of you. The engineer on the next shift still has to know what to type. In this live demo…&lt;/p&gt;</description>
-</item>
-<item>
 <title>Η AI θα δημιουργήσει εκατομμύρια θέσεις εργασίας έως το 2032 – Ποια είναι όμως η μεγάλη «παγίδα»</title>
 <link>https://www.fortunegreece.com/article/i-ai-tha-dimiourgisei-ekatommiria-theseis-ergasias-eos-to-2032-poia-einai-omos-i-megali-pagida/</link>
 <guid isPermaLink="false">url:https://fortunegreece.com/article/i-ai-tha-dimiourgisei-ekatommiria-theseis-ergasias-eos-to-2032-poia-einai-omos-i-megali-pagida</guid>
@@ -306,40 +306,13 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 05 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Πλατεία Θεάτρου, Καφέ / Μπαρ/Εστιατόριο, Eth. Aminis 4, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Σας προσκαλούμε στο social meet-up του Greek Cryptocurrency Community το Σάββατο 5/12/26 και ώρα 18:00. Το meet-up θα διεξαχθεί στη Θεσσαλονίκη στο Καφέ Πλατείας Θεάτρου, επί της οδού Εθνικής Αμύνης, αριθμός 4.&lt;/p&gt;</description>
 </item>
 <item>
-<title>Kering: Στόχος ο διπλασιασμός του τζίρου στα κοσμήματα έως το 2030 – Στα 700 εκατ. ευρώ ο πήχης για την Gucci</title>
-<link>https://www.fortunegreece.com/article/kering-stoxos-o-diplasiasmos-tou-tzirou-sta-kosmimata-eos-to-2030-sta-700-ekat-evro-o-pixis-gia-tin-gucci/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/kering-stoxos-o-diplasiasmos-tou-tzirou-sta-kosmimata-eos-to-2030-sta-700-ekat-evro-o-pixis-gia-tin-gucci</guid>
-<pubDate>Wed, 02 Dec 2026 16:02:00 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Στην πρώτη της ενημερωτική εκδήλωση επενδυτών αφιερωμένη αποκλειστικά στην κοσμηματοποιία, ο γαλλικός όμιλος πολυτελείας παρουσίασε το πλάνο για διψήφια λειτουργικά περιθώρια και επέκταση του δικτύου σε 275 καταστήματα.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Η Pylones Hellas ανακοινώνει τη συνεργασία της με τη Mitratech, ενισχύοντας τις λύσεις Governance, Risk &amp; Compliance στην ελληνική αγορά</title>
-<link>https://www.fortunegreece.com/article/i-pylones-hellas-anakoinonei-ti-sinergasia-tis-me-ti-mitratech-enisxiontas-tis-liseis-governance-risk-compliance-stin-elliniki-agora/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/i-pylones-hellas-anakoinonei-ti-sinergasia-tis-me-ti-mitratech-enisxiontas-tis-liseis-governance-risk-compliance-stin-elliniki-agora</guid>
-<pubDate>Wed, 02 Dec 2026 14:54:31 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Σε ένα περιβάλλον όπου οι κανονιστικές απαιτήσεις μεταβάλλονται διαρκώς, οι ψηφιακοί κίνδυνοι αυξάνονται και οι επιχειρήσεις εξαρτώνται όλο και περισσότερο από ένα σύνθετο δίκτυο προμηθευτών και εξωτερικών συνεργατών, η ενιαία διαχείριση του κινδύνου γίνεται απαραίτητη.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Μητσοτάκης για την τεχνητή νοημοσύνη: «Μην πιστεύετε πάντα αυτό που σας σερβίρει ο αλγόριθμος»</title>
-<link>https://www.fortunegreece.com/article/mitsotakis-gia-tin-texniti-noimosini-min-pistevete-panta-afto-pou-sas-servirei-o-algorithmos/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/mitsotakis-gia-tin-texniti-noimosini-min-pistevete-panta-afto-pou-sas-servirei-o-algorithmos</guid>
-<pubDate>Wed, 02 Dec 2026 13:16:37 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ο πρωθυπουργός προειδοποίησε για τα deepfakes, τις ψηφιακές απάτες και την παραπληροφόρηση, μιλώντας σε περισσότερους από 800 μαθητές στην ημερίδα «Κριτική Σκέψη ON» στο ΟΑΚΑ.&lt;/p&gt;</description>
-</item>
-<item>
 <title>[19 Dec] AI on AWS from Concept to Application</title>
 <link>https://www.meetup.com/aws-aleppo-user-group/events/317615679/</link>
 <guid isPermaLink="false">url:https://meetup.com/aws-aleppo-user-group/events/317615679</guid>
 <pubDate>Tue, 01 Dec 2026 05:50:53 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 10:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AWS User Group Aleppo | Meetup 8 Join us online on Saturday, December 19, 2026, at 11:00 AM (Syria Time) for an exciting technical meetup titled: *AI on AWS from Concept to Application* An interactive technical session exploring Artificial Intelligence, Machine Learning, and Generative AI. We will discover how to select the right AWS AI services for different business requirements through practical scenarios that bridge theoretical concepts and real-world applications. 🎯 Agenda • AI, Machine Learning, Generative AI &amp;amp; RAG. • Choosing the Right AWS AI Services. • Amazon Bedrock &amp;amp; Foundation Models. • Amazon Q Developer &amp;amp; Amazon SageMaker AI. • Responsible AI &amp;amp; Security. • Scenario Quiz &amp;amp; Q&amp;amp;A. …&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 10:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AWS User Group Aleppo | Meetup 8 Join us online on Saturday, December 19, 2026, at 11:00 AM (Syria Time) for an exciting technical meetup titled: *AI on AWS from Concept to Application* An interactive technical session exploring Artificial Intelligence, Machine Learning, and Generative AI. We will discover how to select the right AWS AI services for different business requirements through practical scenarios that bridge theoretical concepts and real-world applications. 🎯 Agenda • AI, Machine Learning, Generative AI &amp;amp; RAG. • Choosing the Right AWS AI Services. • Amazon Bedrock &amp;amp; Foundation Models. • Amazon Q Developer &amp;amp; Amazon SageMaker AI. • Responsible AI &amp;amp; Security. • Scenario Quiz &amp;amp; Q&amp;amp;A. …&lt;/p&gt;</description>
 </item>
 <item>
 <title>[15 Dec] Local AI Installfest</title>
@@ -349,15 +322,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 15 December 2026, 18:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Agile Actors, Eth. Antistaseos 62a, Chalandri 152 31, Greece, Chalandri, Chalandri&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;The big AI Labs have taken the world by storm. AI is being used everywhere - not just for writing code. But while frontier models only run in data centers, we don't need frontier models for our everyday tasks! And we certainly don't need to give *ALL* of our personal data to the AI Labs. Come see first hand what you can do with a model you can run at home, today! All you need is some curiosity and the will to explore alternatives ! Remember: there is always another way! ;) We've been using self-hosted models for: * web research, * online shopping, * groceries, * debugging home automations / homelab, * general fun with AI (just ask your (friends') kids!) **How we'll spend the evening** * **Br…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[14 Dec] Women On the RISE Speed Networking</title>
-<link>https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316060527/</link>
-<guid isPermaLink="false">url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316060527</guid>
-<pubDate>Mon, 30 Nov 2026 00:23:34 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 14 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[09 Dec] Agentic debugging best practices</title>
@@ -374,8 +338,8 @@
 <guid isPermaLink="false">url:https://meetup.com/func-prog-sweden/events/317047537</guid>
 <pubDate>Fri, 27 Nov 2026 23:29:49 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 14 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Welcome to the eighth online Func Prog Sweden MeetUp 2026 This MeetUp will be streamed live online on the Func Prog Sweden YouTube channel: https://www.youtube.com/c/FuncProgSweden The program starts at 18:00. * Intro by Magnus Sedlacek * Soccer Analytics with F# by Sudipta Mukherjee * Welcome to Karuta: Logic Programming on the BEAM! by Eduardo Lemos **Soccer Analytics with F#** Modern soccer generates vast amounts of spatial and event-based tracking data, yet transforming raw coordinates into meaningful tactical insight is often hindered by mutable state and brittle imperative scripts. This talk explores how F# and Plotly.NET enable a clean, composable, and reproducible pipeline for explor…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 14 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Welcome to the eighth online Func Prog Sweden MeetUp 2026 This MeetUp will be streamed live online on the Func Prog Sweden YouTube channel: https://www.youtube.com/c/FuncProgSweden The program starts at 18:00. * Intro by Magnus Sedlacek * Soccer Analytics with F# by Sudipta Mukherjee * Welcome to Karuta: Logic Programming on the BEAM! by Eduardo Lemos **Soccer Analytics with F#** Modern soccer generates vast amounts of spatial and event-based tracking data, yet transforming raw coordinates into meaningful tactical insight is often hindered by mutable state and brittle imperative scripts. This talk explores how F# and Plotly.NET enable a clean, composable, and reproducible pipeline for explor…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[18 Dec] Kubernetes Athens vol29</title>
@@ -493,6 +457,15 @@
 <category>Conferences &amp; expos</category>
 <source url="https://dev.events/EU/GR/tech">dev.events — Greece</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 19 July 2027, 03:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Crete, Greece, Crete&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; dev.events — Greece · Conferences &amp;amp; expos&lt;/p&gt;&lt;p&gt;Tech conference in Crete, Greece&lt;/p&gt;</description>
+</item>
+<item>
+<title>[11 Dec] AI for DevOps &amp; SRE: From Impressive Demos to Operational Trust</title>
+<link>https://www.meetup.com/bucharest-xdevops-meetup-group/events/316850587/</link>
+<guid isPermaLink="false">url:https://meetup.com/bucharest-xdevops-meetup-group/events/316850587</guid>
+<pubDate>Thu, 05 Nov 2026 23:41:04 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 11 December 2026, 21:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AI for DevOps &amp;amp; SRE: From Impressive Demos to Operational Trust What would make you trust an AI agent with operational changes? An agent can generate a valid command and still misunderstand the objective. It can mistake missing telemetry for a healthy service, or choose an action outside the scope you authorized. How do we recognize these failures before they affect real systems? Join Bucharest XDevOps Meetup for a practical, vendor-neutral session exploring the risks of AI-assisted operations and the controls that help manage them. We’ll work through three synthetic scenarios in isolated environments: 1. The command is valid, but the objective is wrong. 2. The query returns no data, but the…&lt;/p&gt;</description>
 </item>
 <item>
 <title>Zero-Waste Entrepreneurship Hackathon: Οι νέοι δημιουργούν βιώσιμες επιχειρηματικές ιδέες για ένα πιο κυκλικό μέλλον</title>
