@@ -1,7 +1,46 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-06T07:42:49.680863+00:00",
+ "built": "2026-12-06T17:56:57.813793+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317542496",
+   "title": "Saturday Social at Mint Bar – Meet, Talk & See Where the Night Goes",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317542496/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2026-12-12T21:30:00+02:00",
+   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
+   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
+   "first_seen": "2026-12-06T17:56:57.813793+00:00"
+  },
+  {
+   "key": "url:https://fortunegreece.com/article/texniti-noimosini-pos-allazei-to-marketing-oi-5-000-ores-ergasias-pou-exoikonomei-mia-etaireia-kathe-mina",
+   "title": "Τεχνητή νοημοσύνη: Πώς αλλάζει το marketing – Οι 5.000 ώρες εργασίας που εξοικονομεί μια εταιρεία κάθε μήνα",
+   "link": "https://www.fortunegreece.com/article/texniti-noimosini-pos-allazei-to-marketing-oi-5-000-ores-ergasias-pou-exoikonomei-mia-etaireia-kathe-mina/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η AI αυτοματοποιεί καθημερινές εργασίες και αλλάζει τις απαιτήσεις από τα στελέχη marketing, φέρνοντας την επιχειρηματική ανάπτυξη στο επίκεντρο.",
+   "first_seen": "2026-12-06T17:00:26+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/windscribe-hydra",
+   "title": "Windscribe Hydra: Το νέο δωρεάν εργαλείο που κάνει αόρατο το VPN σου",
+   "link": "https://techmaniacs.gr/windscribe-hydra/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Το Windscribe, το γνωστό VPN που χρησιμοποιούμε πάρα πολύ και εδώ στην Ελλάδα, παρουσίασε πριν από μερικές ημέρες ένα νέο εργαλείο ανοιχτού κώδικα, το οποίο υπόσχεται να κρύψει τη χρήση του VPN μας από τα συστήματα μπλοκαρίσματος. Ο λόγος για το Windscribe Hydra, ένα ελαφρύ εργαλείο με μικρό footprint που λειτουργεί αυτή τη στιγμή σε […] The post Windscribe Hydra: Το νέο δωρεάν εργαλείο που κάνει αόρατο το VPN σου appeared first on Techmaniacs .",
+   "first_seen": "2026-12-06T15:08:11+00:00"
+  },
   {
    "key": "url:https://meetup.com/rust-berlin/events/317328457",
    "title": "Rust Hack and Learn",
@@ -16,17 +55,17 @@
    "first_seen": "2026-12-06T07:42:49.680863+00:00"
   },
   {
-   "key": "url:https://meetup.com/developer-group-ahlen/events/317510514",
-   "title": "Build with AI: TPU Learning Club | Week 1: Why TPU? (CPU vs. GPU vs. TPU)",
-   "link": "https://www.meetup.com/developer-group-ahlen/events/317510514/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-19T16:00:00+02:00",
-   "location": "Online",
-   "summary": "Build with AI: TPU Learning Club 🚀 Beginner-friendly comparison of CPU vs. GPU vs. TPU, hardware acceleration basics, and our 8-week hands-on study roadmap. ⚡Week 1: Under the Hood of AI Compute. Why TPU? (CPU vs. GPU vs. TPU) 🌐 Format: Online Session (GDG Ahlen & GDG Münster) 🎟️ Free registration: beginner-friendly, zero cloud setup required! 📅 Date: Saturday, December 19, 2026 ⏰ Time: 3:00 PM - 4:00 PM (GMT+1) 💡 What We’ll Cover in Week 1: Club Orientation & 8-Week Roadmap: How our collaborative study group progresses from hardware basics to JAX, Keras 3, TorchTPU, and serving Gemma models with vLLM. CPU vs. GPU vs. TPU: How each processor handles matrix computations and why Google built d…",
-   "first_seen": "2026-12-06T07:42:49.680863+00:00"
+   "key": "url:https://startupper.gr/international/289127/afstralia-pano-apo-15-ekat-logariasmous-efivon-kato-ton-16-eton-diegrapse-i-meta-mesa-se-enan-chrono",
+   "title": "Αυστραλία: Πάνω από 1,5 εκατ. λογαριασμούς εφήβων κάτω των 16 ετών διέγραψε η Meta μέσα σε έναν χρόνο",
+   "link": "https://startupper.gr/international/289127/afstralia-pano-apo-15-ekat-logariasmous-efivon-kato-ton-16-eton-diegrapse-i-meta-mesa-se-enan-chrono/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Τον αποκλεισμό 1.536.000 λογαριασμών χρηστών κάτω των 16 ετών στο Facebook και το Instagram από τον Δεκέμβριο του 2025 μέχρι σήμερα ανακοίνωσε η Meta σε έκθεση συμμόρφωσης που δημοσιοποίησε σήμερα, έναν ακριβώς χρόνο μετά την έναρξη ισχύος του πρωτοποριακού νόμου της Αυστραλίας που απαγορεύει την πρόσβαση των ανηλίκων στα social media The post Αυστραλία: Πάνω από 1,5 εκατ. λογαριασμούς εφήβων κάτω των 16 ετών διέγραψε η Meta μέσα σε έναν χρόνο appeared first on STARTUPPER .",
+   "first_seen": "2026-12-06T06:02:38+00:00"
   },
   {
    "key": "url:https://techgear.gr/akoystika-me-aisthitires-radiokymaton-tis-tacit-metatrepoyn-ti-siopili-omilia-se-keimeno-51600",
@@ -40,19 +79,6 @@
    "location": "",
    "summary": "Η Tacit παρουσιάζει ακουστικά $499 με αισθητήρες ραδιοκυμάτων που μετατρέπουν τη σιωπηλή ομιλία σε κείμενο μέσω AI. Δείτε χαρακτηριστικά και διάθεση.",
    "first_seen": "2026-12-05T20:19:00+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/i-revolut-anevazei-tin-epivraveysi-sta-70-eyro-me-nea-syndyastiki-domi",
-   "title": "Η Revolut ανεβάζει την επιβράβευση στα 70 ευρώ με νέα συνδυαστική δομή",
-   "link": "https://techmaniacs.gr/i-revolut-anevazei-tin-epivraveysi-sta-70-eyro-me-nea-syndyastiki-domi/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Αυξάνεται η επιβράβευση της Revolut για τους ιδιώτες χρήστες που φέρνουν νέες εγγραφές στην εφαρμογή. Όπως διαπίστωσε το Techmaniacs.gr, το συνολικό ποσό ανά πρόσκληση για πρώτη φορά στον δικό μας λογαριασμό φτάνει πλέον τα 70€ μέσα από μια νέα συνδυαστική δομή: 50€ από την ολοκλήρωση των βασικών βημάτων εγγραφής του νέου χρήστη και επιπλέον 20€ […] The post Η Revolut ανεβάζει την επιβράβευση στα 70 ευρώ με νέα συνδυαστική δομή appeared first on Techmaniacs .",
-   "first_seen": "2026-12-05T18:36:04+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/business-monitor-ta-highlights-tis-sizitisis-mitsotaki-me-tous-40under40-o-emmanouil-karalis-kai-o-spot-sto-ceo-initiative",
@@ -170,45 +196,6 @@
    "location": "",
    "summary": "Νικήτρια στην κατηγορία SaaS των Startupper Awards 2026 αναδείχθηκε η Workadu, δημιουργός μιας συνδρομητικής πλατφόρμας που συγκεντρώνει σε ενιαίο περιβάλλον χωρίς πολύπλοκη παραμετροποίηση τις βασικές λειτουργίες μικρών επιχειρήσεων, από ηλεκτρονική τιμολόγηση και διαβίβαση στο myDATA έως ηλεκτρονικά καταστήματα, συστήματα κρατήσεων και ιστοσελίδες, εξυπηρετώντας πάνω από 12.000 επαγγελματίες. Τον Μάρτιο του 2026 οι επιχειρηματίες Θοδωρής Κούνας […] The post Startupper Awards 2026 – SaaS: Workadu appeared first on STARTUPPER .",
    "first_seen": "2026-12-04T16:20:38+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/news/288947/startupper-awards-2026-bio-tech-phosprint",
-   "title": "Startupper Awards 2026 – Bio tech: PhosPrint",
-   "link": "https://startupper.gr/news/288947/startupper-awards-2026-bio-tech-phosprint/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Το βραβείο Bio tech στα Startupper Awards 2026 κατέκτησε η PhosPrint, τεχνοβλαστός του Ινστιτούτου Επικοινωνιών και Υπολογιστικών Συστημάτων του Εθνικού Μετσόβιου Πολυτεχνείου με έδρα το Τεχνολογικό Πάρκο «Λεύκιππος». Η εταιρεία αναπτύσσει συστήματα βιοεκτύπωσης λέιζερ μέσω της μεθόδου LIFT, τοποθετώντας ανέπαφα και με ακρίβεια μικρομέτρων ζωντανά αυτόλογα κύτταρα του ασθενούς απευθείας στον ιστό κατά τη διάρκεια […] The post Startupper Awards 2026 – Bio tech: PhosPrint appeared first on STARTUPPER .",
-   "first_seen": "2026-12-04T16:05:01+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/news/288985/startupper-awards-2026-impact-evenly",
-   "title": "Startupper Awards 2026 – Impact: Evenly",
-   "link": "https://startupper.gr/news/288985/startupper-awards-2026-impact-evenly/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Δεύτερη διάκριση στη βραδιά των Startupper Awards 2026, στην κατηγορία Impact, απέσπασε η Evenly για την τεχνολογία συμπεριληπτικής επικοινωνίας που αναπτύσσει, καταργώντας τα εμπόδια για κωφούς και βαρήκοους, άτομα με δυσκολίες όρασης ή κατανόησης, ηλικιωμένους και αλλόγλωσσους πολίτες. Μέσω απλού συνδέσμου ή κωδικού QR χωρίς εγκατάσταση εφαρμογής, παρέχει αυτόματο υποτιτλισμό, αμφίδρομη μετάφραση, μετατροπή κειμένου σε […] The post Startupper Awards 2026 – Impact: Evenly appeared first on STARTUPPER .",
-   "first_seen": "2026-12-04T15:47:59+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/news/288938/startupper-awards-2026-ed-tech-puberry",
-   "title": "Startupper Awards 2026 – Ed tech: Puberry",
-   "link": "https://startupper.gr/news/288938/startupper-awards-2026-ed-tech-puberry/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Στην κατηγορία Ed tech των Startupper Awards 2026 βραβεύτηκε η Puberry, μια ψηφιακή πλατφόρμα αγωγής υγείας για μαθητές από το νηπιαγωγείο έως το λύκειο, η οποία μετατρέπει ζητήματα σωματικής και ψυχικής υγείας σε διαδραστικά μαθήματα και παιχνίδια με τη βοήθεια τεχνητής νοημοσύνης. Σχεδιασμένη σε συνεργασία με επαγγελματίες υγείας, διαθέτει διακριτά περιβάλλοντα για μαθητές, εκπαιδευτικούς και […] The post Startupper Awards 2026 – Ed tech: Puberry appeared first on STARTUPPER .",
-   "first_seen": "2026-12-04T15:33:33+00:00"
   },
   {
    "key": "url:https://meetup.com/dddgreece/events/317693662",
@@ -403,6 +390,19 @@
    "starts": "2026-12-15T18:30:00+02:00",
    "location": "Agile Actors, Eth. Antistaseos 62a, Chalandri 152 31, Greece, Chalandri, Chalandri",
    "summary": "The big AI Labs have taken the world by storm. AI is being used everywhere - not just for writing code. But while frontier models only run in data centers, we don't need frontier models for our everyday tasks! And we certainly don't need to give *ALL* of our personal data to the AI Labs. Come see first hand what you can do with a model you can run at home, today! All you need is some curiosity and the will to explore alternatives ! Remember: there is always another way! ;) We've been using self-hosted models for: * web research, * online shopping, * groceries, * debugging home automations / homelab, * general fun with AI (just ask your (friends') kids!) **How we'll spend the evening** * **Br…",
+   "first_seen": "2026-11-30T00:23:34.142057+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316060527",
+   "title": "Women On the RISE Speed Networking",
+   "link": "https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316060527/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-14T20:00:00+02:00",
+   "location": "Online",
+   "summary": "Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!",
    "first_seen": "2026-11-30T00:23:34.142057+00:00"
   },
   {

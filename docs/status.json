@@ -1,11 +1,11 @@
 {
-  "built": "2026-12-06T07:42:49.680863+00:00",
+  "built": "2026-12-06T17:56:57.813793+00:00",
   "items": 52,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 11,
-      "kept": 11,
+      "fetched": 12,
+      "kept": 12,
       "error": ""
     },
     {
@@ -47,7 +47,7 @@
     {
       "name": "Startupper",
       "fetched": 10,
-      "kept": 8,
+      "kept": 6,
       "error": ""
     },
     {
@@ -88,8 +88,8 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 116,
-      "kept": 6,
+      "fetched": 148,
+      "kept": 7,
       "error": ""
     },
     {
