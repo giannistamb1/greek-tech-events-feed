@@ -1,7 +1,46 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-05T18:05:44.026687+00:00",
+ "built": "2026-12-06T00:11:24.224322+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/gdg-essex/events/316870905",
+   "title": "TPU Learning Club: High-Performance AI — Build, Optimize & Scale",
+   "link": "https://www.meetup.com/gdg-essex/events/316870905/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-02-20T16:00:00+02:00",
+   "location": "Online",
+   "summary": "🚀 TPU Learning Club: High-Performance AI — Build, Optimize & Scale A Virtual Event Series Organized by GDG Essex-Comming soon... Unlocking high performance and scaling modern AI models starts with mastering hardware acceleration. GDG Essex is proud to launch the TPU Learning Club—a virtual community campaign created to help developers, ML engineers, researchers, and cloud practitioners build, optimize, and scale deep learning workloads on Google Cloud TPUs. Rather than a single event, this multi-part series provides a practical, hands-on learning journey across the key technologies powering today's AI infrastructure. 🎯 What We'll Explore Across the Series 🔷 TPU Hardware & Architecture: Silic…",
+   "first_seen": "2026-12-06T00:11:24.224322+00:00"
+  },
+  {
+   "key": "url:https://techgear.gr/akoystika-me-aisthitires-radiokymaton-tis-tacit-metatrepoyn-ti-siopili-omilia-se-keimeno-51600",
+   "title": "Ακουστικά με αισθητήρες ραδιοκυμάτων της Tacit μετατρέπουν τη σιωπηλή ομιλία σε κείμενο",
+   "link": "https://www.techgear.gr/akoystika-me-aisthitires-radiokymaton-tis-tacit-metatrepoyn-ti-siopili-omilia-se-keimeno-51600",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techgear",
+   "source_url": "https://www.techgear.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Η Tacit παρουσιάζει ακουστικά $499 με αισθητήρες ραδιοκυμάτων που μετατρέπουν τη σιωπηλή ομιλία σε κείμενο μέσω AI. Δείτε χαρακτηριστικά και διάθεση.",
+   "first_seen": "2026-12-05T20:19:00+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/i-revolut-anevazei-tin-epivraveysi-sta-70-eyro-me-nea-syndyastiki-domi",
+   "title": "Η Revolut ανεβάζει την επιβράβευση στα 70 ευρώ με νέα συνδυαστική δομή",
+   "link": "https://techmaniacs.gr/i-revolut-anevazei-tin-epivraveysi-sta-70-eyro-me-nea-syndyastiki-domi/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Αυξάνεται η επιβράβευση της Revolut για τους ιδιώτες χρήστες που φέρνουν νέες εγγραφές στην εφαρμογή. Όπως διαπίστωσε το Techmaniacs.gr, το συνολικό ποσό ανά πρόσκληση για πρώτη φορά στον δικό μας λογαριασμό φτάνει πλέον τα 70€ μέσα από μια νέα συνδυαστική δομή: 50€ από την ολοκλήρωση των βασικών βημάτων εγγραφής του νέου χρήστη και επιπλέον 20€ […] The post Η Revolut ανεβάζει την επιβράβευση στα 70 ευρώ με νέα συνδυαστική δομή appeared first on Techmaniacs .",
+   "first_seen": "2026-12-05T18:36:04+00:00"
+  },
   {
    "key": "url:https://fortunegreece.com/article/business-monitor-ta-highlights-tis-sizitisis-mitsotaki-me-tous-40under40-o-emmanouil-karalis-kai-o-spot-sto-ceo-initiative",
    "title": "Business Monitor: Τα highlights της συζήτησης Μητσοτάκη με τους 40UNDER40, ο Εμμανουήλ Καραλής και ο Spot στο CEO Initiative",
@@ -40,19 +79,6 @@
    "location": "",
    "summary": "«Οι δεσμεύσεις που έχουμε αναλάβει απέναντι στους πολίτες έως το 2030 είναι ενταγμένες στον Πολυετή Δημοσιονομικό Προγραμματισμό, είναι δημοσιονομικά διασφαλισμένες και θα τηρηθούν». Αυτό δηλώνει σε συνέντευξή του στην εφημερίδα… Κυρ. Πιερρακάκης: Επίδομα καυσίμων και τον Δεκέμβριο - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
    "first_seen": "2026-12-05T15:37:52+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/gov-gr-wallet-den-leitoyrgei",
-   "title": "Gov.gr Wallet: Οι 6 περιπτώσεις που δεν λειτουργεί για κανέναν",
-   "link": "https://techmaniacs.gr/gov-gr-wallet-den-leitoyrgei/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Το Gov.gr Wallet αποτελεί το μέσο στο οποίο αποθηκεύουμε την ψηφιακή μας ταυτότητα, αλλά και την άδεια οδήγησης, όπως και πλήθος άλλων εγγράφων, ενώ θα αναβαθμιστεί σημαντικά ως προς την λειτουργία του από το 2027. Και ενώ θα μπορούσαμε να το θεωρήσουμε σαν ένα ελληνικό Google Wallet, χωρίς βέβαια τη δυνατότητα προσθήκης καρτών, έχει συγκεκριμένους […] The post Gov.gr Wallet: Οι 6 περιπτώσεις που δεν λειτουργεί για κανέναν appeared first on Techmaniacs .",
-   "first_seen": "2026-12-05T09:17:58+00:00"
   },
   {
    "key": "url:https://meetup.com/open-coffee-athens/events/317700093",
@@ -354,32 +380,6 @@
    "first_seen": "2026-12-04T07:03:07+00:00"
   },
   {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317444384",
-   "title": "Saturday Social at Mint Bar – International Mingle event",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317444384/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-05T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
-   "first_seen": "2026-12-04T04:27:22.993880+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317444349",
-   "title": "Saturday Social at Mint Bar – Meet, Talk & See Where the Night Goes",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317444349/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-05T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
-   "first_seen": "2026-12-04T04:27:22.993880+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/i-ai-tha-dimiourgisei-ekatommiria-theseis-ergasias-eos-to-2032-poia-einai-omos-i-megali-pagida",
    "title": "Η AI θα δημιουργήσει εκατομμύρια θέσεις εργασίας έως το 2032 – Ποια είναι όμως η μεγάλη «παγίδα»",
    "link": "https://www.fortunegreece.com/article/i-ai-tha-dimiourgisei-ekatommiria-theseis-ergasias-eos-to-2032-poia-einai-omos-i-megali-pagida/",
@@ -523,19 +523,6 @@
    "first_seen": "2026-11-27T12:36:08.638804+00:00"
   },
   {
-   "key": "url:https://meetup.com/llm-reading-club/events/317550479",
-   "title": "Build a Reasoning Model (From Scratch)",
-   "link": "https://www.meetup.com/llm-reading-club/events/317550479/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-12T17:30:00+02:00",
-   "location": "Online",
-   "summary": "Join us for the **final session in our reading series** on *Build a Reasoning Model (From Scratch)* by Sebastian Raschka. We’ll cover **Chapter 8. Distilling Reasoning Models for Efficient Reasoning,** the final chapter of the book, which asks how we can teach a smaller language model to solve math problems by distilling reasoning skills from a stronger model. **Chapter presentation with Sonny Mupfuni : 90 minutes** Sonny will walk us through all nine sections of the chapter. 8.1 Introducing model distillation for reasoning tasks 8.2 Generating a dataset for reasoning distillation 8.3 Loading the MATH training dataset for distillation 8.4 Building training examples 8.5 Loading a pretrained m…",
-   "first_seen": "2026-11-27T01:45:57.096878+00:00"
-  },
-  {
    "key": "url:https://meetup.com/skg-js/events/317582373",
    "title": "SKG JS Meetup #10: Markets & Modernization",
    "link": "https://www.meetup.com/skg-js/events/317582373/",
@@ -677,19 +664,6 @@
    "location": "",
    "summary": "Μια ολοήμερη δράση βιώσιμης επιχειρηματικότητας, καινοτομίας και συνεργασίας έρχεται στις 27 Νοεμβρίου στην Περαία, με δωρεάν συμμετοχή για νέους και νέες 18-30 ετών. To InfinityGreece, με τη συνδιοργάνωση του Δήμου Θερμαϊκού και του Δημοτικού Συμβουλίου Νέων Θερμαϊκού, παρουσιάζει το Zero-Waste Entrepreneurship Hackathon (ZWE Hackathon), μια ολοήμερη εκπαιδευτική και συμμετοχική δράση που συνδέει τη νεανική επιχειρηματικότητα […]",
    "first_seen": "2026-11-02T17:31:07+00:00"
-  },
-  {
-   "key": "url:https://stayhappening.com/e/techniques-2026-charlotte-de-witte-in-athens-E2ISYR0NXM5",
-   "title": "TECHNIQUES 2026: CHARLOTTE DE WITTE IN ATHENS",
-   "link": "https://stayhappening.com/e/techniques-2026-charlotte-de-witte-in-athens-E2ISYR0NXM5",
-   "kind": "events",
-   "category": "Aggregator",
-   "source": "Stayhappening — Athens",
-   "source_url": "https://www.stayhappening.com/athens",
-   "starts": "2026-12-05T00:00:00+02:00",
-   "location": "Telekom Center Athens, Λεωφόρος Ολυμπιονίκη Σπύρου Λούη, κλειστό γήπεδο μπάσκετ \"Telekom Center Athens\", Amaroúsion, Greece, Athens",
-   "summary": "",
-   "first_seen": "2026-10-08T10:58:00.575311+00:00"
   },
   {
    "key": "url:https://dev.events/conferences/principal-developer-online-5-2022",

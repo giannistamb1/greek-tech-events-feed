@@ -1,11 +1,11 @@
 {
-  "built": "2026-12-05T18:05:44.026687+00:00",
-  "items": 57,
+  "built": "2026-12-06T00:11:24.224322+00:00",
+  "items": 55,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 11,
-      "kept": 11,
+      "fetched": 9,
+      "kept": 9,
       "error": ""
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Stayhappening — Athens",
       "fetched": 100,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
@@ -59,7 +59,7 @@
     {
       "name": "Techgear",
       "fetched": 50,
-      "kept": 3,
+      "kept": 4,
       "error": ""
     },
     {
@@ -88,7 +88,7 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 170,
+      "fetched": 173,
       "kept": 9,
       "error": ""
     },
