@@ -1,19 +1,32 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-06T17:56:57.813793+00:00",
+ "built": "2026-12-07T00:19:42.929145+00:00",
  "items": [
   {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317542496",
-   "title": "Saturday Social at Mint Bar – Meet, Talk & See Where the Night Goes",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317542496/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-12T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
-   "first_seen": "2026-12-06T17:56:57.813793+00:00"
+   "key": "url:https://naftemporiki.gr/society/2199273/entyposiako-drone-show-apo-to-polemiko-naytiko-sto-limani-toy-peiraia",
+   "title": "Εντυπωσιακό drone show από το Πολεμικό Ναυτικό στο λιμάνι του Πειραιά",
+   "link": "https://www.naftemporiki.gr/society/2199273/entyposiako-drone-show-apo-to-polemiko-naytiko-sto-limani-toy-peiraia/?utm_source=rss&utm_medium=rss&utm_campaign=entyposiako-drone-show-apo-to-polemiko-naytiko-sto-limani-toy-peiraia",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Naftemporiki",
+   "source_url": "https://www.naftemporiki.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Με ένα εντυπωσιακό Drone Show στον ουρανό του λιμανιού του Πειραιά ολοκληρώθηκαν το απόγευμα της Κυριακής 6 Δεκεμβρίου 2026 οι εορταστικές εκδηλώσεις του Πολεμικού Ναυτικού για τον Άγιο Νικόλαο, προστάτη… Εντυπωσιακό drone show από το Πολεμικό Ναυτικό στο λιμάνι του Πειραιά - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+   "first_seen": "2026-12-06T21:59:59+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/nova-den-epivevaionetai-peristatiko-diarrois-prosopikon-dedomenon-kai-karton-sim",
+   "title": "Nova: Τι πραγματικά συμβαίνει με τη διαρροή δεδομένων πελατών της",
+   "link": "https://techmaniacs.gr/nova-den-epivevaionetai-peristatiko-diarrois-prosopikon-dedomenon-kai-karton-sim/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Αναστάτωση έχουν προκαλέσει στα social media το τελευταίο διάστημα αναφορές για ανάρτηση hacker, ο οποίος ισχυρίζεται ότι απέκτησε πρόσβαση σε συστήματα της Nova και ανέβασε αγγελία στο Dark Web με δεδομένα συνδρομητών Nova. Όπως επισημαίνεται σε σχετική ανάρτηση του λογαριασμού DarkWebIntelligence στο X, η περιγραφή της αγγελίας κάνει λόγο για περίπου 1,25 εκατομμύρια εγγραφές περιφερειακού […] The post Nova: Τι πραγματικά συμβαίνει με τη διαρροή δεδομένων πελατών της appeared first on Techmaniacs .",
+   "first_seen": "2026-12-06T18:44:15+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/texniti-noimosini-pos-allazei-to-marketing-oi-5-000-ores-ergasias-pou-exoikonomei-mia-etaireia-kathe-mina",
