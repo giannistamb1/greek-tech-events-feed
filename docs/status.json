@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-07T13:40:37.355996+00:00",
+  "built": "2026-12-08T04:27:02.602765+00:00",
   "items": 48,
   "sources": [
     {
@@ -47,19 +47,19 @@
     {
       "name": "Startupper",
       "fetched": 10,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
       "name": "ICT Plus",
       "fetched": 21,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
       "name": "Techgear",
       "fetched": 50,
-      "kept": 5,
+      "kept": 4,
       "error": ""
     },
     {
@@ -83,13 +83,13 @@
     {
       "name": "Insider.gr",
       "fetched": 60,
-      "kept": 2,
+      "kept": 0,
       "error": ""
     },
     {
       "name": "Fortune Greece",
-      "fetched": 119,
-      "kept": 6,
+      "fetched": 161,
+      "kept": 7,
       "error": ""
     },
     {
@@ -107,7 +107,7 @@
     {
       "name": "Techmaniacs",
       "fetched": 12,
-      "kept": 2,
+      "kept": 3,
       "error": ""
     },
     {
