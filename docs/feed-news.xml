@@ -6,8 +6,35 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 18:39:45 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 05:52:55 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>Ανάκαμψη στη Wall Street με οδηγό τις τεχνολογικές μετοχές</title>
+<link>https://www.naftemporiki.gr/finance/world/2200304/anakampsi-sti-wall-street-me-odigo-tis-technologikes-metoches/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=anakampsi-sti-wall-street-me-odigo-tis-technologikes-metoches</link>
+<guid isPermaLink="false">url:https://naftemporiki.gr/finance/world/2200304/anakampsi-sti-wall-street-me-odigo-tis-technologikes-metoches</guid>
+<pubDate>Tue, 08 Dec 2026 21:33:31 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.naftemporiki.gr/feed/">Naftemporiki</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Naftemporiki · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με άνοδο έκλεισε η Wall Street στη σημερινή συνεδρίαση, καθώς οι τρεις βασικοί χρηματιστηριακοί δείκτες επιχείρησαν να ανακάμψουν από τις πρόσφατες απώλειές τους. Ο Dow Jones ενισχύθηκε κατά 318,19 μονάδες… Ανάκαμψη στη Wall Street με οδηγό τις τεχνολογικές μετοχές - Η ΝΑΥΤΕΜΠΟΡΙΚΗ&lt;/p&gt;</description>
+</item>
+<item>
+<title>Wall Street: Ανάσα μετά τις διακυμάνσεις με τεχνολογική στήριξη</title>
+<link>https://www.insider.gr/agores/436046/wall-street-anasa-meta-tis-diakymanseis-me-tehnologiki-stirixi</link>
+<guid isPermaLink="false">url:https://insider.gr/agores/436046/wall-street-anasa-meta-tis-diakymanseis-me-tehnologiki-stirixi</guid>
+<pubDate>Tue, 08 Dec 2026 21:15:28 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με κέρδη ολοκλήρωσαν τη συνεδρίαση της Τρίτης οι κυριότεροι δείκτες στη Wall Street, έπειτα από έντο...&lt;/p&gt;</description>
+</item>
+<item>
+<title>Καλαφάτης: Η Θεσσαλονίκη φάρος καινοτομίας στη ΝΑ Ευρώπη</title>
+<link>https://www.businessdaily.gr/politiki/248033_i-thessaloniki-os-kentro-kainotomias-sti-notioanatoliki-eyropi?utm_source=Feedelio&amp;utm_medium=news&amp;utm_campaign=ape&amp;utm_content=auto</link>
+<guid isPermaLink="false">url:https://businessdaily.gr/politiki/248033_i-thessaloniki-os-kentro-kainotomias-sti-notioanatoliki-eyropi</guid>
+<pubDate>Tue, 08 Dec 2026 20:30:08 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ο υφυπουργός Ανάπτυξης Σταύρος Καλαφάτης εγκαινίασε το 1ο Thessaloniki Innovation Festival στην Αγορά Μοδιάνο, σηματοδοτώντας την αρχή ενός μεγάλου...&lt;/p&gt;</description>
+</item>
 <item>
 <title>Google Messages: Δοκιμάζει design με νέα pinned chats και ανανεωμένα πλήκτρα στο κάτω μέρος</title>
 <link>https://techmaniacs.gr/google-messages-neo-design-pinned-chats-anazitisi/</link>
@@ -34,6 +61,15 @@
 <category>Business &amp; tech media</category>
 <source url="https://www.emea.gr/feed/">EMEA.gr</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Στην ομιλία του στο Infrastructure Panel, ο κ. Σιγάλας σημείωσε ότι με μέσο ετήσιο ρυθμό υλοποίησης έργων της τάξης των 4-4,5 δισ. ευρώ, το υφιστάμενο χαρτοφυλάκιο και μόνο εξασφαλίζει ισχυρή κατασκευαστική δραστηριότητα για τα επόμενα χρόνια.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Η DontMatter γίνεται η πρώτη ελληνική εταιρεία στο επίσημο Laravel Partner Program</title>
+<link>https://www.techgear.gr/dontmatter-laravel-community-partner-ellada-51633</link>
+<guid isPermaLink="false">url:https://techgear.gr/dontmatter-laravel-community-partner-ellada-51633</guid>
+<pubDate>Tue, 08 Dec 2026 14:17:00 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://www.techgear.gr/">Techgear</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η DontMatter εντάχθηκε στο επίσημο Laravel Partner Program ως Community Partner, την ίδια περίοδο που η Laravel παρουσίασε τα Laravel Rust και Go.&lt;/p&gt;</description>
 </item>
 <item>
 <title>Για πρώτη φορά το φως ανακλάστηκε στον χρόνο, σχεδόν 70 χρόνια μετά την πρόβλεψη</title>
@@ -205,15 +241,6 @@
 <category>Tech media</category>
 <source url="https://www.techgear.gr/">Techgear</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Πού ισχύουν η ψηφιακή ταυτότητα και το δίπλωμα στο Gov.gr Wallet εντός Ελλάδας και ποιες είναι οι 4 εξαιρέσεις που απαιτούν υποχρεωτικά το φυσικό έγγραφο.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Telegram: Νέα ροή News για κανάλια, αυτόματη μετάφραση μηνυμάτων και AI βοηθός Dictator για macOS</title>
-<link>https://www.techgear.gr/telegram-nea-roi-news-gia-kanalia-aytomati-metafrasi-minymaton-kai-ai-voithos-dictator-gia-macos-51587</link>
-<guid isPermaLink="false">url:https://techgear.gr/telegram-nea-roi-news-gia-kanalia-aytomati-metafrasi-minymaton-kai-ai-voithos-dictator-gia-macos-51587</guid>
-<pubDate>Fri, 04 Dec 2026 11:15:00 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://www.techgear.gr/">Techgear</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Ο Pavel Durov παρουσίασε τη νέα καρτέλα News στο Telegram, αυτόματη μετάφραση σε 100+ γλώσσες, τον AI βοηθό Dictator για macOS και δωρεάν Telegram Serverless.&lt;/p&gt;</description>
 </item>
 <item>
 <title>Zero-Waste Entrepreneurship Hackathon: Οι νέοι δημιουργούν βιώσιμες επιχειρηματικές ιδέες για ένα πιο κυκλικό μέλλον</title>

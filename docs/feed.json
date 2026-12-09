@@ -1,7 +1,59 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-08T18:39:45.286947+00:00",
+ "built": "2026-12-09T05:52:55.599051+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/techexcellence/events/317672227",
+   "title": "Spec-Driven Development with the AI Unified Process (Simon Martinelli)",
+   "link": "https://www.meetup.com/techexcellence/events/317672227/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-09T18:30:00+02:00",
+   "location": "Online",
+   "summary": "Specs and code drift apart, and AI coding agents speed that up. They write code faster than anyone can review it. This session shows a fix: spec-driven development with the AI Unified Process. System use cases describe observable behavior, live in the repository, and change along with the code. Guardrails, hooks, ArchUnit tests and quality gates keep the agent on track and let it fix its own mistakes. In a live demo, we build backend logic, database access and UI from use cases in small steps you can review. **What you'll learn** \\- The three levels of spec\\-driven development \\- The landscape of methods and tools \\- The AI Unified Process\\, from requirements to delivery \\- Why use cases spe…",
+   "first_seen": "2026-12-09T05:52:55.599051+00:00"
+  },
+  {
+   "key": "url:https://naftemporiki.gr/finance/world/2200304/anakampsi-sti-wall-street-me-odigo-tis-technologikes-metoches",
+   "title": "Ανάκαμψη στη Wall Street με οδηγό τις τεχνολογικές μετοχές",
+   "link": "https://www.naftemporiki.gr/finance/world/2200304/anakampsi-sti-wall-street-me-odigo-tis-technologikes-metoches/?utm_source=rss&utm_medium=rss&utm_campaign=anakampsi-sti-wall-street-me-odigo-tis-technologikes-metoches",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Naftemporiki",
+   "source_url": "https://www.naftemporiki.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Με άνοδο έκλεισε η Wall Street στη σημερινή συνεδρίαση, καθώς οι τρεις βασικοί χρηματιστηριακοί δείκτες επιχείρησαν να ανακάμψουν από τις πρόσφατες απώλειές τους. Ο Dow Jones ενισχύθηκε κατά 318,19 μονάδες… Ανάκαμψη στη Wall Street με οδηγό τις τεχνολογικές μετοχές - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+   "first_seen": "2026-12-08T21:33:31+00:00"
+  },
+  {
+   "key": "url:https://insider.gr/agores/436046/wall-street-anasa-meta-tis-diakymanseis-me-tehnologiki-stirixi",
+   "title": "Wall Street: Ανάσα μετά τις διακυμάνσεις με τεχνολογική στήριξη",
+   "link": "https://www.insider.gr/agores/436046/wall-street-anasa-meta-tis-diakymanseis-me-tehnologiki-stirixi",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Insider.gr",
+   "source_url": "https://www.insider.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Με κέρδη ολοκλήρωσαν τη συνεδρίαση της Τρίτης οι κυριότεροι δείκτες στη Wall Street, έπειτα από έντο...",
+   "first_seen": "2026-12-08T21:15:28+00:00"
+  },
+  {
+   "key": "url:https://businessdaily.gr/politiki/248033_i-thessaloniki-os-kentro-kainotomias-sti-notioanatoliki-eyropi",
+   "title": "Καλαφάτης: Η Θεσσαλονίκη φάρος καινοτομίας στη ΝΑ Ευρώπη",
+   "link": "https://www.businessdaily.gr/politiki/248033_i-thessaloniki-os-kentro-kainotomias-sti-notioanatoliki-eyropi?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=auto",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Business Daily",
+   "source_url": "https://www.businessdaily.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Ο υφυπουργός Ανάπτυξης Σταύρος Καλαφάτης εγκαινίασε το 1ο Thessaloniki Innovation Festival στην Αγορά Μοδιάνο, σηματοδοτώντας την αρχή ενός μεγάλου...",
+   "first_seen": "2026-12-08T20:30:08+00:00"
+  },
   {
    "key": "url:https://meetup.com/athens-data-analytics-meetup-group/events/317734572",
    "title": "Fifth data Meetup!",
@@ -53,6 +105,19 @@
    "location": "",
    "summary": "Στην ομιλία του στο Infrastructure Panel, ο κ. Σιγάλας σημείωσε ότι με μέσο ετήσιο ρυθμό υλοποίησης έργων της τάξης των 4-4,5 δισ. ευρώ, το υφιστάμενο χαρτοφυλάκιο και μόνο εξασφαλίζει ισχυρή κατασκευαστική δραστηριότητα για τα επόμενα χρόνια.",
    "first_seen": "2026-12-08T14:44:45+00:00"
+  },
+  {
+   "key": "url:https://techgear.gr/dontmatter-laravel-community-partner-ellada-51633",
+   "title": "Η DontMatter γίνεται η πρώτη ελληνική εταιρεία στο επίσημο Laravel Partner Program",
+   "link": "https://www.techgear.gr/dontmatter-laravel-community-partner-ellada-51633",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techgear",
+   "source_url": "https://www.techgear.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Η DontMatter εντάχθηκε στο επίσημο Laravel Partner Program ως Community Partner, την ίδια περίοδο που η Laravel παρουσίασε τα Laravel Rust και Go.",
+   "first_seen": "2026-12-08T14:17:00+00:00"
   },
   {
    "key": "url:https://techmaniacs.gr/chroniki-anaklasi-fotos-epivevaiothike-70-chronia-meta",
@@ -289,6 +354,32 @@
    "first_seen": "2026-12-06T17:00:26+00:00"
   },
   {
+   "key": "url:https://meetup.com/rust-berlin/events/317328457",
+   "title": "Rust Hack and Learn",
+   "link": "https://www.meetup.com/rust-berlin/events/317328457/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-17T20:00:00+02:00",
+   "location": "Online",
+   "summary": "This event is happening online! Check all instructions on our website: https://berline.rs/ \\-\\-\\- Rust is a language empowering everyone to build reliable and efficient software. Let's meet for open hacking and (co)-learning in our bi-weekly learning group! Everyone is welcome. Rusties of all skill levels meet and hack on cool Rust stuff. Please bring a computer. Bring your ideas, questions & projects and let’s meet. * What did you work on this week? * What problems did you solve this week with Rust? * Are you just learning Rust and want some topic explained? * Found an interesting crate you want to talk about? Feel free to join and drop out at any point. Everyone is invited to join us, no t…",
+   "first_seen": "2026-12-06T07:42:49.680863+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/developer-group-ahlen/events/317510514",
+   "title": "Build with AI: TPU Learning Club | Week 1: Why TPU? (CPU vs. GPU vs. TPU)",
+   "link": "https://www.meetup.com/developer-group-ahlen/events/317510514/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-19T16:00:00+02:00",
+   "location": "Online",
+   "summary": "Build with AI: TPU Learning Club 🚀 Beginner-friendly comparison of CPU vs. GPU vs. TPU, hardware acceleration basics, and our 8-week hands-on study roadmap. ⚡Week 1: Under the Hood of AI Compute. Why TPU? (CPU vs. GPU vs. TPU) 🌐 Format: Online Session (GDG Ahlen & GDG Münster) 🎟️ Free registration: beginner-friendly, zero cloud setup required! 📅 Date: Saturday, December 19, 2026 ⏰ Time: 3:00 PM - 4:00 PM (GMT+1) 💡 What We’ll Cover in Week 1: Club Orientation & 8-Week Roadmap: How our collaborative study group progresses from hardware basics to JAX, Keras 3, TorchTPU, and serving Gemma models with vLLM. CPU vs. GPU vs. TPU: How each processor handles matrix computations and why Google built d…",
+   "first_seen": "2026-12-06T07:42:49.680863+00:00"
+  },
+  {
    "key": "url:https://techgear.gr/akoystika-me-aisthitires-radiokymaton-tis-tacit-metatrepoyn-ti-siopili-omilia-se-keimeno-51600",
    "title": "Ακουστικά με αισθητήρες ραδιοκυμάτων της Tacit μετατρέπουν τη σιωπηλή ομιλία σε κείμενο",
    "link": "https://www.techgear.gr/akoystika-me-aisthitires-radiokymaton-tis-tacit-metatrepoyn-ti-siopili-omilia-se-keimeno-51600",
@@ -354,19 +445,6 @@
    "first_seen": "2026-12-04T14:57:35.265552+00:00"
   },
   {
-   "key": "url:https://techgear.gr/telegram-nea-roi-news-gia-kanalia-aytomati-metafrasi-minymaton-kai-ai-voithos-dictator-gia-macos-51587",
-   "title": "Telegram: Νέα ροή News για κανάλια, αυτόματη μετάφραση μηνυμάτων και AI βοηθός Dictator για macOS",
-   "link": "https://www.techgear.gr/telegram-nea-roi-news-gia-kanalia-aytomati-metafrasi-minymaton-kai-ai-voithos-dictator-gia-macos-51587",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techgear",
-   "source_url": "https://www.techgear.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Ο Pavel Durov παρουσίασε τη νέα καρτέλα News στο Telegram, αυτόματη μετάφραση σε 100+ γλώσσες, τον AI βοηθό Dictator για macOS και δωρεάν Telegram Serverless.",
-   "first_seen": "2026-12-04T11:15:00+00:00"
-  },
-  {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317517366",
    "title": "🌙 Thursday Social Night | Meet New People in Athens@Mint bar",
    "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317517366/",
@@ -380,6 +458,19 @@
    "first_seen": "2026-12-04T04:27:22.993880+00:00"
   },
   {
+   "key": "url:https://meetup.com/aws-aleppo-user-group/events/317615679",
+   "title": "AI on AWS from Concept to Application",
+   "link": "https://www.meetup.com/aws-aleppo-user-group/events/317615679/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-19T10:00:00+02:00",
+   "location": "Online",
+   "summary": "AWS User Group Aleppo | Meetup 8 Join us online on Saturday, December 19, 2026, at 11:00 AM (Syria Time) for an exciting technical meetup titled: *AI on AWS from Concept to Application* An interactive technical session exploring Artificial Intelligence, Machine Learning, and Generative AI. We will discover how to select the right AWS AI services for different business requirements through practical scenarios that bridge theoretical concepts and real-world applications. 🎯 Agenda • AI, Machine Learning, Generative AI & RAG. • Choosing the Right AWS AI Services. • Amazon Bedrock & Foundation Models. • Amazon Q Developer & Amazon SageMaker AI. • Responsible AI & Security. • Scenario Quiz & Q&A. …",
+   "first_seen": "2026-12-01T05:50:53.286130+00:00"
+  },
+  {
    "key": "url:https://meetup.com/athens-software-crafters/events/317604990",
    "title": "Local AI Installfest",
    "link": "https://www.meetup.com/athens-software-crafters/events/317604990/",
@@ -390,6 +481,19 @@
    "starts": "2026-12-15T18:30:00+02:00",
    "location": "Agile Actors, Eth. Antistaseos 62a, Chalandri 152 31, Greece, Chalandri, Chalandri",
    "summary": "The big AI Labs have taken the world by storm. AI is being used everywhere - not just for writing code. But while frontier models only run in data centers, we don't need frontier models for our everyday tasks! And we certainly don't need to give *ALL* of our personal data to the AI Labs. Come see first hand what you can do with a model you can run at home, today! All you need is some curiosity and the will to explore alternatives ! Remember: there is always another way! ;) We've been using self-hosted models for: * web research, * online shopping, * groceries, * debugging home automations / homelab, * general fun with AI (just ask your (friends') kids!) **How we'll spend the evening** * **Br…",
+   "first_seen": "2026-11-30T00:23:34.142057+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316060527",
+   "title": "Women On the RISE Speed Networking",
+   "link": "https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316060527/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-14T20:00:00+02:00",
+   "location": "Online",
+   "summary": "Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!",
    "first_seen": "2026-11-30T00:23:34.142057+00:00"
   },
   {
@@ -430,6 +534,32 @@
    "location": "SuiHub Athens, Agiou Markou 22, Athina 105 60, Greece, Athina, Athina",
    "summary": "Celebrating 2 Years of QA Community & Quality Engineering The world of software quality is evolving faster than ever. AI is reshaping how we build, test, and deliver software, while engineering teams face growing challenges around governance, accountability, and knowing where quality efforts make the biggest difference. **BrowserStack QA Meetup in Athens** has been bringing the community together to share ideas, learn from one another, and grow. Join us as we explore the role of AI in modern software delivery and how quality can become a driving force behind better engineering and business decisions. ## *🎤 Sessions* **1\\. Bring Order to Chaos: From AI Licences to Governed Agentic Delivery** …",
    "first_seen": "2026-11-27T12:36:08.638804+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/wpninjasfi/events/317193524",
+   "title": "Workplace Ninjas User Grop Finland -etätapahtuma #22",
+   "link": "https://www.meetup.com/wpninjasfi/events/317193524/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-18T09:00:00+02:00",
+   "location": "Online",
+   "summary": "Moikka ninjaseni! Tässä joulukuun tapahtuman agenda. **🕘 Ohjelma** * 9.00–9.10 Tervetuloa ja ajankohtaiset WPNinjasFI-asiat * 9.10–10.00 Windows Resiliency: Is Your WinRE Healthy?, Martin Himken * 10.00–10.10 Lyhyt tauko * 10.10–11.00 Windows Application allow listing – Notes from the field, Kim Oppalfens and Tom Degreef * 11.00–11.15 Kysy ninjoilta – yhteistä keskustelua ja kysymyksiä **Windows Resiliency: Is Your WinRE Healthy?** Is your recovery environment ready when Windows won't boot? The Windows Recovery Environment (WinRE) is easy to overlook until you need it. In this 50-minute session, you will learn how WinRE supports modern recovery options, such as Quick Machine Recovery, Point-…",
+   "first_seen": "2026-11-27T12:36:08.638804+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/llm-reading-club/events/317550479",
+   "title": "Build a Reasoning Model (From Scratch)",
+   "link": "https://www.meetup.com/llm-reading-club/events/317550479/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-12T17:30:00+02:00",
+   "location": "Online",
+   "summary": "Join us for the final session in our reading series on *Build a Reasoning Model (From Scratch)* by Sebastian Raschka. We’ll cover **Chapter 8. Distilling Reasoning Models for Efficient Reasoning,** the final chapter of the book, which asks how we can teach a smaller language model to solve math problems by distilling reasoning skills from a stronger model. **Chapter presentation with Sonny Mupfuni : 90 minutes** Sonny will walk us through all nine sections of the chapter. 8.1 Introducing model distillation for reasoning tasks 8.2 Generating a dataset for reasoning distillation 8.3 Loading the MATH training dataset for distillation 8.4 Building training examples 8.5 Loading a pretrained model…",
+   "first_seen": "2026-11-27T01:45:57.096878+00:00"
   },
   {
    "key": "url:https://meetup.com/causal-data-science-athens/events/317558802",
