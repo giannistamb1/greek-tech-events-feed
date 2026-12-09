@@ -6,43 +6,97 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 05:52:55 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 21:13:35 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
-<title>Ανάκαμψη στη Wall Street με οδηγό τις τεχνολογικές μετοχές</title>
-<link>https://www.naftemporiki.gr/finance/world/2200304/anakampsi-sti-wall-street-me-odigo-tis-technologikes-metoches/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=anakampsi-sti-wall-street-me-odigo-tis-technologikes-metoches</link>
-<guid isPermaLink="false">url:https://naftemporiki.gr/finance/world/2200304/anakampsi-sti-wall-street-me-odigo-tis-technologikes-metoches</guid>
-<pubDate>Tue, 08 Dec 2026 21:33:31 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.naftemporiki.gr/feed/">Naftemporiki</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Naftemporiki · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με άνοδο έκλεισε η Wall Street στη σημερινή συνεδρίαση, καθώς οι τρεις βασικοί χρηματιστηριακοί δείκτες επιχείρησαν να ανακάμψουν από τις πρόσφατες απώλειές τους. Ο Dow Jones ενισχύθηκε κατά 318,19 μονάδες… Ανάκαμψη στη Wall Street με οδηγό τις τεχνολογικές μετοχές - Η ΝΑΥΤΕΜΠΟΡΙΚΗ&lt;/p&gt;</description>
-</item>
-<item>
-<title>Wall Street: Ανάσα μετά τις διακυμάνσεις με τεχνολογική στήριξη</title>
-<link>https://www.insider.gr/agores/436046/wall-street-anasa-meta-tis-diakymanseis-me-tehnologiki-stirixi</link>
-<guid isPermaLink="false">url:https://insider.gr/agores/436046/wall-street-anasa-meta-tis-diakymanseis-me-tehnologiki-stirixi</guid>
-<pubDate>Tue, 08 Dec 2026 21:15:28 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με κέρδη ολοκλήρωσαν τη συνεδρίαση της Τρίτης οι κυριότεροι δείκτες στη Wall Street, έπειτα από έντο...&lt;/p&gt;</description>
-</item>
-<item>
-<title>Καλαφάτης: Η Θεσσαλονίκη φάρος καινοτομίας στη ΝΑ Ευρώπη</title>
-<link>https://www.businessdaily.gr/politiki/248033_i-thessaloniki-os-kentro-kainotomias-sti-notioanatoliki-eyropi?utm_source=Feedelio&amp;utm_medium=news&amp;utm_campaign=ape&amp;utm_content=auto</link>
-<guid isPermaLink="false">url:https://businessdaily.gr/politiki/248033_i-thessaloniki-os-kentro-kainotomias-sti-notioanatoliki-eyropi</guid>
-<pubDate>Tue, 08 Dec 2026 20:30:08 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ο υφυπουργός Ανάπτυξης Σταύρος Καλαφάτης εγκαινίασε το 1ο Thessaloniki Innovation Festival στην Αγορά Μοδιάνο, σηματοδοτώντας την αρχή ενός μεγάλου...&lt;/p&gt;</description>
-</item>
-<item>
-<title>Google Messages: Δοκιμάζει design με νέα pinned chats και ανανεωμένα πλήκτρα στο κάτω μέρος</title>
-<link>https://techmaniacs.gr/google-messages-neo-design-pinned-chats-anazitisi/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/google-messages-neo-design-pinned-chats-anazitisi</guid>
-<pubDate>Tue, 08 Dec 2026 18:02:33 +0000</pubDate>
+<title>Εντελώς δωρεάν 3 μήνες Spotify και 2 Apple Music με νέο λογαριασμό στην Ελλάδα</title>
+<link>https://techmaniacs.gr/entelos-dorean-3-mines-spotify-kai-2-apple-music-me-neo-logariasmo-stin-ellada/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/entelos-dorean-3-mines-spotify-kai-2-apple-music-me-neo-logariasmo-stin-ellada</guid>
+<pubDate>Wed, 09 Dec 2026 20:00:07 +0000</pubDate>
 <category>Tech media</category>
 <source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Παρακολουθούμε από κοντά την εφαρμογή SMS της Google στην Ελλάδα ως μέλη του προγράμματος beta και είχαμε εντοπίσει την αλλαγή στην messages.android_20261103_00_RC00.phone.openbeta_dynamic όσον αφορά το design των pinned chats. Η Google όμως ανανεώνει το Google Messages στο Android και πάλι με νέα πλήκτρα στο κάτω μέρος. Εκτός από την ανανεωμένη εμφάνιση στις pinned συνομιλίες, πράγμα […] The post Google Messages: Δοκιμάζει design με νέα pinned chats και ανανεωμένα πλήκτρα στο κάτω μέρος appeared first on Techmaniacs .&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Τρεις μήνες εντελώς δωρεάν προσφέρουν αυτή τη στιγμή στην Ελλάδα τα Spotify Premium και Apple Music, στο πλαίσιο νέας προωθητικής καμπάνιας από εκείνες που τρέχουν κατά διαστήματα οι δύο πλατφόρμες. Πιο συγκεκριμένα, δοκιμάσαμε να εγγραφούμε και στις δύο συνδρομητικές υπηρεσίες δημιουργώντας νέο λογαριασμό και διαπιστώσαμε ότι μας έδωσαν τρεις μήνες δωρεάν στο Spotify και 2 […] The post Εντελώς δωρεάν 3 μήνες Spotify και 2 Apple Music με νέο λογαριασμό στην Ελλάδα appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Πτώση μαμούθ στα φθηνά δέματα από Κίνα: Το κόλπο των καταστημάτων και οι κρυφές χρεώσεις</title>
+<link>https://techmaniacs.gr/demata-apo-tin-kina-ptosi-70-dasmoi-ee/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/demata-apo-tin-kina-ptosi-70-dasmoi-ee</guid>
+<pubDate>Wed, 09 Dec 2026 19:39:07 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Οι νέοι δασμοί που επέβαλε η Ευρωπαϊκή Ένωση στις εισαγωγές μικρής αξίας κάτω των 150 ευρώ από τρίτες χώρες, οι οποίες αφορούν στη συντριπτική τους πλειονότητα δέματα από Κίνα, έχουν οδηγήσει σε πτώση έως και 70% στις απευθείας αποστολές προς την ευρωπαϊκή αγορά. Πτώση 70% δείχνουν τα στοιχεία Συγκεκριμένα, στοιχεία που παρουσιάστηκαν στην Ευρωπαϊκή Οικονομική […] The post Πτώση μαμούθ στα φθηνά δέματα από Κίνα: Το κόλπο των καταστημάτων και οι κρυφές χρεώσεις appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Τι έψαξαν οι Έλληνες το 2026: Όλες οι λίστες του Google Year in Search για την Ελλάδα</title>
+<link>https://techmaniacs.gr/google-year-in-search-2026-ti-epsaxan-oi-ellines/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/google-year-in-search-2026-ti-epsaxan-oi-ellines</guid>
+<pubDate>Wed, 09 Dec 2026 18:46:28 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η οικονομική καθημερινότητα, οι δημόσιες υπηρεσίες, ο αθλητισμός και η ψυχαγωγία κυριάρχησαν στις αναζητήσεις των Ελλήνων μέσα στη χρονιά. Η Google έδωσε στη δημοσιότητα την ετήσια ανασκόπηση Google Year in Search 2026, καταγράφοντας τα θέματα που παρουσίασαν τη μεγαλύτερη αύξηση ενδιαφέροντος στη χώρα μας, ενώ για πρώτη φορά φέτος περιλαμβάνει και ξεχωριστά στοιχεία από τη […] The post Τι έψαξαν οι Έλληνες το 2026: Όλες οι λίστες του Google Year in Search για την Ελλάδα appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>ΑΑΔΕ: Στο μικροσκόπιο γάμοι και βαπτίσεις – Ψηφιακό πελατολόγιο για κτήματα, δεξιώσεις και catering</title>
+<link>https://www.fortunegreece.com/article/aade-sto-mikroskopio-gamoi-kai-vaptiseis-psifiako-pelatologio-gia-ktimata-dexioseis-kai-catering/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/aade-sto-mikroskopio-gamoi-kai-vaptiseis-psifiako-pelatologio-gia-ktimata-dexioseis-kai-catering</guid>
+<pubDate>Wed, 09 Dec 2026 18:45:21 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η εφορία σχεδιάζει την επέκταση του Ψηφιακού Πελατολογίου στον κλάδο των κοινωνικών εκδηλώσεων, με διασταυρώσεις στοιχείων για τον εντοπισμό αδήλωτων συναλλαγών και φοροδιαφυγής.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ισραήλ: Μετατέθηκε για τις 17:30 – αντί για 15:30 – την Πέμπτη η ψήφος παροχής εμπιστοσύνης στην κυβέρνηση Άιζενκοτ</title>
+<link>https://www.naftemporiki.gr/kosmos/2200864/israil-metatethike-gia-tis-1730-anti-gia-1530-tin-pempti-i-psifos-parochis-empistosynis-stin-kyvernisi-aizenkot/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=israil-metatethike-gia-tis-1730-anti-gia-1530-tin-pempti-i-psifos-parochis-empistosynis-stin-kyvernisi-aizenkot</link>
+<guid isPermaLink="false">url:https://naftemporiki.gr/kosmos/2200864/israil-metatethike-gia-tis-1730-anti-gia-1530-tin-pempti-i-psifos-parochis-empistosynis-stin-kyvernisi-aizenkot</guid>
+<pubDate>Wed, 09 Dec 2026 17:50:57 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.naftemporiki.gr/feed/">Naftemporiki</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Naftemporiki · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η συνεδρίαση της Κνεσέτ για την έγκριση και την ορκωμοσία της κυβέρνησης του Γκάντι Άιζενκοτ, η οποία ήταν αρχικά προγραμματισμένη για αύριο στις 15:30, μετατέθηκε κατά δύο ώρες, για τις… Ισραήλ: Μετατέθηκε για τις 17:30 – αντί για 15:30 – την Πέμπτη η ψήφος παροχής εμπιστοσύνης στην κυβέρνηση Άιζενκοτ - Η ΝΑΥΤΕΜΠΟΡΙΚΗ&lt;/p&gt;</description>
+</item>
+<item>
+<title>Thessaloniki Innovation Festival. Η συνεχής ανάπτυξη της Pfizer στη Θεσσαλονίκη, οι ανταγωνιστικοί μισθοί στο ΕΚΕΤΑ και τα μνημόνια χωρίς απότύπωμα</title>
+<link>https://businessvoice.gr/top-stories/1004500/thessaloniki-innovation-festival-i-synechis-anaptyxi-tis-pfizer-sti-thessaloniki-oi-antagonistikoi-misthoi-sto-eketa-kai-ta-mnimonia-choris-apotypoma/</link>
+<guid isPermaLink="false">url:https://businessvoice.gr/top-stories/1004500/thessaloniki-innovation-festival-i-synechis-anaptyxi-tis-pfizer-sti-thessaloniki-oi-antagonistikoi-misthoi-sto-eketa-kai-ta-mnimonia-choris-apotypoma</guid>
+<pubDate>Wed, 09 Dec 2026 14:09:46 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.emea.gr/feed/">EMEA.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Περισσότερα μνημόνια συνεργασίας από ό,τι ουσιαστικό αποτέλεσμα&lt;/p&gt;</description>
+</item>
+<item>
+<title>Starlink: 50% έκπτωση για 6 μήνες σε νέους πελάτες στην Ελλάδα</title>
+<link>https://techblog.gr/internet/starlink-50-ekptosi-gia-6-mines-se-neous-pelates-stin-ellada/</link>
+<guid isPermaLink="false">url:https://techblog.gr/internet/starlink-50-ekptosi-gia-6-mines-se-neous-pelates-stin-ellada</guid>
+<pubDate>Wed, 09 Dec 2026 13:51:40 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techblog.gr/feed/">Techblog</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Η Starlink δίνει στην Ελλάδα 50% έκπτωση στη συνδρομή για 6 μήνες σε νέους πελάτες Residential, για εγγραφές έως 26 Δεκεμβρίου 2026. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Starlink: 50% έκπτωση για 6 μήνες σε νέους πελάτες στην Ελλάδα )&lt;/p&gt;</description>
+</item>
+<item>
+<title>Δημήτρης Παπαστεργίου: Έτοιμη έως το καλοκαίρι του 2027 η υπολογιστική υποδομή στην Κοζάνη</title>
+<link>https://startupper.gr/news/289677/dimitris-papastergiou-etoimi-eos-to-kalokairi-tou-2027-i-ypologistiki-ypodomi-stin-kozani/</link>
+<guid isPermaLink="false">url:https://startupper.gr/news/289677/dimitris-papastergiou-etoimi-eos-to-kalokairi-tou-2027-i-ypologistiki-ypodomi-stin-kozani</guid>
+<pubDate>Wed, 09 Dec 2026 12:12:58 +0000</pubDate>
+<category>Startups</category>
+<source url="https://startupper.gr/">Startupper</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Το οδικό χάρτη για τη μετάβαση της Ελλάδας από την απλή κατανάλωση έτοιμων μοντέλων στην ανάπτυξη εγχώριων λύσεων Τεχνητής Νοημοσύνης σε υγεία και εκπαίδευση παρουσίασε σήμερα στη Διαρκή Επιτροπή Μορφωτικών Υποθέσεων της Βουλής ο Υπουργός Ψηφιακής Διακυβέρνησης και Τεχνητής Νοημοσύνης The post Δημήτρης Παπαστεργίου: Έτοιμη έως το καλοκαίρι του 2027 η υπολογιστική υποδομή στην Κοζάνη appeared first on STARTUPPER .&lt;/p&gt;</description>
+</item>
+<item>
+<title>WhatsApp Scam Alert: Πώς ενεργοποιείς την προειδοποίηση απάτης</title>
+<link>https://techblog.gr/howto/whatsapp-scam-alert-pos-energopoieis-tin-proeidopoiisi-apatis/</link>
+<guid isPermaLink="false">url:https://techblog.gr/howto/whatsapp-scam-alert-pos-energopoieis-tin-proeidopoiisi-apatis</guid>
+<pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techblog.gr/feed/">Techblog</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Το WhatsApp Scam Alert «παγώνει» ύποπτες συνομιλίες από αγνώστους. Είναι κλειστό από προεπιλογή: Ρυθμίσεις &amp;gt; Λογαριασμός &amp;gt; Scam Alert. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( WhatsApp Scam Alert: Πώς ενεργοποιείς την προειδοποίηση απάτης )&lt;/p&gt;</description>
+</item>
+<item>
+<title>Snappi Hub: Ένας χρόνος καινοτομίας με 48 εκδηλώσεις και περισσότερους από 1.500 συμμετέχοντες</title>
+<link>https://www.fortunegreece.com/article/snappi-hub-enas-xronos-kainotomias-me-48-ekdiloseis-kai-perissoterous-apo-1-500-simmetexontes/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/snappi-hub-enas-xronos-kainotomias-me-48-ekdiloseis-kai-perissoterous-apo-1-500-simmetexontes</guid>
+<pubDate>Wed, 09 Dec 2026 10:57:21 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η πρώτη ελληνική neobank ενισχύει τη διασύνδεση της ακαδημαϊκής έρευνας με την επιχειρηματικότητα, επενδύοντας στη χρηματοοικονομική τεχνολογία, την τεχνητή νοημοσύνη και την ανάπτυξη του ελληνικού οικοσυστήματος καινοτομίας.&lt;/p&gt;</description>
 </item>
 <item>
 <title>Μανώλης Σιγάλας στο 28th Annual Capital Link Invest in Greece Forum: Υποδομές 2030+: Ισχυρός εγχώριος κλάδος με καινοτομία και εξωστρέφεια</title>
@@ -54,15 +108,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Έπειτα από μια περίοδο έντονης ανάπτυξης, ο ελληνικός κατασκευαστικός τομέας φαίνεται να εισέρχεται σε μια φάση σταθεροποίησης.&lt;/p&gt;</description>
 </item>
 <item>
-<title>Μανώλης Σιγάλας: Ισχυρός εγχώριος κλάδος με καινοτομία και εξωστρέφεια</title>
-<link>https://businessvoice.gr/epicheiriseis/1004246/manolis-sigalas-ischyros-egchorios-klados-me-kainotomia-kai-exostrefeia/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/epicheiriseis/1004246/manolis-sigalas-ischyros-egchorios-klados-me-kainotomia-kai-exostrefeia</guid>
-<pubDate>Tue, 08 Dec 2026 14:44:45 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Στην ομιλία του στο Infrastructure Panel, ο κ. Σιγάλας σημείωσε ότι με μέσο ετήσιο ρυθμό υλοποίησης έργων της τάξης των 4-4,5 δισ. ευρώ, το υφιστάμενο χαρτοφυλάκιο και μόνο εξασφαλίζει ισχυρή κατασκευαστική δραστηριότητα για τα επόμενα χρόνια.&lt;/p&gt;</description>
-</item>
-<item>
 <title>Η DontMatter γίνεται η πρώτη ελληνική εταιρεία στο επίσημο Laravel Partner Program</title>
 <link>https://www.techgear.gr/dontmatter-laravel-community-partner-ellada-51633</link>
 <guid isPermaLink="false">url:https://techgear.gr/dontmatter-laravel-community-partner-ellada-51633</guid>
@@ -70,87 +115,6 @@
 <category>Tech media</category>
 <source url="https://www.techgear.gr/">Techgear</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η DontMatter εντάχθηκε στο επίσημο Laravel Partner Program ως Community Partner, την ίδια περίοδο που η Laravel παρουσίασε τα Laravel Rust και Go.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Για πρώτη φορά το φως ανακλάστηκε στον χρόνο, σχεδόν 70 χρόνια μετά την πρόβλεψη</title>
-<link>https://techmaniacs.gr/chroniki-anaklasi-fotos-epivevaiothike-70-chronia-meta/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/chroniki-anaklasi-fotos-epivevaiothike-70-chronia-meta</guid>
-<pubDate>Tue, 08 Dec 2026 13:06:53 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Μια πρόβλεψη της φυσικής που έμενε χωρίς επιβεβαίωση για σχεδόν 70 χρόνια έγινε τελικά πραγματικότητα σε εργαστήριο. Ερευνητές κατάφεραν για πρώτη φορά να παρατηρήσουν τη λεγόμενη χρονική ανάκλαση φωτός (time reflection), όπου ένα μέρος ενός φωτεινού κύματος αντιστρέφει την πορεία του και επιστρέφει από την ίδια διαδρομή απ’ όπου πέρασε. Πριν φανταστεί κανείς χρονομηχανές, να […] The post Για πρώτη φορά το φως ανακλάστηκε στον χρόνο, σχεδόν 70 χρόνια μετά την πρόβλεψη appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Startupper Awards 2026: Το instacar κορυφαίος παίκτης στο Mobility</title>
-<link>https://startupper.gr/news/289324/startupper-awards-2026-to-instacar-koryfaios-paiktis-sto-mobility/</link>
-<guid isPermaLink="false">url:https://startupper.gr/news/289324/startupper-awards-2026-to-instacar-koryfaios-paiktis-sto-mobility</guid>
-<pubDate>Tue, 08 Dec 2026 11:50:27 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Η βράβευση του instacar στην κατηγορία Mobility &amp;amp; AutoTech στα Startupper Awards 2026 δεν επιβραβεύει απλώς την εδραίωσή του στο ευέλικτο leasing, αλλά τη στρατηγική του μετεξέλιξη σε ένα ολοκληρωμένο one-stop-shop κινητικότητας. Το μήνυμα του CEO Αντώνη Σαμοθράκη The post Startupper Awards 2026: Το instacar κορυφαίος παίκτης στο Mobility appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Η ΔΑΚΟΣ ΒΙΟΜΗΧΑΝΙΕΣ ΤΡΟΦΙΜΩΝ επιλέγει την ENTERSOFTONE για τον ψηφιακό της εκσυγχρονισμό</title>
-<link>https://www.ictplus.gr/i-dakos-viomichanies-trofimon-epilegei-tin-entersoftone-gia-ton-psifiako-tis-eksygchronismo/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/i-dakos-viomichanies-trofimon-epilegei-tin-entersoftone-gia-ton-psifiako-tis-eksygchronismo</guid>
-<pubDate>Tue, 08 Dec 2026 11:24:48 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;H ΔΑΚΟΣ ΒΙΟΜΗΧΑΝΙΕΣ ΤΡΟΦΙΜΩΝ ΑΕ, που δραστηριοποιείται στον κλάδο της ελληνικής βιομηχανίας τροφίμων, προχώρησε στην υιοθέτηση της λύσης SOFT1 ERP της ENTERSOFTONE, στο πλαίσιο του ψηφιακού της μετασχηματισμού. Η νέα οργανωτική δομή της ΔΑΚΟΣ ΒΙΟΜΗΧΑΝΙΕΣ ΤΡΟΦΙΜΩΝ σε συνδυασμό με τις αυξημένες απαιτήσεις των επιχειρησιακών της λειτουργιών, δημιούργησαν την ανάγκη για μια σύγχρονη λύση μηχανογράφησης, η […] Το άρθρο Η ΔΑΚΟΣ ΒΙΟΜΗΧΑΝΙΕΣ ΤΡΟΦΙΜΩΝ επιλέγει την ENTERSOFTONE για τον ψηφιακό της εκσυγχρονισμό εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Ρυθμιστική Αρχή Σιδηροδρόμων (ΡΑΣ): Διαγωνισμός 2,05 εκατ. ευρώ. Με AI και ψηφιακά εργαλεία αλλάζει το μοντέλο εποπτείας</title>
-<link>https://www.ictplus.gr/rythmistiki-archi-sidirodromon-ras-diagonismos-205-ekat-evro-me-ai-kai-psifiaka-ergaleia-allazei-to-montelo-epopteias/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/rythmistiki-archi-sidirodromon-ras-diagonismos-205-ekat-evro-me-ai-kai-psifiaka-ergaleia-allazei-to-montelo-epopteias</guid>
-<pubDate>Tue, 08 Dec 2026 11:21:20 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Σε τροχιά ψηφιακής αναβάθμισης εισέρχεται η Ρυθμιστική Αρχή Σιδηροδρόμων (ΡΑΣ), δρομολογώντας ένα ολοκληρωμένο πρόγραμμα εκσυγχρονισμού των λειτουργιών της, με έμφαση στην ασφάλεια του σιδηροδρομικού δικτύου, την εποπτεία της αγοράς και την προστασία των επιβατών. Το σχέδιο υλοποιείται μέσω ανοικτού ηλεκτρονικού διαγωνισμού, συνολικού προϋπολογισμού που μπορεί να φτάσει τα 2,046 εκατ. ευρώ, συμπεριλαμβανομένου του ΦΠΑ και […] Το άρθρο Ρυθμιστική Αρχή Σιδηροδρόμων (ΡΑΣ): Διαγωνισμός 2,05 εκατ. ευρώ. Με AI και ψηφιακά εργαλεία αλλάζει το μοντέλο εποπτείας εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Έρχεται το 1o Μαθητικό Φεστιβάλ «School Days by EKKOMEΔ» 15-16 Δεκεμβρίου, στο Μέγαρο Μουσικής Αθηνών</title>
-<link>https://startupper.gr/news/289456/erchetai-to-1o-mathitiko-festival-school-days-by-ekkomed-15-16-dekemvriou-sto-megaro-mousikis-athinon/</link>
-<guid isPermaLink="false">url:https://startupper.gr/news/289456/erchetai-to-1o-mathitiko-festival-school-days-by-ekkomed-15-16-dekemvriou-sto-megaro-mousikis-athinon</guid>
-<pubDate>Tue, 08 Dec 2026 11:15:39 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Το νέο μαθητικό φεστιβάλ φέρνει τη σχολική κοινότητα σε επαφή με τον κινηματογράφο, τα video games, την οπτικοακουστική παραγωγή και την εκπαίδευση μέσα από το πρίσμα της μαθητικής δημιουργίας The post Έρχεται το 1o Μαθητικό Φεστιβάλ «School Days by EKKOMEΔ» 15-16 Δεκεμβρίου, στο Μέγαρο Μουσικής Αθηνών appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Τεχνητή Νοημοσύνη: Πώς αλλάζει η πρώτη δουλειά των νέων – Οι νέες απαιτήσεις για εργαζομένους και επιχειρήσεις</title>
-<link>https://www.ictplus.gr/techniti-noimosyni-pos-allazei-i-proti-douleia-ton-neon-oi-nees-apaitiseis-gia-ergazomenous-kai-epicheiriseis/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/techniti-noimosyni-pos-allazei-i-proti-douleia-ton-neon-oi-nees-apaitiseis-gia-ergazomenous-kai-epicheiriseis</guid>
-<pubDate>Tue, 08 Dec 2026 10:21:13 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Η Τεχνητή Νοημοσύνη δεν αλλάζει μόνο τον τρόπο με τον οποίο εργάζονται οι άνθρωποι. Επηρεάζει και τη διαδρομή που ακολουθούν για να αποκτήσουν επαγγελματική εμπειρία, ιδιαίτερα στα πρώτα τους βήματα στην αγορά εργασίας. Καθήκοντα που παραδοσιακά ανατίθενταν σε νέους εργαζομένους, ώστε να εξοικειωθούν με το αντικείμενό τους και να αποκτήσουν πρακτικές γνώσεις, μπορούν πλέον να […] Το άρθρο Τεχνητή Νοημοσύνη: Πώς αλλάζει η πρώτη δουλειά των νέων – Οι νέες απαιτήσεις για εργαζομένους και επιχειρήσεις εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Αύριο στο Λιμάνι Θεσσαλονίκης το Thessaloniki Innovation Festival: Όλα τα πάνελ, οι ομιλητές και πώς θα δηλώσετε συμμετοχή</title>
-<link>https://startupper.gr/news/289417/avrio-sto-limani-thessalonikis-to-thessaloniki-innovation-festival-ola-ta-panel-oi-omilites-kai-pos-tha-dilosete-symmetochi/</link>
-<guid isPermaLink="false">url:https://startupper.gr/news/289417/avrio-sto-limani-thessalonikis-to-thessaloniki-innovation-festival-ola-ta-panel-oi-omilites-kai-pos-tha-dilosete-symmetochi</guid>
-<pubDate>Tue, 08 Dec 2026 10:12:16 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Μετά την εναρκτήρια εκδήλωση του Thessaloniki Innovation Festival που θα πραγματοποιηθεί σήμερα στην Αγορά Μοδιάνο σε συνεργασία με το Open Coffee Thessaloniki (18:00), η Θεσσαλονίκη περνάει αύριο, Τετάρτη 9 Δεκεμβρίου, στο επίκεντρο της ελληνικής τεχνολογίας και επιχειρηματικότητας με την κύρια ημέρα (Festival Day) του 1ου Thessaloniki Innovation Festival. Η μεγάλη συνάντηση συνδιοργανώνεται από την Endeavor […] The post Αύριο στο Λιμάνι Θεσσαλονίκης το Thessaloniki Innovation Festival: Όλα τα πάνελ, οι ομιλητές και πώς θα δηλώσετε συμμετοχή appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Χρίστος Δήμας: Η ελληνική οικονομία μετά την κρίση – Χρέος, ανεργία και επενδύσεις στο επίκεντρο</title>
-<link>https://www.ictplus.gr/christos-dimas-i-elliniki-oikonomia-meta-tin-krisi-chreos-anergia-kai-ependyseis-sto-epikentro/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/christos-dimas-i-elliniki-oikonomia-meta-tin-krisi-chreos-anergia-kai-ependyseis-sto-epikentro</guid>
-<pubDate>Tue, 08 Dec 2026 09:33:51 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Η υποχώρηση της ανεργίας, η δημιουργία περισσότερων από 600.000 θέσεων εργασίας και η αποκλιμάκωση του δημόσιου χρέους αποτέλεσαν τα βασικά σημεία της παρουσίασης του υπουργού Υποδομών και Μεταφορών Χρίστου Δήμα στο 28ο επενδυτικό φόρουμ «Capital Link Invest in Greece», που πραγματοποιήθηκε στη Νέα Υόρκη. Παρουσιάζοντας την πορεία της ελληνικής οικονομίας μετά τη χρηματοπιστωτική κρίση, ο […] Το άρθρο Χρίστος Δήμας: Η ελληνική οικονομία μετά την κρίση – Χρέος, ανεργία και επενδύσεις στο επίκεντρο εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
-<title>NYT: Αγωγή κατά της SpaceXSI για παραβίαση πνευματικής ιδιοκτησίας κατά την εκπαίδευση συστημάτων TN</title>
-<link>https://www.ictplus.gr/nyt-agogi-kata-tis-spacexsi-gia-paraviasi-pnevmatikis-idioktisias-kata-tin-ekpaidefsi-systimaton-tn/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/nyt-agogi-kata-tis-spacexsi-gia-paraviasi-pnevmatikis-idioktisias-kata-tin-ekpaidefsi-systimaton-tn</guid>
-<pubDate>Tue, 08 Dec 2026 09:31:04 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Οι New York Times κατέθεσαν αγωγή κατά της SpaceXSI στο ομοσπονδιακό δικαστήριο του Σαν Φρανσίσκο υποστηρίζοντας ότι η εταιρεία του Έλον Μασκ καταχράσθηκε εκατομμύρια άρθρα του δημοσιογραφικού οργανισμού χωρίς άδεια για να εκπαιδεύσει το chatbot Grok, τον ψηφιακό βοηθό τεχνητής νοημοσύνης της εταιρείας. Στην αγωγή της, η εφημερίδα αξιώνει αποζημίωση δισεκατομμυρίων δολαρίων υποστηρίζοντας ότι η […] Το άρθρο NYT: Αγωγή κατά της SpaceXSI για παραβίαση πνευματικής ιδιοκτησίας κατά την εκπαίδευση συστημάτων TN εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
 </item>
 <item>
 <title>Πιερρακάκης: Επενδυτικές ευκαιρίες 20 δισ. ευρώ στην Ελλάδα σε βάθος 10ετίας</title>
@@ -214,42 +178,6 @@
 <category>Tech media</category>
 <source url="https://www.techgear.gr/">Techgear</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η ABB παρουσίασε τον Intelleqt, τον πρώτο βιομηχανικό κινητήρα χαμηλής τάσης με ενσωματωμένο AI, edge computing χωρίς μπαταρίες και μείωση βλαβών έως 50%.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Τεχνητή νοημοσύνη: Πώς αλλάζει το marketing – Οι 5.000 ώρες εργασίας που εξοικονομεί μια εταιρεία κάθε μήνα</title>
-<link>https://www.fortunegreece.com/article/texniti-noimosini-pos-allazei-to-marketing-oi-5-000-ores-ergasias-pou-exoikonomei-mia-etaireia-kathe-mina/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/texniti-noimosini-pos-allazei-to-marketing-oi-5-000-ores-ergasias-pou-exoikonomei-mia-etaireia-kathe-mina</guid>
-<pubDate>Sun, 06 Dec 2026 17:00:26 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η AI αυτοματοποιεί καθημερινές εργασίες και αλλάζει τις απαιτήσεις από τα στελέχη marketing, φέρνοντας την επιχειρηματική ανάπτυξη στο επίκεντρο.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Ακουστικά με αισθητήρες ραδιοκυμάτων της Tacit μετατρέπουν τη σιωπηλή ομιλία σε κείμενο</title>
-<link>https://www.techgear.gr/akoystika-me-aisthitires-radiokymaton-tis-tacit-metatrepoyn-ti-siopili-omilia-se-keimeno-51600</link>
-<guid isPermaLink="false">url:https://techgear.gr/akoystika-me-aisthitires-radiokymaton-tis-tacit-metatrepoyn-ti-siopili-omilia-se-keimeno-51600</guid>
-<pubDate>Sat, 05 Dec 2026 20:19:00 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://www.techgear.gr/">Techgear</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Tacit παρουσιάζει ακουστικά $499 με αισθητήρες ραδιοκυμάτων που μετατρέπουν τη σιωπηλή ομιλία σε κείμενο μέσω AI. Δείτε χαρακτηριστικά και διάθεση.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Gov.gr Wallet: Πότε ισχύουν η ψηφιακή ταυτότητα και το δίπλωμα στην Ελλάδα και πότε απαιτείται φυσικό έγγραφο</title>
-<link>https://www.techgear.gr/gov-gr-wallet-pote-ischyoyn-i-psifiaki-taytotita-kai-to-diploma-stin-ellada-kai-pote-apaiteitai-fysiko-eggrafo-51596</link>
-<guid isPermaLink="false">url:https://techgear.gr/gov-gr-wallet-pote-ischyoyn-i-psifiaki-taytotita-kai-to-diploma-stin-ellada-kai-pote-apaiteitai-fysiko-eggrafo-51596</guid>
-<pubDate>Sat, 05 Dec 2026 07:36:00 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://www.techgear.gr/">Techgear</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Πού ισχύουν η ψηφιακή ταυτότητα και το δίπλωμα στο Gov.gr Wallet εντός Ελλάδας και ποιες είναι οι 4 εξαιρέσεις που απαιτούν υποχρεωτικά το φυσικό έγγραφο.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Zero-Waste Entrepreneurship Hackathon: Οι νέοι δημιουργούν βιώσιμες επιχειρηματικές ιδέες για ένα πιο κυκλικό μέλλον</title>
-<link>https://startup.gr/zero-waste-entrepreneurship-hackathon-oi-neoi-dimiourgoun-viosimes-epicheirimatikes-idees-gia-ena-pio-kykliko-mellon/</link>
-<guid isPermaLink="false">url:https://startup.gr/zero-waste-entrepreneurship-hackathon-oi-neoi-dimiourgoun-viosimes-epicheirimatikes-idees-gia-ena-pio-kykliko-mellon</guid>
-<pubDate>Mon, 02 Nov 2026 17:31:07 +0000</pubDate>
-<category>Startups</category>
-<source url="https://www.startup.gr/">Startup.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startup.gr · Startups&lt;/p&gt;&lt;p&gt;Μια ολοήμερη δράση βιώσιμης επιχειρηματικότητας, καινοτομίας και συνεργασίας έρχεται στις 27 Νοεμβρίου στην Περαία, με δωρεάν συμμετοχή για νέους και νέες 18-30 ετών. To InfinityGreece, με τη συνδιοργάνωση του Δήμου Θερμαϊκού και του Δημοτικού Συμβουλίου Νέων Θερμαϊκού, παρουσιάζει το Zero-Waste Entrepreneurship Hackathon (ZWE Hackathon), μια ολοήμερη εκπαιδευτική και συμμετοχική δράση που συνδέει τη νεανική επιχειρηματικότητα […]&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
