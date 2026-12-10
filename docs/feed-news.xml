@@ -6,8 +6,53 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 21:13:35 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 09:46:32 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>OpenAI: Πρώτα στοιχεία για κατανάλωση νερού και ρεύματος του ChatGPT</title>
+<link>https://www.businessdaily.gr/tehnologia/248304_openai-stoiheia-gia-periballontiko-apotypoma-kai-katanalosi-toy-chatgpt?utm_source=Feedelio&amp;utm_medium=news&amp;utm_campaign=ape&amp;utm_content=papadogiannis</link>
+<guid isPermaLink="false">url:https://businessdaily.gr/tehnologia/248304_openai-stoiheia-gia-periballontiko-apotypoma-kai-katanalosi-toy-chatgpt</guid>
+<pubDate>Thu, 10 Dec 2026 09:29:36 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η OpenAI δημοσίευσε έκθεση για το περιβαλλοντικό αποτύπωμα της AI της, η οποία χαρακτηρίζεται η πιο πλήρης μέχρι σήμερα, χωρίς όμως να αποκαλύπτει τη...&lt;/p&gt;</description>
+</item>
+<item>
+<title>ΗΠΑ: Κυβερνοεπιθέσεις με AI σε 17 πολιτείες – Εκτός λειτουργίας πλατφόρμες επιδομάτων ανεργίας</title>
+<link>https://www.ictplus.gr/ipa-kyvernoepitheseis-me-ai-se-17-politeies-ektos-leitourgias-platformes-epidomaton-anergias/</link>
+<guid isPermaLink="false">url:https://ictplus.gr/ipa-kyvernoepitheseis-me-ai-se-17-politeies-ektos-leitourgias-platformes-epidomaton-anergias</guid>
+<pubDate>Thu, 10 Dec 2026 09:02:51 +0000</pubDate>
+<category>Enterprise IT</category>
+<source url="https://www.ictplus.gr/">ICT Plus</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Ασυνήθιστα μαζικές αιτήσεις στο όνομα αποβιωσάντων και αλλαγές στα τραπεζικά στοιχεία δικαιούχων – Τουλάχιστον επτά πολιτείες απενεργοποίησαν προσωρινά τις ηλεκτρονικές υπηρεσίες τους Το άρθρο ΗΠΑ: Κυβερνοεπιθέσεις με AI σε 17 πολιτείες – Εκτός λειτουργίας πλατφόρμες επιδομάτων ανεργίας εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
+</item>
+<item>
+<title>ChatGPT: Πόσο ρεύμα και νερό καταναλώνει κάθε ερώτημα – Τα στοιχεία της OpenAI</title>
+<link>https://www.ictplus.gr/chatgpt-poso-revma-kai-nero-katanalonei-kathe-erotima-ta-stoicheia-tis-openai/</link>
+<guid isPermaLink="false">url:https://ictplus.gr/chatgpt-poso-revma-kai-nero-katanalonei-kathe-erotima-ta-stoicheia-tis-openai</guid>
+<pubDate>Thu, 10 Dec 2026 08:44:16 +0000</pubDate>
+<category>Enterprise IT</category>
+<source url="https://www.ictplus.gr/">ICT Plus</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Η OpenAI δημοσιοποίησε για πρώτη φορά αναλυτικές εκτιμήσεις για την κατανάλωση ηλεκτρικής ενέργειας και νερού που συνδέεται με τη χρήση του ChatGPT και του Codex, του εργαλείου τεχνητής νοημοσύνης για προγραμματισμό. Η έκθεση, η οποία παρουσιάστηκε στις 9 Δεκεμβρίου, βασίζεται σε πραγματικά δεδομένα αιτημάτων του Ιουλίου 2026 και επιχειρεί να αποτυπώσει το περιβαλλοντικό κόστος της […] Το άρθρο ChatGPT: Πόσο ρεύμα και νερό καταναλώνει κάθε ερώτημα – Τα στοιχεία της OpenAI εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Κινούμαι Ηλεκτρικά 3: τι αλλάζει για όσους παίρνουν ηλεκτρικό αυτοκίνητο</title>
+<link>https://techblog.gr/cars/kinoumai-ilektrika-3-ti-allazei-gia-osous-pairnoun-ilektriko-aftokinito/</link>
+<guid isPermaLink="false">url:https://techblog.gr/cars/kinoumai-ilektrika-3-ti-allazei-gia-osous-pairnoun-ilektriko-aftokinito</guid>
+<pubDate>Thu, 10 Dec 2026 07:50:49 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techblog.gr/feed/">Techblog</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Το «Κινούμαι Ηλεκτρικά 3» δέχεται αιτήσεις έως 31/12/2027 με 98 εκατ. ευρώ. Ποιες αγορές ηλεκτρικού μετράνε και πότε πληρώνεται η επιδότηση. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Κινούμαι Ηλεκτρικά 3: τι αλλάζει για όσους παίρνουν ηλεκτρικό αυτοκίνητο )&lt;/p&gt;</description>
+</item>
+<item>
+<title>The Game Awards 2026: Το GTA VI πρώτο με 8 υποψηφιότητες</title>
+<link>https://techblog.gr/videogames/the-game-awards-2026-to-gta-vi-proto-me-8-ypopsifiotites/</link>
+<guid isPermaLink="false">url:https://techblog.gr/videogames/the-game-awards-2026-to-gta-vi-proto-me-8-ypopsifiotites</guid>
+<pubDate>Thu, 10 Dec 2026 03:07:54 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techblog.gr/feed/">Techblog</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;The Game Awards 2026 υποψηφιότητες: Το GTA VI προηγείται με 8, ακολουθούν CONTROL Resonant και Resident Evil Requiem με 6. Όλες οι κατηγορίες. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( The Game Awards 2026: Το GTA VI πρώτο με 8 υποψηφιότητες )&lt;/p&gt;</description>
+</item>
 <item>
 <title>Εντελώς δωρεάν 3 μήνες Spotify και 2 Apple Music με νέο λογαριασμό στην Ελλάδα</title>
 <link>https://techmaniacs.gr/entelos-dorean-3-mines-spotify-kai-2-apple-music-me-neo-logariasmo-stin-ellada/</link>
@@ -43,24 +88,6 @@
 <category>Business &amp; tech media</category>
 <source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η εφορία σχεδιάζει την επέκταση του Ψηφιακού Πελατολογίου στον κλάδο των κοινωνικών εκδηλώσεων, με διασταυρώσεις στοιχείων για τον εντοπισμό αδήλωτων συναλλαγών και φοροδιαφυγής.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Ισραήλ: Μετατέθηκε για τις 17:30 – αντί για 15:30 – την Πέμπτη η ψήφος παροχής εμπιστοσύνης στην κυβέρνηση Άιζενκοτ</title>
-<link>https://www.naftemporiki.gr/kosmos/2200864/israil-metatethike-gia-tis-1730-anti-gia-1530-tin-pempti-i-psifos-parochis-empistosynis-stin-kyvernisi-aizenkot/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=israil-metatethike-gia-tis-1730-anti-gia-1530-tin-pempti-i-psifos-parochis-empistosynis-stin-kyvernisi-aizenkot</link>
-<guid isPermaLink="false">url:https://naftemporiki.gr/kosmos/2200864/israil-metatethike-gia-tis-1730-anti-gia-1530-tin-pempti-i-psifos-parochis-empistosynis-stin-kyvernisi-aizenkot</guid>
-<pubDate>Wed, 09 Dec 2026 17:50:57 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.naftemporiki.gr/feed/">Naftemporiki</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Naftemporiki · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η συνεδρίαση της Κνεσέτ για την έγκριση και την ορκωμοσία της κυβέρνησης του Γκάντι Άιζενκοτ, η οποία ήταν αρχικά προγραμματισμένη για αύριο στις 15:30, μετατέθηκε κατά δύο ώρες, για τις… Ισραήλ: Μετατέθηκε για τις 17:30 – αντί για 15:30 – την Πέμπτη η ψήφος παροχής εμπιστοσύνης στην κυβέρνηση Άιζενκοτ - Η ΝΑΥΤΕΜΠΟΡΙΚΗ&lt;/p&gt;</description>
-</item>
-<item>
-<title>Thessaloniki Innovation Festival. Η συνεχής ανάπτυξη της Pfizer στη Θεσσαλονίκη, οι ανταγωνιστικοί μισθοί στο ΕΚΕΤΑ και τα μνημόνια χωρίς απότύπωμα</title>
-<link>https://businessvoice.gr/top-stories/1004500/thessaloniki-innovation-festival-i-synechis-anaptyxi-tis-pfizer-sti-thessaloniki-oi-antagonistikoi-misthoi-sto-eketa-kai-ta-mnimonia-choris-apotypoma/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/top-stories/1004500/thessaloniki-innovation-festival-i-synechis-anaptyxi-tis-pfizer-sti-thessaloniki-oi-antagonistikoi-misthoi-sto-eketa-kai-ta-mnimonia-choris-apotypoma</guid>
-<pubDate>Wed, 09 Dec 2026 14:09:46 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Περισσότερα μνημόνια συνεργασίας από ό,τι ουσιαστικό αποτέλεσμα&lt;/p&gt;</description>
 </item>
 <item>
 <title>Starlink: 50% έκπτωση για 6 μήνες σε νέους πελάτες στην Ελλάδα</title>
@@ -126,58 +153,13 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Βιντεοσκοπημένο μήνυμα του υπουργού στο συνέδριο της Capital Link.&lt;/p&gt;</description>
 </item>
 <item>
-<title>Μητσοτάκης: Η Ελλάδα γίνεται ενεργειακή πύλη για το αμερικανικό LNG στην Ευρώπη</title>
-<link>https://www.fortunegreece.com/article/mitsotakis-apo-nea-iorki-i-ellada-pili-gia-to-amerikaniko-lng-stin-evropi/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/mitsotakis-apo-nea-iorki-i-ellada-pili-gia-to-amerikaniko-lng-stin-evropi</guid>
-<pubDate>Mon, 07 Dec 2026 20:09:15 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Στο επίκεντρο του 28ου επενδυτικού φόρουμ Capital Link οι αμερικανικές επενδύσεις στην ενέργεια, την τεχνολογία και τη βιομηχανία, αλλά και οι επιδόσεις της ελληνικής οικονομίας.&lt;/p&gt;</description>
-</item>
-<item>
-<title>CEO Binance: Αβάσιμες οι φήμες για κβαντικό κίνδυνο</title>
-<link>https://www.fortunegreece.com/article/ceo-binance-avasimes-oi-fimes-gia-kvantiko-kindino/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/ceo-binance-avasimes-oi-fimes-gia-kvantiko-kindino</guid>
-<pubDate>Mon, 07 Dec 2026 13:40:37 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ο Richard Teng μίλησε στο CNBC στο πλαίσιο του Abu Dhabi Finance Week, υποστηρίζοντας τον τετραετή κύκλο της αγοράς κρυπτονομισμάτων και εκμεταλλευόμενος τον ακραίο φόβο των επενδυτών.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Goldman Sachs: Η Τεχνητή Νοημοσύνη αναδιαμορφώνει τον χάρτη οικονομικής και γεωπολιτικής ισχύος – Ο ρόλος της Ελλάδας</title>
-<link>https://www.fortunegreece.com/article/goldman-sachs-i-texniti-noimosini-anadiamorfonei-ton-xarti-oikonomikis-kai-geopolitikis-isxios/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/goldman-sachs-i-texniti-noimosini-anadiamorfonei-ton-xarti-oikonomikis-kai-geopolitikis-isxios</guid>
-<pubDate>Mon, 07 Dec 2026 13:40:37 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η νέα έκθεση «The AI Swing States: Bargaining for Power in the AI Economy» αναδεικνύει τις χώρες που αποκτούν στρατηγική σημασία στην οικονομία της AI, με ειδική αναφορά στην Ελλάδα και τη METLEN.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Η Nexi Ελλάδος στο Bank Management Conference: Η συνεργασία τραπεζών και PayTechs ενισχύει την αξία των ψηφιακών πληρωμών για τις επιχειρήσεις</title>
-<link>https://www.fortunegreece.com/article/i-nexi-ellados-sto-bank-management-conference-i-sinergasia-trapezon-kai-paytechs-enisxiei-tin-axia-ton-psifiakon-pliromon-gia-tis-epixeiriseis/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/i-nexi-ellados-sto-bank-management-conference-i-sinergasia-trapezon-kai-paytechs-enisxiei-tin-axia-ton-psifiakon-pliromon-gia-tis-epixeiriseis</guid>
-<pubDate>Mon, 07 Dec 2026 12:46:48 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η Κάτια Σταθάκη, CEO της Nexi Ελλάδος, στο πλαίσιο του 24th Bank Management Conference αναφέρθηκε στις νέες δυνατότητες που ανοίγουν για τις επιχειρήσεις η αξιοποίηση των δεδομένων, το Open Banking και το Embedded Finance, με έμφαση στην απλότητα και την ασφάλεια των λύσεων ψηφιακών πληρωμών.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Υδρογονάνθρακες: Από το Ιόνιο στην Κρήτη – Ο σχεδιασμός της Chevron και το ορόσημο του Απριλίου</title>
-<link>https://www.fortunegreece.com/article/idrogonanthrakes-apo-to-ionio-stin-kriti-o-sxediasmos-tis-chevron-kai-to-orosimo-tou-apriliou/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/idrogonanthrakes-apo-to-ionio-stin-kriti-o-sxediasmos-tis-chevron-kai-to-orosimo-tou-apriliou</guid>
-<pubDate>Mon, 07 Dec 2026 11:01:30 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Οι σεισμικές έρευνες της Chevron και της HELLENiQ ENERGY, η προετοιμασία της γεώτρησης στο Block 2 και ο διαγωνισμός για νέα γεωφυσικά δεδομένα διαμορφώνουν το επόμενο κεφάλαιο της αναζήτησης υδρογονανθράκων στην Ελλάδα.&lt;/p&gt;</description>
-</item>
-<item>
-<title>ABB Intelleqt: Ο πρώτος βιομηχανικός κινητήρας χαμηλής τάσης με ενσωματωμένη τεχνητή νοημοσύνη</title>
-<link>https://www.techgear.gr/abb-intelleqt-o-protos-viomichanikos-kinitiras-chamilis-tasis-me-ensomatomeni-techniti-noimosyni-51616</link>
-<guid isPermaLink="false">url:https://techgear.gr/abb-intelleqt-o-protos-viomichanikos-kinitiras-chamilis-tasis-me-ensomatomeni-techniti-noimosyni-51616</guid>
-<pubDate>Mon, 07 Dec 2026 10:42:00 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://www.techgear.gr/">Techgear</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η ABB παρουσίασε τον Intelleqt, τον πρώτο βιομηχανικό κινητήρα χαμηλής τάσης με ενσωματωμένο AI, edge computing χωρίς μπαταρίες και μείωση βλαβών έως 50%.&lt;/p&gt;</description>
+<title>Zero-Waste Entrepreneurship Hackathon: Οι νέοι δημιουργούν βιώσιμες επιχειρηματικές ιδέες για ένα πιο κυκλικό μέλλον</title>
+<link>https://startup.gr/zero-waste-entrepreneurship-hackathon-oi-neoi-dimiourgoun-viosimes-epicheirimatikes-idees-gia-ena-pio-kykliko-mellon/</link>
+<guid isPermaLink="false">url:https://startup.gr/zero-waste-entrepreneurship-hackathon-oi-neoi-dimiourgoun-viosimes-epicheirimatikes-idees-gia-ena-pio-kykliko-mellon</guid>
+<pubDate>Mon, 02 Nov 2026 17:31:07 +0000</pubDate>
+<category>Startups</category>
+<source url="https://www.startup.gr/">Startup.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startup.gr · Startups&lt;/p&gt;&lt;p&gt;Μια ολοήμερη δράση βιώσιμης επιχειρηματικότητας, καινοτομίας και συνεργασίας έρχεται στις 27 Νοεμβρίου στην Περαία, με δωρεάν συμμετοχή για νέους και νέες 18-30 ετών. To InfinityGreece, με τη συνδιοργάνωση του Δήμου Θερμαϊκού και του Δημοτικού Συμβουλίου Νέων Θερμαϊκού, παρουσιάζει το Zero-Waste Entrepreneurship Hackathon (ZWE Hackathon), μια ολοήμερη εκπαιδευτική και συμμετοχική δράση που συνδέει τη νεανική επιχειρηματικότητα […]&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

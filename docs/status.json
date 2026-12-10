@@ -1,11 +1,11 @@
 {
-  "built": "2026-12-09T21:13:35.351622+00:00",
-  "items": 57,
+  "built": "2026-12-10T09:46:32.615291+00:00",
+  "items": 56,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 12,
-      "kept": 12,
+      "fetched": 11,
+      "kept": 11,
       "error": ""
     },
     {
@@ -29,7 +29,7 @@
     {
       "name": "Eventbrite — Athens startups",
       "fetched": 19,
-      "kept": 5,
+      "kept": 6,
       "error": ""
     },
     {
@@ -53,31 +53,31 @@
     {
       "name": "ICT Plus",
       "fetched": 21,
-      "kept": 0,
+      "kept": 2,
       "error": ""
     },
     {
       "name": "Techgear",
       "fetched": 50,
-      "kept": 2,
+      "kept": 1,
       "error": ""
     },
     {
       "name": "Startup.gr",
-      "fetched": 0,
-      "kept": 0,
-      "error": "ValueError: not a valid feed (<unknown>:94:2: mismatched tag)"
+      "fetched": 6,
+      "kept": 1,
+      "error": ""
     },
     {
       "name": "EMEA.gr",
       "fetched": 15,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
       "name": "Naftemporiki",
       "fetched": 30,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
@@ -88,20 +88,20 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 248,
-      "kept": 9,
+      "fetched": 180,
+      "kept": 4,
       "error": ""
     },
     {
       "name": "Business Daily",
       "fetched": 40,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
       "name": "Techblog",
       "fetched": 20,
-      "kept": 2,
+      "kept": 4,
       "error": ""
     },
     {
@@ -112,9 +112,9 @@
     },
     {
       "name": "Netweek",
-      "fetched": 0,
+      "fetched": 10,
       "kept": 0,
-      "error": "ValueError: not a valid feed (<unknown>:94:2: mismatched tag)"
+      "error": ""
     },
     {
       "name": "EU-Startups",
