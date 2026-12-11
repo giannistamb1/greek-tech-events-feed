@@ -6,43 +6,142 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 05:55:57 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 23:39:32 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
-<title>€40 million in funding to help SMEs develop workforce skills in artificial intelligence</title>
-<link>https://www.naftemporiki.gr/english/2201534/e40-million-in-funding-to-help-smes-develop-workforce-skills-in-artificial-intelligence/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=e40-million-in-funding-to-help-smes-develop-workforce-skills-in-artificial-intelligence</link>
-<guid isPermaLink="false">url:https://naftemporiki.gr/english/2201534/e40-million-in-funding-to-help-smes-develop-workforce-skills-in-artificial-intelligence</guid>
-<pubDate>Fri, 11 Dec 2026 05:50:08 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.naftemporiki.gr/feed/">Naftemporiki</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Naftemporiki · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Alternate Minister of National Economy and Finance Nikos Papathanasis has signed the Call for Applications for the Artificial Intelligence in SMEs initiative under the NSRF “Competitiveness 2021-2027” programme, aimed at… €40 million in funding to help SMEs develop workforce skills in artificial intelligence - Η ΝΑΥΤΕΜΠΟΡΙΚΗ&lt;/p&gt;</description>
-</item>
-<item>
-<title>«Κερκόπορτα» στην κυβερνοάμυνα του Δημοσίου οι αργοί διαγωνισμοί</title>
-<link>https://www.naftemporiki.gr/finance/economy/2201528/kerkoporta-stin-kyvernoamyna-toy-dimosioy-oi-argoi-diagonismoi/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=kerkoporta-stin-kyvernoamyna-toy-dimosioy-oi-argoi-diagonismoi</link>
-<guid isPermaLink="false">url:https://naftemporiki.gr/finance/economy/2201528/kerkoporta-stin-kyvernoamyna-toy-dimosioy-oi-argoi-diagonismoi</guid>
-<pubDate>Fri, 11 Dec 2026 05:21:44 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.naftemporiki.gr/feed/">Naftemporiki</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Naftemporiki · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Μια ευπάθεια που δεν διορθώνεται με αναβάθμιση λογισμικού έχει η κυβερνοάμυνα του ελληνικού Δημοσίου: οι πολυετείς καθυστερήσεις στους διαγωνισμούς για την ανάθεση έργων κυβερνοασφάλειας. Στο διάστημα από την προκήρυξη ενός… «Κερκόπορτα» στην κυβερνοάμυνα του Δημοσίου οι αργοί διαγωνισμοί - Η ΝΑΥΤΕΜΠΟΡΙΚΗ&lt;/p&gt;</description>
-</item>
-<item>
-<title>Xiaomi Watch 6: Με μπαταρία 1.200mAh και σώμα από τιτάνιο</title>
-<link>https://techmaniacs.gr/xiaomi-watch-6-mpataria-1200mah-kai-soma-apo-titanio/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/xiaomi-watch-6-mpataria-1200mah-kai-soma-apo-titanio</guid>
-<pubDate>Thu, 10 Dec 2026 21:33:37 +0000</pubDate>
+<title>Samsung: Χιλιάδες εσωτερικά έγγραφα διέρρευσαν μετά από επίθεση hackers</title>
+<link>https://techmaniacs.gr/kyvernoepithesi-sti-samsung-diarroi-ano-ton-10-gb-archeion/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/kyvernoepithesi-sti-samsung-diarroi-ano-ton-10-gb-archeion</guid>
+<pubDate>Fri, 11 Dec 2026 20:47:52 +0000</pubDate>
 <category>Tech media</category>
 <source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Xiaomi παρουσίασε στην Κίνα, μαζί με το Xiaomi 18 και τα Xiaomi AI Glasses Pro, το νέο Xiaomi Watch 6. Αυτό που ξεχωρίζει από την πρώτη ματιά είναι η τεράστια μπαταρία των 1.200mAh, χωρητικότητα σπάνια για smartwatch. Μαζί της έρχονται σώμα από κράμα τιτανίου, κρύσταλλο ζαφειριού και ένας ειδικός αισθητήρας που σου επιτρέπει να […] The post Xiaomi Watch 6: Με μπαταρία 1.200mAh και σώμα από τιτάνιο appeared first on Techmaniacs .&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Νέα κυβερνοεπίθεση στη Samsung φέρνει τον κορεατικό κολοσσό αντιμέτωπο με πιθανή διαρροή χιλιάδων εσωτερικών εγγράφων. Αυτή τη φορά οι χάκερ δεν φαίνεται να μπήκαν απευθείας στο εταιρικό δίκτυο της εταιρείας, αλλά στόχευσαν έναν εξωτερικό συνεργάτη που διαχειρίζεται υπηρεσίες cloud για λογαριασμό της. Σύμφωνα με το νοτιοκορεατικό IT Chosun, όπως το μετέφερε το SamMobile, μπορεί να […] The post Samsung: Χιλιάδες εσωτερικά έγγραφα διέρρευσαν μετά από επίθεση hackers appeared first on Techmaniacs .&lt;/p&gt;</description>
 </item>
 <item>
-<title>Επίσημα τα Xiaomi AI Glasses Pro: Κάμερα 50MP, αναγνώριση ίριδας και αυτονομία 16 ωρών</title>
-<link>https://techmaniacs.gr/xiaomi-ai-glasses-pro-kamera-50mp-4k-kai-eye-tracking/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/xiaomi-ai-glasses-pro-kamera-50mp-4k-kai-eye-tracking</guid>
-<pubDate>Thu, 10 Dec 2026 20:36:55 +0000</pubDate>
+<title>The Lord of the Rings: Ανακοινώθηκε νέο action-adventure παιχνίδι με πρωταγωνιστή τον Legolas</title>
+<link>https://www.techgear.gr/the-lord-of-the-rings-anakoinothike-neo-action-adventure-paichnidi-me-protagonisti-ton-legolas-51703</link>
+<guid isPermaLink="false">url:https://techgear.gr/the-lord-of-the-rings-anakoinothike-neo-action-adventure-paichnidi-me-protagonisti-ton-legolas-51703</guid>
+<pubDate>Fri, 11 Dec 2026 19:39:00 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://www.techgear.gr/">Techgear</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Crystal Dynamics αποκάλυψε το The Lord of the Rings: Legolas στα The Game Awards 2026. Το action-adventure σε Unreal Engine φέρνει το origin story του.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Η Google ανακοινώνει επισήμως την κυκλοφορία του νέου design του Android Auto</title>
+<link>https://techmaniacs.gr/i-google-anakoinonei-episimos-tin-kykloforia-toy-neoy-design-toy-android-auto/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/i-google-anakoinonei-episimos-tin-kykloforia-toy-neoy-design-toy-android-auto</guid>
+<pubDate>Fri, 11 Dec 2026 18:58:27 +0000</pubDate>
 <category>Tech media</category>
 <source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Xiaomi παρουσίασε μαζί με το Xiaomi 18 τη δεύτερη γενιά των έξυπνων γυαλιών της, τα Xiaomi AI Glasses Pro, και οι αλλαγές είναι αισθητές σε κάμερα, τεχνητή νοημοσύνη και αυτονομία. Ενώ το πρώτο μοντέλο έκανε βασικά λήψεις και βίντεο από τη δική σου οπτική, εδώ η εταιρεία φέρνει έξυπνα γυαλιά που καταλαβαίνουν ακριβώς τι […] The post Επίσημα τα Xiaomi AI Glasses Pro: Κάμερα 50MP, αναγνώριση ίριδας και αυτονομία 16 ωρών appeared first on Techmaniacs .&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Google ανακοινώνει σήμερα την κυκλοφορία του νέου design του Android Auto μέσω του προγράμματος beta, στο οποίο μπορείτε να εγγραφείτε και στην Ελλάδα μέσω του Google Play. Πρόκειται για μία από τις μεγαλύτερες αναβαθμίσεις που έχει κυκλοφορήσει η εταιρεία με πλήθος σημαντικών αλλαγών που οι οδηγοί ζητούσαν εδώ και αρκετό καιρό. Επιτέλους YouTube στο […] The post Η Google ανακοινώνει επισήμως την κυκλοφορία του νέου design του Android Auto appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>ΝΤΟΤΣΟΦΤ - Ανακοίνωση - Πρόσκληση προς το Επενδυτικό Κοινό με Εύρος Τιμής Διάθεσης</title>
+<link>https://www.businessdaily.gr/hrimatistiriakes-anakoinoseis/248694_ntotsoft-anakoinosi-prosklisi-pros-ependytiko-koino-me-eyros</link>
+<guid isPermaLink="false">url:https://businessdaily.gr/hrimatistiriakes-anakoinoseis/248694_ntotsoft-anakoinosi-prosklisi-pros-ependytiko-koino-me-eyros</guid>
+<pubDate>Fri, 11 Dec 2026 18:45:06 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η συνημμένη ανακοίνωση της DOTSOFT Α.Ε. παρουσιάζει τους όρους συμμετοχής στη Δημόσια Προσφορά,...&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ηλεκτρικά αυτοκίνητα: Τα νέα ηλιακά πάνελ υπόσχονται αυτονομία 7.200 χλμ. τον χρόνο</title>
+<link>https://techmaniacs.gr/ilektrika-aytokinita-ta-nea-iliaka-panel-yposchontai-aytonomia-7-200-chlm-ton-chrono/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/ilektrika-aytokinita-ta-nea-iliaka-panel-yposchontai-aytonomia-7-200-chlm-ton-chrono</guid>
+<pubDate>Fri, 11 Dec 2026 18:04:24 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Πάνω από 7.200 χιλιόμετρα αυτονομίας τον χρόνο θα μπορούσε να προσθέσει σε ένα ηλεκτρικό SUV η ηλιακή ενέργεια, αν το αμάξωμα ενσωμάτωνε νέας γενιάς φωτοβολταϊκά πάνελ περοβσκίτη-πυριτίου στην οροφή, το καπό και τις πόρτες. Οι πρώτες εκδοχές της τεχνολογίας έχουν ήδη βγει από το εργαστήριο και δοκιμάζονται στον δρόμο. Τα στοιχεία προέρχονται από μελέτη διεθνούς […] The post Ηλεκτρικά αυτοκίνητα: Τα νέα ηλιακά πάνελ υπόσχονται αυτονομία 7.200 χλμ. τον χρόνο appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Check Point: Οι 10 προβλέψεις για την κυβερνοασφάλεια το 2027</title>
+<link>https://businessvoice.gr/digital/1005023/check-point-oi-10-provlepseis-gia-tin-kyvernoasfaleia-to-2027/</link>
+<guid isPermaLink="false">url:https://businessvoice.gr/digital/1005023/check-point-oi-10-provlepseis-gia-tin-kyvernoasfaleia-to-2027</guid>
+<pubDate>Fri, 11 Dec 2026 17:25:42 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.emea.gr/feed/">EMEA.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Σύμφωνα με την έκθεση, η κυβερνοασφάλεια εισέρχεται σε μια εποχή κατά την οποία οι επιθέσεις μπορούν να εξελίσσονται ταχύτερα από την ανθρώπινη δυνατότητα αντίδρασης&lt;/p&gt;</description>
+</item>
+<item>
+<title>Η Ελλάδα αποκτά «δορυφορικό ραντάρ» για τα dark vessels με τον διαγωνισμό των 50 εκατ. ευρώ</title>
+<link>https://startupper.gr/news/290112/i-ellada-apokta-doryforiko-rantar-gia-ta-dark-vessels-me-ton-diagonismo-ton-50-ekat-evro/</link>
+<guid isPermaLink="false">url:https://startupper.gr/news/290112/i-ellada-apokta-doryforiko-rantar-gia-ta-dark-vessels-me-ton-diagonismo-ton-50-ekat-evro</guid>
+<pubDate>Fri, 11 Dec 2026 15:34:58 +0000</pubDate>
+<category>Startups</category>
+<source url="https://startupper.gr/">Startupper</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Τον τέταρτο διαγωνισμό του Εθνικού Διαστημικού Προγράμματος «HELLAS-SPACE 2.0» (συνολικού προϋπολογισμού 350 εκατ. ευρώ) προκήρυξε το Υπουργείο Ψηφιακής Διακυβέρνησης και Τεχνητής Νοημοσύνης σε συνεργασία με τον Ευρωπαϊκό Οργανισμό Διαστήματος και το Ελληνικό Κέντρο Διαστήματος, ύψους 50 εκατ. ευρώ, για την ανάπτυξη σμήνους μικροδορυφόρων γεωεντοπισμού ραδιοσυχνοτήτων The post Η Ελλάδα αποκτά «δορυφορικό ραντάρ» για τα dark vessels με τον διαγωνισμό των 50 εκατ. ευρώ appeared first on STARTUPPER .&lt;/p&gt;</description>
+</item>
+<item>
+<title>IMC26 | Η AI ήρθε για να μείνει. Η αξία βρίσκεται στον άνθρωπο και στη στρατηγική αξιοποίησή της</title>
+<link>https://www.insider.gr/market-news/436491/imc26-i-ai-irthe-gia-na-meinei-i-axia-brisketai-ston-anthropo-kai-sti-stratigiki</link>
+<guid isPermaLink="false">url:https://insider.gr/market-news/436491/imc26-i-ai-irthe-gia-na-meinei-i-axia-brisketai-ston-anthropo-kai-sti-stratigiki</guid>
+<pubDate>Fri, 11 Dec 2026 13:58:11 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Το 22ο Interactive Marketing Conference του IAB Hellas ανέδειξε πώς η τεχνητή νοημοσύνη αναδιαμορφών...&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ψηφιακό Διαβατήριο Μπαταριών: Η νέα ευρωπαϊκή υποχρέωση που αλλάζει την αγορά των ηλεκτρικών οχημάτων</title>
+<link>https://www.ictplus.gr/psifiako-diavatirio-batarion-i-nea-evropaiki-ypochreosi-pou-allazei-tin-agora-ton-ilektrikon-ochimaton/</link>
+<guid isPermaLink="false">url:https://ictplus.gr/psifiako-diavatirio-batarion-i-nea-evropaiki-ypochreosi-pou-allazei-tin-agora-ton-ilektrikon-ochimaton</guid>
+<pubDate>Fri, 11 Dec 2026 13:47:02 +0000</pubDate>
+<category>Enterprise IT</category>
+<source url="https://www.ictplus.gr/">ICT Plus</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Από τις 18 Φεβρουαρίου 2027 τίθεται σε εφαρμογή μία από τις σημαντικότερες νέες απαιτήσεις της ευρωπαϊκής νομοθεσίας για τις μπαταρίες. Το Ψηφιακό Διαβατήριο Μπαταριών (Digital Battery Passport) εισάγει ένα νέο σύστημα ηλεκτρονικής ταυτοποίησης και παρακολούθησης, το οποίο θα συνοδεύει συγκεκριμένες κατηγορίες μπαταριών σε όλη τη διάρκεια του κύκλου ζωής τους. Η νέα υποχρέωση προβλέπεται στον […] Το άρθρο Ψηφιακό Διαβατήριο Μπαταριών: Η νέα ευρωπαϊκή υποχρέωση που αλλάζει την αγορά των ηλεκτρικών οχημάτων εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Πόσο «κοστίζει» στον πλανήτη μια ερώτηση στο ChatGPT; Οι αριθμοί της OpenAI και οι ενστάσεις των ειδικών</title>
+<link>https://startupper.gr/ai/290133/poso-kostizei-ston-planiti-mia-erotisi-sto-chatgpt-oi-arithmoi-tis-openai-kai-oi-enstaseis-ton-eidikon/</link>
+<guid isPermaLink="false">url:https://startupper.gr/ai/290133/poso-kostizei-ston-planiti-mia-erotisi-sto-chatgpt-oi-arithmoi-tis-openai-kai-oi-enstaseis-ton-eidikon</guid>
+<pubDate>Fri, 11 Dec 2026 12:46:03 +0000</pubDate>
+<category>Startups</category>
+<source url="https://startupper.gr/">Startupper</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Εν μέσω αυξανόμενων πιέσεων για το περιβαλλοντικό αποτύπωμα των data centers, η OpenAI δημοσίευσε την πιο αναλυτική μέχρι σήμερα έκθεση του κλάδου για την κατανάλωση ενέργειας και νερού ανά αίτημα στο ChatGPT και το Codex The post Πόσο «κοστίζει» στον πλανήτη μια ερώτηση στο ChatGPT; Οι αριθμοί της OpenAI και οι ενστάσεις των ειδικών appeared first on STARTUPPER .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Κυβερνοασφάλεια με διαγωνισμούς του χθες! Ποιος φυλάει τα ψηφιακά σύνορα του Δημοσίου;</title>
+<link>https://www.ictplus.gr/kyvernoasfaleia-me-diagonismous-tou-chthes-poios-fylaei-ta-psifiaka-synora-tou-dimosiou/</link>
+<guid isPermaLink="false">url:https://ictplus.gr/kyvernoasfaleia-me-diagonismous-tou-chthes-poios-fylaei-ta-psifiaka-synora-tou-dimosiou</guid>
+<pubDate>Fri, 11 Dec 2026 11:38:34 +0000</pubDate>
+<category>Enterprise IT</category>
+<source url="https://www.ictplus.gr/">ICT Plus</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Άγονοι διαγωνισμοί, δικαστικές διαμάχες, συμβάσεις εκατομμυρίων και εταιρείες που δηλώνουν ειδικές στην κυβερνοασφάλεια, χωρίς ενιαίο σύστημα αξιολόγησης της πραγματικής τους επάρκειας. Την ώρα που η τεχνητή νοημοσύνη αλλάζει τους κανόνες των κυβερνοεπιθέσεων, το Δημόσιο εξακολουθεί να αναθέτει την ψηφιακή του άμυνα με όρους μιας άλλης εποχής. Το άρθρο Κυβερνοασφάλεια με διαγωνισμούς του χθες! Ποιος φυλάει τα ψηφιακά σύνορα του Δημοσίου; εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Χατζηδάκης: Δέκα χρόνια e-ΕΦΚΑ – Οι μεγάλες αλλαγές και το στοίχημα της επόμενης ημέρας</title>
+<link>https://www.ictplus.gr/chatzidakis-deka-chronia-e-efka-oi-megales-allages-kai-to-stoichima-tis-epomenis-imeras/</link>
+<guid isPermaLink="false">url:https://ictplus.gr/chatzidakis-deka-chronia-e-efka-oi-megales-allages-kai-to-stoichima-tis-epomenis-imeras</guid>
+<pubDate>Fri, 11 Dec 2026 11:13:36 +0000</pubDate>
+<category>Enterprise IT</category>
+<source url="https://www.ictplus.gr/">ICT Plus</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Η ταχύτερη απονομή συντάξεων, οι παρεμβάσεις για τους συνταξιούχους και ο ψηφιακός μετασχηματισμός βρέθηκαν στο επίκεντρο της εκδήλωσης για τη συμπλήρωση δέκα ετών από τη θεσμοθέτηση του e-ΕΦΚΑ. Το άρθρο Χατζηδάκης: Δέκα χρόνια e-ΕΦΚΑ – Οι μεγάλες αλλαγές και το στοίχημα της επόμενης ημέρας εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
+</item>
+<item>
+<title>ΔΕΗ: Data Center 1 GW στη Δυτική Μακεδονία – Το μεγάλο επενδυτικό σχέδιο και η ενεργειακή πρόκληση της Ευρώπης</title>
+<link>https://www.ictplus.gr/dei-data-center-1-gw-sti-dytiki-makedonia-to-megalo-ependytiko-schedio-kai-i-energeiaki-proklisi-tis-evropis/</link>
+<guid isPermaLink="false">url:https://ictplus.gr/dei-data-center-1-gw-sti-dytiki-makedonia-to-megalo-ependytiko-schedio-kai-i-energeiaki-proklisi-tis-evropis</guid>
+<pubDate>Fri, 11 Dec 2026 11:11:26 +0000</pubDate>
+<category>Enterprise IT</category>
+<source url="https://www.ictplus.gr/">ICT Plus</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Το σχέδιο του Ομίλου ΔΕΗ για τη δημιουργία ενός μεγάλου ενεργειακού και τεχνολογικού κόμβου παρουσίασε ο Γιώργος Στάσσης στις Βρυξέλλες. Η ανάγκη ανάπτυξης Data Centers χωρίς αύξηση του ενεργειακού κόστους για τους καταναλωτές βρέθηκε στο επίκεντρο των δηλώσεών του στο Mononews. Το άρθρο ΔΕΗ: Data Center 1 GW στη Δυτική Μακεδονία – Το μεγάλο επενδυτικό σχέδιο και η ενεργειακή πρόκληση της Ευρώπης εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Διαβατήρια ηγετών και επιχειρηματιών σε ευάλωτες βάσεις δεδομένων – Τι έχει επιβεβαιωθεί</title>
+<link>https://www.fortunegreece.com/article/diavatiria-igeton-kai-epixeirimation-se-evalotes-vaseis-dedomenon-ti-exei-epivevaiothei/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/diavatiria-igeton-kai-epixeirimation-se-evalotes-vaseis-dedomenon-ti-exei-epivevaiothei</guid>
+<pubDate>Fri, 11 Dec 2026 10:45:52 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ερευνητής κυβερνοασφάλειας αναφέρει ότι εντόπισε πρόσβαση σε εκατομμύρια αρχεία ταξιδιωτών, μεταξύ των οποίων έγγραφα ηγετών και επιχειρηματιών. Οι ευπάθειες έχουν διορθωθεί, σύμφωνα με τον ίδιο, αλλά η έκταση πιθανής πρόσβασης από τρίτους παραμένει υπό διερεύνηση.&lt;/p&gt;</description>
+</item>
+<item>
+<title>The Game Awards 2026: Το GTA VI Παιχνίδι της Χρονιάς με 7 βραβεία</title>
+<link>https://techblog.gr/videogames/the-game-awards-2026-to-gta-vi-paichnidi-tis-chronias-me-7-vraveia/</link>
+<guid isPermaLink="false">url:https://techblog.gr/videogames/the-game-awards-2026-to-gta-vi-paichnidi-tis-chronias-me-7-vraveia</guid>
+<pubDate>Fri, 11 Dec 2026 06:45:09 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techblog.gr/feed/">Techblog</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Το GTA VI είναι το Παιχνίδι της Χρονιάς στα The Game Awards 2026 με 7 βραβεία από 8 υποψηφιότητες. Όλοι οι νικητές ανά κατηγορία. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( The Game Awards 2026: Το GTA VI Παιχνίδι της Χρονιάς με 7 βραβεία )&lt;/p&gt;</description>
 </item>
 <item>
 <title>Xiaomi Watch 6: Επίσημη παρουσίαση με μπαταρία 1.200mAh, κάσα τιτανίου και τα νέα Xiaomi AI Glasses</title>
@@ -52,51 +151,6 @@
 <category>Tech media</category>
 <source url="https://www.techgear.gr/">Techgear</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Xiaomi παρουσίασε το Watch 6 με μπαταρία 1.200mAh, κάσα τιτανίου και αισθητήρα EMG, μαζί με τα Xiaomi AI Glasses με κάμερα 12MP και Snapdragon AR1.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Xiaomi 18: Επίσημο με μπαταρία 7.250mAh, δύο κάμερες 200MP και τον ίδιο επεξεργαστή με το Pro</title>
-<link>https://techmaniacs.gr/episimo-to-xiaomi-18-timi-7250mah-kai-dyo-kameres-200mp/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/episimo-to-xiaomi-18-timi-7250mah-kai-dyo-kameres-200mp</guid>
-<pubDate>Thu, 10 Dec 2026 17:44:54 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Xiaomi παρουσίασε επίσημα στην Κίνα το απλό Xiaomi 18, αποκαλύπτοντας όλα τα χαρακτηριστικά και την τιμή του βασικού μοντέλου της νέας της flagship σειράς. Παρότι δεν κουβαλάει την ονομασία Pro, κρατάει τον ίδιο επεξεργαστή και ακριβώς το ίδιο σύστημα πίσω καμερών με το Xiaomi 18 Pro, ενώ χωράει μέσα του ακόμη μεγαλύτερη μπαταρία στα […] The post Xiaomi 18: Επίσημο με μπαταρία 7.250mAh, δύο κάμερες 200MP και τον ίδιο επεξεργαστή με το Pro appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Τριπλασιάστηκαν οι επιθέσεις malware που μεταμφιέζονται σε εργαλεία AI</title>
-<link>https://startupper.gr/ai/289926/triplasiastikan-oi-epitheseis-malware-pou-metamfiezontai-se-ergaleia-ai/</link>
-<guid isPermaLink="false">url:https://startupper.gr/ai/289926/triplasiastikan-oi-epitheseis-malware-pou-metamfiezontai-se-ergaleia-ai</guid>
-<pubDate>Thu, 10 Dec 2026 14:09:09 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Ραγδαία κλιμάκωση των κυβερνοαπειλών με καταλύτη την Τεχνητή Νοημοσύνη καταγράφει η ετήσια έκθεση «Kaspersky Security Bulletin 2026», αποκαλύπτοντας ότι τα συστήματα της εταιρείας εντόπισαν και απέκλεισαν φέτος κατά μέσο όρο 522.000 κακόβουλα αρχεία καθημερινά (+4,4% έναντι του 2025), ενώ τριπλασιάστηκαν παγκοσμίως οι επιθέσεις από κακόβουλο λογισμικό και δυνητικά ανεπιθύμητες εφαρμογές που μεταμφιέζονταν σε δημοφιλή εργαλεία AI The post Τριπλασιάστηκαν οι επιθέσεις malware που μεταμφιέζονται σε εργαλεία AI appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Thessaloniki Innovation Festival: Όταν το ελληνικό ταλέντο συναντά το παγκόσμιο mindset, το Physical AI και την «πραγματική» οικονομία</title>
-<link>https://startupper.gr/ai/289847/thessaloniki-innovation-festival-otan-to-elliniko-talento-synanta-to-pagkosmio-mindset-to-physical-ai-kai-tin-pragmatiki-oikonomia/</link>
-<guid isPermaLink="false">url:https://startupper.gr/ai/289847/thessaloniki-innovation-festival-otan-to-elliniko-talento-synanta-to-pagkosmio-mindset-to-physical-ai-kai-tin-pragmatiki-oikonomia</guid>
-<pubDate>Thu, 10 Dec 2026 12:18:39 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Με κεντρικό μήνυμα τη σκέψη «Beyond Greece», την ανάγκη ανάληψης ουσιαστικού ρίσκου και τη μετάβαση της Τεχνητής Νοημοσύνης από την οθόνη στον φυσικό κόσμο και τους παραδοσιακούς κλάδους, πραγματοποιήθηκε με μεγάλη επιτυχία στη Θεσσαλονίκη η εκδήλωση της Endeavor Greece και του Panathēnea στο πλαίσιο του Thessaloniki Innovation Festival. Ιδρυτές διεθνών unicorns, πρωτοπόροι της ρομποτικής από […] The post Thessaloniki Innovation Festival: Όταν το ελληνικό ταλέντο συναντά το παγκόσμιο mindset, το Physical AI και την «πραγματική» οικονομία appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Κινούμαι Ηλεκτρικά 3: τι αλλάζει για όσους παίρνουν ηλεκτρικό αυτοκίνητο</title>
-<link>https://techblog.gr/cars/kinoumai-ilektrika-3-ti-allazei-gia-osous-pairnoun-ilektriko-aftokinito/</link>
-<guid isPermaLink="false">url:https://techblog.gr/cars/kinoumai-ilektrika-3-ti-allazei-gia-osous-pairnoun-ilektriko-aftokinito</guid>
-<pubDate>Thu, 10 Dec 2026 07:50:49 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techblog.gr/feed/">Techblog</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Το «Κινούμαι Ηλεκτρικά 3» δέχεται αιτήσεις έως 31/12/2027 με 98 εκατ. ευρώ. Ποιες αγορές ηλεκτρικού μετράνε και πότε πληρώνεται η επιδότηση. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Κινούμαι Ηλεκτρικά 3: τι αλλάζει για όσους παίρνουν ηλεκτρικό αυτοκίνητο )&lt;/p&gt;</description>
-</item>
-<item>
-<title>The Game Awards 2026: Το GTA VI πρώτο με 8 υποψηφιότητες</title>
-<link>https://techblog.gr/videogames/the-game-awards-2026-to-gta-vi-proto-me-8-ypopsifiotites/</link>
-<guid isPermaLink="false">url:https://techblog.gr/videogames/the-game-awards-2026-to-gta-vi-proto-me-8-ypopsifiotites</guid>
-<pubDate>Thu, 10 Dec 2026 03:07:54 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techblog.gr/feed/">Techblog</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;The Game Awards 2026 υποψηφιότητες: Το GTA VI προηγείται με 8, ακολουθούν CONTROL Resonant και Resident Evil Requiem με 6. Όλες οι κατηγορίες. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( The Game Awards 2026: Το GTA VI πρώτο με 8 υποψηφιότητες )&lt;/p&gt;</description>
 </item>
 <item>
 <title>ΑΑΔΕ: Στο μικροσκόπιο γάμοι και βαπτίσεις – Ψηφιακό πελατολόγιο για κτήματα, δεξιώσεις και catering</title>
@@ -115,24 +169,6 @@
 <category>Business &amp; tech media</category>
 <source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η πρώτη ελληνική neobank ενισχύει τη διασύνδεση της ακαδημαϊκής έρευνας με την επιχειρηματικότητα, επενδύοντας στη χρηματοοικονομική τεχνολογία, την τεχνητή νοημοσύνη και την ανάπτυξη του ελληνικού οικοσυστήματος καινοτομίας.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Μανώλης Σιγάλας στο 28th Annual Capital Link Invest in Greece Forum: Υποδομές 2030+: Ισχυρός εγχώριος κλάδος με καινοτομία και εξωστρέφεια</title>
-<link>https://www.fortunegreece.com/article/manolis-sigalas-sto-28th-annual-capital-link-invest-in-greece-forum-ipodomes-2030-isxiros-egxorios-klados-me-kainotomia-kai-exostrefeia/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/manolis-sigalas-sto-28th-annual-capital-link-invest-in-greece-forum-ipodomes-2030-isxiros-egxorios-klados-me-kainotomia-kai-exostrefeia</guid>
-<pubDate>Tue, 08 Dec 2026 17:37:33 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Έπειτα από μια περίοδο έντονης ανάπτυξης, ο ελληνικός κατασκευαστικός τομέας φαίνεται να εισέρχεται σε μια φάση σταθεροποίησης.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Πιερρακάκης: Επενδυτικές ευκαιρίες 20 δισ. ευρώ στην Ελλάδα σε βάθος 10ετίας</title>
-<link>https://www.fortunegreece.com/article/pierrakakis-ependitikes-efkairies-20-dis-evro-stin-ellada-se-vathos-10etias/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/pierrakakis-ependitikes-efkairies-20-dis-evro-stin-ellada-se-vathos-10etias</guid>
-<pubDate>Tue, 08 Dec 2026 09:21:10 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Βιντεοσκοπημένο μήνυμα του υπουργού στο συνέδριο της Capital Link.&lt;/p&gt;</description>
 </item>
 <item>
 <title>Zero-Waste Entrepreneurship Hackathon: Οι νέοι δημιουργούν βιώσιμες επιχειρηματικές ιδέες για ένα πιο κυκλικό μέλλον</title>

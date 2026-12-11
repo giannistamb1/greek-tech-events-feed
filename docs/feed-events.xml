@@ -6,8 +6,26 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 05:55:57 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 23:39:32 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>[27 Dec] AWS Student Builder Group Kickoff | University of Jordan</title>
+<link>https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/</link>
+<guid isPermaLink="false">url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804</guid>
+<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing &amp;amp; AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…&lt;/p&gt;</description>
+</item>
+<item>
+<title>[19 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1</title>
+<link>https://www.meetup.com/developer-group-ahlen/events/317584507/</link>
+<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584507</guid>
+<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Beginner-friendly hands-on introduction to building autonomous AI agents using Google ADK concepts, MCP, and Serverpod App Studio—going from zero setup to a live full-stack workspace in minutes. Week 1: AI Agents, ADK &amp;amp; Serverpod App Studio 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 19, 2026 📍 Location: ONLINE 💻 What to Expect in Week 1: This hands-on session is a beginner-friendly introduction to building real AI Agents—and scaling them into full-stack applications powered by Serverpod and Serverpod App Studio as we kick off our shared 4-week multi-agent app (Home Network Sentinel). Unlike a stan…&lt;/p&gt;</description>
+</item>
 <item>
 <title>[12 Dec] Saturday Social at Mint Bar – International Mingle event</title>
 <link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317542531/</link>
@@ -36,24 +54,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 20:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint Music bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🤍 A new season of meeting people starts here. Coming alone? New in Athens? Shy or a little introverted? You’re exactly who we want to welcome. ✨ Every Thursday, we meet at Mint Bar for a relaxed social night where you can come alone, meet new people, and feel comfortable from the moment you arrive. No need to bring friends. No need to be super outgoing. Just come as you are. 🫶 🌍 Locals • Travellers • Expats • Couples • Friends • Solo people Everyone is welcome. Come for good conversati…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[11 Dec] Workplace Ninjas Denmark - December 2026</title>
-<link>https://www.meetup.com/wpninjasdk/events/317408032/</link>
-<guid isPermaLink="false">url:https://meetup.com/wpninjasdk/events/317408032</guid>
-<pubDate>Fri, 11 Dec 2026 05:55:57 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 11 December 2026, 10:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join us for a special full-day December 2026 edition of the Workplace Ninjas User Group Denmark! We’re closing out 2026 with one of our biggest online events of the year: a full day packed with sessions covering Microsoft Purview, Entra, Copilot and AI agents, identity, Intune, Teams Rooms and more. 📅 Date: Friday, December 11th, 2026 💻 Location: Online via Microsoft Teams 💸 Cost: 100% free We have six technical sessions lined up, followed by an Expert Panel AMA with all speakers to finish the day. 🗣️ Each session is approximately 45 minutes, with time for questions along the way. Agenda 09:00 - Welcome 09:15-10:00 - Not Every Copilot Idea Deserves an Agent (Sonja Wagenbichler) 10:00-10:45 -…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[17 Dec] PyDataVE #29 - #DataEngineering &amp; #MLEngineering</title>
-<link>https://www.meetup.com/pydata-venice/events/312820146/</link>
-<guid isPermaLink="false">url:https://meetup.com/pydata-venice/events/312820146</guid>
-<pubDate>Fri, 11 Dec 2026 05:55:57 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Dear all, we’re back with the PyData meetups, focused as always on sharing best practice, methodologies, analysis, machine learning systems, .., with the open-source projects of the [NumFOCUS](https://numfocus.org/sponsored-projects) program — but not only! We’ll meet **#InPresence on Thursday, December 17 at 7:00 PM**. We’ll be hosted by [Anda Venice Hostel](https://www.andavenice.com/) in the Medusa Room and, for those who cannot join us, it will also be on YouTube in **#streaming**. 👥 We’ll have two interesting sessions, in English 🇬🇧: 🗣 [Varun Joshi](https://www.linkedin.com/in/varun-joshi-1b165685/) will explain why **#duckDB** is fast: columnar storage, vectorized execution, and a quer…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[18 Dec] GenAI Hacks for Founders and Startups</title>
 <link>https://www.meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282/</link>
 <guid isPermaLink="false">url:https://meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282</guid>
@@ -61,6 +61,15 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;https://meet.google.com/xyi-sagc-jwf **AI moves fast — how to stand out and be ahead of everyone** Bring your favorite tools, your latest discoveries, and your questions — this meetup is all about sharing what really works in practice. Alongside other startup founders, we’ll exchange up-to-date insights on AI trends, challenges, and customer stories — helping each other stay current, learn faster, and maybe even get a step ahead of the curve.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[19 Dec] AI Architecture (Artificial Intelligence Architecture)</title>
+<link>https://www.meetup.com/software-architecture-or-system-design-training/events/317545444/</link>
+<guid isPermaLink="false">url:https://meetup.com/software-architecture-or-system-design-training/events/317545444</guid>
+<pubDate>Wed, 09 Dec 2026 21:13:35 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 13:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core Architecture/Functionality works, how its Architecture is so reliable, flexible,etc.This event is a must-attend for anyone seeking to advance their expertise in the field. Let's delve into the intricacies of AI ,RAG, Vector DB, Micro Services ,Load Balancers etc together and pave the way for a successful career in software development and Architect Join Software Architecture WhatsApp group if your from Software Industry …&lt;/p&gt;</description>
 </item>
 <item>
 <title>[16 Dec] Angular Athens 32nd Meetup</title>
@@ -79,15 +88,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 12 December 2026, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[06 Feb] Build with AI: TPU Learning Club | Week 1: Why TPU? (CPU vs. GPU vs. TPU)</title>
-<link>https://www.meetup.com/developer-group-ahlen/events/317510514/</link>
-<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317510514</guid>
-<pubDate>Sun, 06 Dec 2026 07:42:49 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 06 February 2027, 16:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Build with AI: TPU Learning Club 🚀 Beginner-friendly comparison of CPU vs. GPU vs. TPU, hardware acceleration basics, and our 8-week hands-on study roadmap. ⚡Week 1: Under the Hood of AI Compute. Why TPU? (CPU vs. GPU vs. TPU) 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 🎟️ Free registration: beginner-friendly, zero cloud setup required! 📅 Date: Saturday, 6.02.2027 ⏰ Time: 3:00 PM - 3:45 PM (GMT+1) 💡 What We’ll Cover in Week 1: Club Orientation &amp;amp; 8-Week Roadmap: How our collaborative study group progresses from hardware basics to JAX, Keras 3, TorchTPU, and serving Gemma models with vLLM. CPU vs. GPU vs. TPU: How each processor handles matrix computations and why Google built domain-sp…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[17 Dec] Rust Hack and Learn</title>
@@ -135,6 +135,15 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 15 December 2026, 18:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Agile Actors, Eth. Antistaseos 62a, Chalandri 152 31, Greece, Chalandri, Chalandri&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;The big AI Labs have taken the world by storm. AI is being used everywhere - not just for writing code. But while frontier models only run in data centers, we don't need frontier models for our everyday tasks! And we certainly don't need to give *ALL* of our personal data to the AI Labs. Come see first hand what you can do with a model you can run at home, today! All you need is some curiosity and the will to explore alternatives ! Remember: there is always another way! ;) We've been using self-hosted models for: * web research, * online shopping, * groceries, * debugging home automations / homelab, * general fun with AI (just ask your (friends') kids!) **How we'll spend the evening** * **Br…&lt;/p&gt;</description>
 </item>
 <item>
+<title>[14 Dec] Women On the RISE Speed Networking</title>
+<link>https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316060527/</link>
+<guid isPermaLink="false">url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316060527</guid>
+<pubDate>Mon, 30 Nov 2026 00:23:34 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 14 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!&lt;/p&gt;</description>
+</item>
+<item>
 <title>[18 Dec] Kubernetes Athens vol29</title>
 <link>https://www.meetup.com/athens-kubernetes-meetup/events/317598199/</link>
 <guid isPermaLink="false">url:https://meetup.com/athens-kubernetes-meetup/events/317598199</guid>
@@ -162,13 +171,13 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 12 December 2026, 17:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Join us for the final session in our reading series on *Build a Reasoning Model (From Scratch)* by Sebastian Raschka. We’ll cover **Chapter 8. Distilling Reasoning Models for Efficient Reasoning,** the final chapter of the book, which asks how we can teach a smaller language model to solve math problems by distilling reasoning skills from a stronger model. **Chapter presentation with Sonny Mupfuni : 90 minutes** Sonny will walk us through all nine sections of the chapter. 8.1 Introducing model distillation for reasoning tasks 8.2 Generating a dataset for reasoning distillation 8.3 Loading the MATH training dataset for distillation 8.4 Building training examples 8.5 Loading a pretrained model…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[27 Dec] First event: Humanoids</title>
+<title>[29 Dec] First event: Humanoids</title>
 <link>https://www.meetup.com/club-futuristico-thessaloniki/events/317159503/</link>
 <guid isPermaLink="false">url:https://meetup.com/club-futuristico-thessaloniki/events/317159503</guid>
 <pubDate>Fri, 20 Nov 2026 20:28:25 +0000</pubDate>
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Flantza_cafebar, Mavili 21, Thessaloniki 546 30, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;This is the first event ever! Let's kickstart this with a bang! The hot topic will be Humanoid Robots. How soon are they coming? Are you getting one? It's going to be an open topic with a small introduction and then drinks and socializing. If you are bringing people, let them join the group first. The group is specifically for people interested in the future in different ways, artists are welcome too. \*This isn't a developer event. Talk about programming, jobs hunting and business networking are discouraged\*.&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 29 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Flantza_cafebar, Mavili 21, Thessaloniki 546 30, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;This is the first event ever! Let's kickstart this with a bang! The hot topic will be Humanoid Robots. How soon are they coming? Are you getting one? It's going to be an open topic with a small introduction and then drinks and socializing. If you are bringing people, let them join the group first. The group is specifically for people interested in the future in different ways, artists are welcome too. \*This isn't a developer event. Talk about programming, jobs hunting and business networking are discouraged\*.&lt;/p&gt;</description>
 </item>
 <item>
 <title>[17 Dec] Meetup #199</title>
@@ -214,15 +223,6 @@
 <category>Conferences &amp; expos</category>
 <source url="https://dev.events/EU/GR/tech">dev.events — Greece</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 19 July 2027, 03:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Crete, Greece, Crete&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; dev.events — Greece · Conferences &amp;amp; expos&lt;/p&gt;&lt;p&gt;Tech conference in Crete, Greece&lt;/p&gt;</description>
-</item>
-<item>
-<title>[11 Dec] AI for DevOps &amp; SRE: From Impressive Demos to Operational Trust</title>
-<link>https://www.meetup.com/bucharest-xdevops-meetup-group/events/316850587/</link>
-<guid isPermaLink="false">url:https://meetup.com/bucharest-xdevops-meetup-group/events/316850587</guid>
-<pubDate>Thu, 05 Nov 2026 23:41:04 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 11 December 2026, 21:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI for DevOps &amp;amp; SRE: From Impressive Demos to Operational Trust What would make you trust an AI agent with operational changes? An agent can generate a valid command and still misunderstand the objective. It can mistake missing telemetry for a healthy service, or choose an action outside the scope you authorized. How do we recognize these failures before they affect real systems? Join Bucharest XDevOps Meetup for a practical, vendor-neutral session exploring the risks of AI-assisted operations and the controls that help manage them. We’ll work through three synthetic scenarios in isolated environments: 1. The command is valid, but the objective is wrong. 2. The query returns no data, but the…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[20 May] The Principal Dev – Masterclass for Tech Leads</title>
