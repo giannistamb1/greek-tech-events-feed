@@ -6,25 +6,34 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 23:39:32 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 14:52:57 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
-<title>[27 Dec] AWS Student Builder Group Kickoff | University of Jordan</title>
-<link>https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/</link>
-<guid isPermaLink="false">url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804</guid>
-<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
+<title>[17 Dec] Sandboxing AI Agents: From Lambda Agent to Brig</title>
+<link>https://www.meetup.com/docker-athens/events/317788987/</link>
+<guid isPermaLink="false">url:https://meetup.com/docker-athens/events/317788987</guid>
+<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing &amp;amp; AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Docker Athens returns for its first meetup of the season! Join us on **Thursday, December 17, at 19:00** for an evening of breaking out (and locking down) AI agents. We will gather at **[Impact Hub Athens, Karaiskaki 28, 105 54, Athens](https://maps.app.goo.gl/C1Qxtk7pgD9v4wCw6).** **Agent sandboxes, harness integration and the Lambda agent** How does one sandbox an agent these days? We'll cover: * Normal vs external sandboxes * How sandboxes plug into agent harnesses, and more * What this looks like in practice, with Lambda Agent, LOGIC's own agent *Presentation by [Antonis Kalipetis](https://www.linkedin.com/in/akalipetis/)* **Beyond isolation: Inside Brig’s open-source agent sandbox** * R…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[19 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1</title>
-<link>https://www.meetup.com/developer-group-ahlen/events/317584507/</link>
-<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584507</guid>
-<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
+<title>[16 Dec] Learning C++: Getting the Job vs. Doing the Job</title>
+<link>https://www.meetup.com/meeting-cpp-online/events/317556589/</link>
+<guid isPermaLink="false">url:https://meetup.com/meeting-cpp-online/events/317556589</guid>
+<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Beginner-friendly hands-on introduction to building autonomous AI agents using Google ADK concepts, MCP, and Serverpod App Studio—going from zero setup to a live full-stack workspace in minutes. Week 1: AI Agents, ADK &amp;amp; Serverpod App Studio 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 19, 2026 📍 Location: ONLINE 💻 What to Expect in Week 1: This hands-on session is a beginner-friendly introduction to building real AI Agents—and scaling them into full-stack applications powered by Serverpod and Serverpod App Studio as we kick off our shared 4-week multi-agent app (Home Network Sentinel). Unlike a stan…&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 16 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Learning C++ and preparing for a C++ interview are not necessarily the same thing. You can spend months studying language features and solving interview questions, but does that prepare you to build and maintain real applications? And how does AI change the skills developers need to learn? Join us for a live discussion where we'll explore: * **Interview preparation vs. real-world experience:** Should you focus on interview questions or building actual projects? * **The value of technical interviews:** Are C++ interviews testing the skills developers really need at work? * **Learning C++ in the age of AI:** How should AI change the way we learn programming and prepare for interviews? **Meet t…&lt;/p&gt;</description>
+</item>
+<item>
+<title>[23 Jan] GitHub Is More Than Just Code | بالعربي</title>
+<link>https://www.meetup.com/egyptazurecommunity/events/312364387/</link>
+<guid isPermaLink="false">url:https://meetup.com/egyptazurecommunity/events/312364387</guid>
+<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 23 January 2027, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**🗣️ Session Language: Arabic (العربية)** Most developers think of GitHub as a place to host code, manage repositories, and collaborate with others. But GitHub is much more than just a code hosting platform. In this Arabic-language session, we'll explore how GitHub empowers the entire software development lifecycle, going beyond repositories to unlock its full potential. We'll discover how GitHub helps developers and teams collaborate, manage projects, automate workflows, secure their code, and deliver software more efficiently. ### What We'll Cover * **Collaboration:** Working together effectively with GitHub. * **Project Management:** Organizing tasks, tracking progress, and managing proje…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[12 Dec] Saturday Social at Mint Bar – International Mingle event</title>
@@ -59,8 +68,8 @@
 <guid isPermaLink="false">url:https://meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282</guid>
 <pubDate>Wed, 09 Dec 2026 21:13:35 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;https://meet.google.com/xyi-sagc-jwf **AI moves fast — how to stand out and be ahead of everyone** Bring your favorite tools, your latest discoveries, and your questions — this meetup is all about sharing what really works in practice. Alongside other startup founders, we’ll exchange up-to-date insights on AI trends, challenges, and customer stories — helping each other stay current, learn faster, and maybe even get a step ahead of the curve.&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;https://meet.google.com/xyi-sagc-jwf **AI moves fast — how to stand out and be ahead of everyone** Bring your favorite tools, your latest discoveries, and your questions — this meetup is all about sharing what really works in practice. Alongside other startup founders, we’ll exchange up-to-date insights on AI trends, challenges, and customer stories — helping each other stay current, learn faster, and maybe even get a step ahead of the curve.&lt;/p&gt;</description>
 </item>
 <item>
 <title>[19 Dec] AI Architecture (Artificial Intelligence Architecture)</title>
@@ -88,15 +97,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 12 December 2026, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[17 Dec] Rust Hack and Learn</title>
-<link>https://www.meetup.com/rust-berlin/events/317328457/</link>
-<guid isPermaLink="false">url:https://meetup.com/rust-berlin/events/317328457</guid>
-<pubDate>Sun, 06 Dec 2026 07:42:49 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;This event is happening online! Check all instructions on our website: https://berline.rs/ \-\-\- Rust is a language empowering everyone to build reliable and efficient software. Let's meet for open hacking and (co)-learning in our bi-weekly learning group! Everyone is welcome. Rusties of all skill levels meet and hack on cool Rust stuff. Please bring a computer. Bring your ideas, questions &amp;amp; projects and let’s meet. * What did you work on this week? * What problems did you solve this week with Rust? * Are you just learning Rust and want some topic explained? * Found an interesting crate you want to talk about? Feel free to join and drop out at any point. Everyone is invited to join us, no t…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[18 Dec] Open Coffee Athens #131</title>
@@ -196,15 +196,6 @@
 <category>Conferences &amp; expos</category>
 <source url="https://dev.events/EU/GR/tech">dev.events — Greece</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 12 December 2026, 02:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Moschato, Greece, Moschato&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; dev.events — Greece · Conferences &amp;amp; expos&lt;/p&gt;&lt;p&gt;Tech conference in Moschato, Greece&lt;/p&gt;</description>
-</item>
-<item>
-<title>[12 Dec] DevFest 2026</title>
-<link>https://www.meetup.com/gdg-cloud-thessaloniki/events/316887228/</link>
-<guid isPermaLink="false">url:https://meetup.com/gdg-cloud-thessaloniki/events/316887228</guid>
-<pubDate>Thu, 12 Nov 2026 11:24:40 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 12 December 2026, 10:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; OK!Thess, ΚΥΔΩΝΙΩΝ 2, όπισθεν Σοφούλη 30, Thessaloniki 546 55, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Calling all infrastructure ninjas, terminal dwellers, code craftspeople, and production heroes who never push directly to main on a Friday! 🚀 Clear your cache and mark your calendars: **GDG Cloud Thessaloniki DevFest 2026** is landing right here in the heart of Thessaloniki—and it’s our biggest celebration of modern engineering yet! 🇬🇷 **Wait, what exactly is DevFest?** Think of it as the ultimate sandbox for builders. No buzzword fluff, no boring corporate decks—just raw technical deep dives, live architectural debates, world-class keynotes, and the kind of hallway-track conversations where tomorrow’s projects are born. **What’s in it for your terminal &amp;amp; your brain?** 💡 **Zero-Day Knowledge…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[12 Dec] DevFest Thessaloniki 2026</title>

@@ -6,25 +6,70 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 23:39:32 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 14:52:57 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
-<title>[27 Dec] AWS Student Builder Group Kickoff | University of Jordan</title>
-<link>https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/</link>
-<guid isPermaLink="false">url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804</guid>
-<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
+<title>[17 Dec] Sandboxing AI Agents: From Lambda Agent to Brig</title>
+<link>https://www.meetup.com/docker-athens/events/317788987/</link>
+<guid isPermaLink="false">url:https://meetup.com/docker-athens/events/317788987</guid>
+<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing &amp;amp; AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Docker Athens returns for its first meetup of the season! Join us on **Thursday, December 17, at 19:00** for an evening of breaking out (and locking down) AI agents. We will gather at **[Impact Hub Athens, Karaiskaki 28, 105 54, Athens](https://maps.app.goo.gl/C1Qxtk7pgD9v4wCw6).** **Agent sandboxes, harness integration and the Lambda agent** How does one sandbox an agent these days? We'll cover: * Normal vs external sandboxes * How sandboxes plug into agent harnesses, and more * What this looks like in practice, with Lambda Agent, LOGIC's own agent *Presentation by [Antonis Kalipetis](https://www.linkedin.com/in/akalipetis/)* **Beyond isolation: Inside Brig’s open-source agent sandbox** * R…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[19 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1</title>
-<link>https://www.meetup.com/developer-group-ahlen/events/317584507/</link>
-<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584507</guid>
-<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
+<title>[16 Dec] Learning C++: Getting the Job vs. Doing the Job</title>
+<link>https://www.meetup.com/meeting-cpp-online/events/317556589/</link>
+<guid isPermaLink="false">url:https://meetup.com/meeting-cpp-online/events/317556589</guid>
+<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Beginner-friendly hands-on introduction to building autonomous AI agents using Google ADK concepts, MCP, and Serverpod App Studio—going from zero setup to a live full-stack workspace in minutes. Week 1: AI Agents, ADK &amp;amp; Serverpod App Studio 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 19, 2026 📍 Location: ONLINE 💻 What to Expect in Week 1: This hands-on session is a beginner-friendly introduction to building real AI Agents—and scaling them into full-stack applications powered by Serverpod and Serverpod App Studio as we kick off our shared 4-week multi-agent app (Home Network Sentinel). Unlike a stan…&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 16 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Learning C++ and preparing for a C++ interview are not necessarily the same thing. You can spend months studying language features and solving interview questions, but does that prepare you to build and maintain real applications? And how does AI change the skills developers need to learn? Join us for a live discussion where we'll explore: * **Interview preparation vs. real-world experience:** Should you focus on interview questions or building actual projects? * **The value of technical interviews:** Are C++ interviews testing the skills developers really need at work? * **Learning C++ in the age of AI:** How should AI change the way we learn programming and prepare for interviews? **Meet t…&lt;/p&gt;</description>
+</item>
+<item>
+<title>[23 Jan] GitHub Is More Than Just Code | بالعربي</title>
+<link>https://www.meetup.com/egyptazurecommunity/events/312364387/</link>
+<guid isPermaLink="false">url:https://meetup.com/egyptazurecommunity/events/312364387</guid>
+<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 23 January 2027, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**🗣️ Session Language: Arabic (العربية)** Most developers think of GitHub as a place to host code, manage repositories, and collaborate with others. But GitHub is much more than just a code hosting platform. In this Arabic-language session, we'll explore how GitHub empowers the entire software development lifecycle, going beyond repositories to unlock its full potential. We'll discover how GitHub helps developers and teams collaborate, manage projects, automate workflows, secure their code, and deliver software more efficiently. ### What We'll Cover * **Collaboration:** Working together effectively with GitHub. * **Project Management:** Organizing tasks, tracking progress, and managing proje…&lt;/p&gt;</description>
+</item>
+<item>
+<title>OpenAI: Παρουσίασε το GPT-6.3 Astra επιδιώκοντας να συμβαδίσει με την Anthropic</title>
+<link>https://www.insider.gr/epiheiriseis/436586/openai-paroysiase-gpt-63-astra-epidiokontas-na-symbadisei-me-tin-anthropic</link>
+<guid isPermaLink="false">url:https://insider.gr/epiheiriseis/436586/openai-paroysiase-gpt-63-astra-epidiokontas-na-symbadisei-me-tin-anthropic</guid>
+<pubDate>Sat, 12 Dec 2026 12:56:59 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Την ίδια ώρα εντείνονται οι ανησυχίες ότι η συγκεκριμένη τεχνολογία θα μπορούσε να παραβιάσει την κρ...&lt;/p&gt;</description>
+</item>
+<item>
+<title>Revolut: Οι AI agents εκτελούν πλέον 2 εκατ. ελέγχους ξεπλύματος χρήματος τον μήνα – Με έναν μόνο άνθρωπο στην επίβλεψη</title>
+<link>https://www.fortunegreece.com/article/revolut-oi-ai-agents-ekteloun-pleon-2-ekat-elegxous-xeplimatos-xrimatos-ton-mina-me-enan-mono-anthropo-stin-epivlepsi/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/revolut-oi-ai-agents-ekteloun-pleon-2-ekat-elegxous-xeplimatos-xrimatos-ton-mina-me-enan-mono-anthropo-stin-epivlepsi</guid>
+<pubDate>Sat, 12 Dec 2026 12:00:09 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Όπως αποκάλυψε η επικεφαλής μάρκετινγκ της Nebius, Lindsey Irvine, από το βήμα του συνεδρίου Brainstorm AI του Fortune.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Έρχονται 50.064 προσλήψεις το 2027 στο δημόσιο</title>
+<link>https://businessvoice.gr/slider-posts/1005161/erchontai-50-064-proslipseis-to-2027-sto-dimosio/</link>
+<guid isPermaLink="false">url:https://businessvoice.gr/slider-posts/1005161/erchontai-50-064-proslipseis-to-2027-sto-dimosio</guid>
+<pubDate>Sat, 12 Dec 2026 10:30:00 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.emea.gr/feed/">EMEA.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Σημαντικό μέρος των μόνιμων θέσεων που αφορούν αποφοίτους Πανεπιστημιακής και Τεχνολογικής Εκπαίδευσης (ΠΕ και ΤΕ) αναμένεται να καλυφθεί από υποψηφίους που συμμετείχαν στον δεύτερο πανελλήνιο γραπτό διαγωνισμό του ΑΣΕΠ&lt;/p&gt;</description>
+</item>
+<item>
+<title>GPT-6.3 Astra: Η OpenAI τριπλασιάζει τη χρήση στο ChatGPT</title>
+<link>https://techblog.gr/software/gpt-6-3-astra-i-openai-triplasiazei-ti-chrisi-sto-chatgpt/</link>
+<guid isPermaLink="false">url:https://techblog.gr/software/gpt-6-3-astra-i-openai-triplasiazei-ti-chrisi-sto-chatgpt</guid>
+<pubDate>Sat, 12 Dec 2026 07:26:30 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techblog.gr/feed/">Techblog</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Η OpenAI παρουσίασε το GPT-6.3 Astra: τριπλάσια χρήση στο ChatGPT Plus, Pro και Business, κατανόηση ήχου και βίντεο και API με 8 δολάρια ανά εκατ. tokens. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( GPT-6.3 Astra: Η OpenAI τριπλασιάζει τη χρήση στο ChatGPT )&lt;/p&gt;</description>
 </item>
 <item>
 <title>Samsung: Χιλιάδες εσωτερικά έγγραφα διέρρευσαν μετά από επίθεση hackers</title>
@@ -54,15 +99,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Google ανακοινώνει σήμερα την κυκλοφορία του νέου design του Android Auto μέσω του προγράμματος beta, στο οποίο μπορείτε να εγγραφείτε και στην Ελλάδα μέσω του Google Play. Πρόκειται για μία από τις μεγαλύτερες αναβαθμίσεις που έχει κυκλοφορήσει η εταιρεία με πλήθος σημαντικών αλλαγών που οι οδηγοί ζητούσαν εδώ και αρκετό καιρό. Επιτέλους YouTube στο […] The post Η Google ανακοινώνει επισήμως την κυκλοφορία του νέου design του Android Auto appeared first on Techmaniacs .&lt;/p&gt;</description>
 </item>
 <item>
-<title>ΝΤΟΤΣΟΦΤ - Ανακοίνωση - Πρόσκληση προς το Επενδυτικό Κοινό με Εύρος Τιμής Διάθεσης</title>
-<link>https://www.businessdaily.gr/hrimatistiriakes-anakoinoseis/248694_ntotsoft-anakoinosi-prosklisi-pros-ependytiko-koino-me-eyros</link>
-<guid isPermaLink="false">url:https://businessdaily.gr/hrimatistiriakes-anakoinoseis/248694_ntotsoft-anakoinosi-prosklisi-pros-ependytiko-koino-me-eyros</guid>
-<pubDate>Fri, 11 Dec 2026 18:45:06 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η συνημμένη ανακοίνωση της DOTSOFT Α.Ε. παρουσιάζει τους όρους συμμετοχής στη Δημόσια Προσφορά,...&lt;/p&gt;</description>
-</item>
-<item>
 <title>Ηλεκτρικά αυτοκίνητα: Τα νέα ηλιακά πάνελ υπόσχονται αυτονομία 7.200 χλμ. τον χρόνο</title>
 <link>https://techmaniacs.gr/ilektrika-aytokinita-ta-nea-iliaka-panel-yposchontai-aytonomia-7-200-chlm-ton-chrono/</link>
 <guid isPermaLink="false">url:https://techmaniacs.gr/ilektrika-aytokinita-ta-nea-iliaka-panel-yposchontai-aytonomia-7-200-chlm-ton-chrono</guid>
@@ -72,15 +108,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Πάνω από 7.200 χιλιόμετρα αυτονομίας τον χρόνο θα μπορούσε να προσθέσει σε ένα ηλεκτρικό SUV η ηλιακή ενέργεια, αν το αμάξωμα ενσωμάτωνε νέας γενιάς φωτοβολταϊκά πάνελ περοβσκίτη-πυριτίου στην οροφή, το καπό και τις πόρτες. Οι πρώτες εκδοχές της τεχνολογίας έχουν ήδη βγει από το εργαστήριο και δοκιμάζονται στον δρόμο. Τα στοιχεία προέρχονται από μελέτη διεθνούς […] The post Ηλεκτρικά αυτοκίνητα: Τα νέα ηλιακά πάνελ υπόσχονται αυτονομία 7.200 χλμ. τον χρόνο appeared first on Techmaniacs .&lt;/p&gt;</description>
 </item>
 <item>
-<title>Check Point: Οι 10 προβλέψεις για την κυβερνοασφάλεια το 2027</title>
-<link>https://businessvoice.gr/digital/1005023/check-point-oi-10-provlepseis-gia-tin-kyvernoasfaleia-to-2027/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/digital/1005023/check-point-oi-10-provlepseis-gia-tin-kyvernoasfaleia-to-2027</guid>
-<pubDate>Fri, 11 Dec 2026 17:25:42 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Σύμφωνα με την έκθεση, η κυβερνοασφάλεια εισέρχεται σε μια εποχή κατά την οποία οι επιθέσεις μπορούν να εξελίσσονται ταχύτερα από την ανθρώπινη δυνατότητα αντίδρασης&lt;/p&gt;</description>
-</item>
-<item>
 <title>Η Ελλάδα αποκτά «δορυφορικό ραντάρ» για τα dark vessels με τον διαγωνισμό των 50 εκατ. ευρώ</title>
 <link>https://startupper.gr/news/290112/i-ellada-apokta-doryforiko-rantar-gia-ta-dark-vessels-me-ton-diagonismo-ton-50-ekat-evro/</link>
 <guid isPermaLink="false">url:https://startupper.gr/news/290112/i-ellada-apokta-doryforiko-rantar-gia-ta-dark-vessels-me-ton-diagonismo-ton-50-ekat-evro</guid>
@@ -88,15 +115,6 @@
 <category>Startups</category>
 <source url="https://startupper.gr/">Startupper</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Τον τέταρτο διαγωνισμό του Εθνικού Διαστημικού Προγράμματος «HELLAS-SPACE 2.0» (συνολικού προϋπολογισμού 350 εκατ. ευρώ) προκήρυξε το Υπουργείο Ψηφιακής Διακυβέρνησης και Τεχνητής Νοημοσύνης σε συνεργασία με τον Ευρωπαϊκό Οργανισμό Διαστήματος και το Ελληνικό Κέντρο Διαστήματος, ύψους 50 εκατ. ευρώ, για την ανάπτυξη σμήνους μικροδορυφόρων γεωεντοπισμού ραδιοσυχνοτήτων The post Η Ελλάδα αποκτά «δορυφορικό ραντάρ» για τα dark vessels με τον διαγωνισμό των 50 εκατ. ευρώ appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
-<title>IMC26 | Η AI ήρθε για να μείνει. Η αξία βρίσκεται στον άνθρωπο και στη στρατηγική αξιοποίησή της</title>
-<link>https://www.insider.gr/market-news/436491/imc26-i-ai-irthe-gia-na-meinei-i-axia-brisketai-ston-anthropo-kai-sti-stratigiki</link>
-<guid isPermaLink="false">url:https://insider.gr/market-news/436491/imc26-i-ai-irthe-gia-na-meinei-i-axia-brisketai-ston-anthropo-kai-sti-stratigiki</guid>
-<pubDate>Fri, 11 Dec 2026 13:58:11 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Το 22ο Interactive Marketing Conference του IAB Hellas ανέδειξε πώς η τεχνητή νοημοσύνη αναδιαμορφών...&lt;/p&gt;</description>
 </item>
 <item>
 <title>Ψηφιακό Διαβατήριο Μπαταριών: Η νέα ευρωπαϊκή υποχρέωση που αλλάζει την αγορά των ηλεκτρικών οχημάτων</title>
@@ -203,8 +221,8 @@
 <guid isPermaLink="false">url:https://meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282</guid>
 <pubDate>Wed, 09 Dec 2026 21:13:35 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;https://meet.google.com/xyi-sagc-jwf **AI moves fast — how to stand out and be ahead of everyone** Bring your favorite tools, your latest discoveries, and your questions — this meetup is all about sharing what really works in practice. Alongside other startup founders, we’ll exchange up-to-date insights on AI trends, challenges, and customer stories — helping each other stay current, learn faster, and maybe even get a step ahead of the curve.&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;https://meet.google.com/xyi-sagc-jwf **AI moves fast — how to stand out and be ahead of everyone** Bring your favorite tools, your latest discoveries, and your questions — this meetup is all about sharing what really works in practice. Alongside other startup founders, we’ll exchange up-to-date insights on AI trends, challenges, and customer stories — helping each other stay current, learn faster, and maybe even get a step ahead of the curve.&lt;/p&gt;</description>
 </item>
 <item>
 <title>[19 Dec] AI Architecture (Artificial Intelligence Architecture)</title>
@@ -214,24 +232,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 13:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core Architecture/Functionality works, how its Architecture is so reliable, flexible,etc.This event is a must-attend for anyone seeking to advance their expertise in the field. Let's delve into the intricacies of AI ,RAG, Vector DB, Micro Services ,Load Balancers etc together and pave the way for a successful career in software development and Architect Join Software Architecture WhatsApp group if your from Software Industry …&lt;/p&gt;</description>
-</item>
-<item>
-<title>ΑΑΔΕ: Στο μικροσκόπιο γάμοι και βαπτίσεις – Ψηφιακό πελατολόγιο για κτήματα, δεξιώσεις και catering</title>
-<link>https://www.fortunegreece.com/article/aade-sto-mikroskopio-gamoi-kai-vaptiseis-psifiako-pelatologio-gia-ktimata-dexioseis-kai-catering/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/aade-sto-mikroskopio-gamoi-kai-vaptiseis-psifiako-pelatologio-gia-ktimata-dexioseis-kai-catering</guid>
-<pubDate>Wed, 09 Dec 2026 18:45:21 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η εφορία σχεδιάζει την επέκταση του Ψηφιακού Πελατολογίου στον κλάδο των κοινωνικών εκδηλώσεων, με διασταυρώσεις στοιχείων για τον εντοπισμό αδήλωτων συναλλαγών και φοροδιαφυγής.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Snappi Hub: Ένας χρόνος καινοτομίας με 48 εκδηλώσεις και περισσότερους από 1.500 συμμετέχοντες</title>
-<link>https://www.fortunegreece.com/article/snappi-hub-enas-xronos-kainotomias-me-48-ekdiloseis-kai-perissoterous-apo-1-500-simmetexontes/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/snappi-hub-enas-xronos-kainotomias-me-48-ekdiloseis-kai-perissoterous-apo-1-500-simmetexontes</guid>
-<pubDate>Wed, 09 Dec 2026 10:57:21 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η πρώτη ελληνική neobank ενισχύει τη διασύνδεση της ακαδημαϊκής έρευνας με την επιχειρηματικότητα, επενδύοντας στη χρηματοοικονομική τεχνολογία, την τεχνητή νοημοσύνη και την ανάπτυξη του ελληνικού οικοσυστήματος καινοτομίας.&lt;/p&gt;</description>
 </item>
 <item>
 <title>[16 Dec] Angular Athens 32nd Meetup</title>
@@ -250,15 +250,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 12 December 2026, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[17 Dec] Rust Hack and Learn</title>
-<link>https://www.meetup.com/rust-berlin/events/317328457/</link>
-<guid isPermaLink="false">url:https://meetup.com/rust-berlin/events/317328457</guid>
-<pubDate>Sun, 06 Dec 2026 07:42:49 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;This event is happening online! Check all instructions on our website: https://berline.rs/ \-\-\- Rust is a language empowering everyone to build reliable and efficient software. Let's meet for open hacking and (co)-learning in our bi-weekly learning group! Everyone is welcome. Rusties of all skill levels meet and hack on cool Rust stuff. Please bring a computer. Bring your ideas, questions &amp;amp; projects and let’s meet. * What did you work on this week? * What problems did you solve this week with Rust? * Are you just learning Rust and want some topic explained? * Found an interesting crate you want to talk about? Feel free to join and drop out at any point. Everyone is invited to join us, no t…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[18 Dec] Open Coffee Athens #131</title>
@@ -358,15 +349,6 @@
 <category>Conferences &amp; expos</category>
 <source url="https://dev.events/EU/GR/tech">dev.events — Greece</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 12 December 2026, 02:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Moschato, Greece, Moschato&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; dev.events — Greece · Conferences &amp;amp; expos&lt;/p&gt;&lt;p&gt;Tech conference in Moschato, Greece&lt;/p&gt;</description>
-</item>
-<item>
-<title>[12 Dec] DevFest 2026</title>
-<link>https://www.meetup.com/gdg-cloud-thessaloniki/events/316887228/</link>
-<guid isPermaLink="false">url:https://meetup.com/gdg-cloud-thessaloniki/events/316887228</guid>
-<pubDate>Thu, 12 Nov 2026 11:24:40 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 12 December 2026, 10:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; OK!Thess, ΚΥΔΩΝΙΩΝ 2, όπισθεν Σοφούλη 30, Thessaloniki 546 55, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Calling all infrastructure ninjas, terminal dwellers, code craftspeople, and production heroes who never push directly to main on a Friday! 🚀 Clear your cache and mark your calendars: **GDG Cloud Thessaloniki DevFest 2026** is landing right here in the heart of Thessaloniki—and it’s our biggest celebration of modern engineering yet! 🇬🇷 **Wait, what exactly is DevFest?** Think of it as the ultimate sandbox for builders. No buzzword fluff, no boring corporate decks—just raw technical deep dives, live architectural debates, world-class keynotes, and the kind of hallway-track conversations where tomorrow’s projects are born. **What’s in it for your terminal &amp;amp; your brain?** 💡 **Zero-Day Knowledge…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[12 Dec] DevFest Thessaloniki 2026</title>
