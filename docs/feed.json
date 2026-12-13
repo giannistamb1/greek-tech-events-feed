@@ -1,7 +1,72 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-12T14:52:57.470300+00:00",
+ "built": "2026-12-13T05:58:54.742424+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633335",
+   "title": "Saturday Social at Mint Bar – International Mingle event",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633335/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2026-12-19T21:30:00+02:00",
+   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
+   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
+   "first_seen": "2026-12-13T05:58:54.742424+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633303",
+   "title": "Saturday Social at Mint Bar – Meet, Talk & See Where the Night Goes",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633303/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2026-12-19T21:30:00+02:00",
+   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
+   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
+   "first_seen": "2026-12-13T05:58:54.742424+00:00"
+  },
+  {
+   "key": "url:https://techblog.gr/internet/samsung-erevna-diarroi-chiliadon-engrafon-meso-synergati-tis",
+   "title": "Samsung: Ερευνά διαρροή χιλιάδων εγγράφων μέσω συνεργάτη της",
+   "link": "https://techblog.gr/internet/samsung-erevna-diarroi-chiliadon-engrafon-meso-synergati-tis/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techblog",
+   "source_url": "https://techblog.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Διαρροή Samsung: χιλιάδες εσωτερικά έγγραφα φέρεται να αντιγράφηκαν από το cloud της μέσω εξωτερικού συνεργάτη. Η εταιρεία ερευνά. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Samsung: Ερευνά διαρροή χιλιάδων εγγράφων μέσω συνεργάτη της )",
+   "first_seen": "2026-12-13T05:54:39+00:00"
+  },
+  {
+   "key": "url:https://fortunegreece.com/article/i-goldman-sachs-aposirei-oristika-tin-aitisi-gia-to-bitcoin-premium-income-etf",
+   "title": "Η Goldman Sachs αποσύρει οριστικά την αίτηση για το Bitcoin Premium Income ETF",
+   "link": "https://www.fortunegreece.com/article/i-goldman-sachs-aposirei-oristika-tin-aitisi-gia-to-bitcoin-premium-income-etf/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η επενδυτική τράπεζα υπέβαλε το έντυπο απόσυρσης (Form AW) στην Επιτροπή Κεφαλαιαγοράς των ΗΠΑ (SEC), λίγες ημέρες μετά την ολοκλήρωση της εξαγοράς της NEOS Investments έναντι 2,25 δισ. δολαρίων, η οποία διαθέτει ήδη παρόμοιο επενδυτικό προϊόν (BTCI) στην αγορά.",
+   "first_seen": "2026-12-12T20:11:45+00:00"
+  },
+  {
+   "key": "url:https://fortunegreece.com/article/yuval-harari-tha-pathoume-oti-kai-ta-mamouth-i-anatrixiastiki-provlepsi-gia-to-ai",
+   "title": "Γιουβάλ Χαράρι: Θα πάθουμε ό,τι και τα μαμούθ – Η ανατριχιαστική πρόβλεψη για το AI",
+   "link": "https://www.fortunegreece.com/article/yuval-harari-tha-pathoume-oti-kai-ta-mamouth-i-anatrixiastiki-provlepsi-gia-to-ai/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Με αφορμή τις Αρχές του Dumfries House, ο γνωστός φιλόσοφος προειδοποιεί ότι οι εργαστηριακές δοκιμές δεν μπορούν να προβλέψουν πώς θα δράσουν εκατομμύρια πράκτορες τεχνητής νοημοσύνης στον πραγματικό κόσμο.",
+   "first_seen": "2026-12-12T17:01:55+00:00"
+  },
   {
    "key": "url:https://meetup.com/docker-athens/events/317788987",
    "title": "Sandboxing AI Agents: From Lambda Agent to Brig",
@@ -21,24 +86,11 @@
    "link": "https://www.meetup.com/meeting-cpp-online/events/317556589/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-16T17:00:00+02:00",
    "location": "Online",
    "summary": "Learning C++ and preparing for a C++ interview are not necessarily the same thing. You can spend months studying language features and solving interview questions, but does that prepare you to build and maintain real applications? And how does AI change the skills developers need to learn? Join us for a live discussion where we'll explore: * **Interview preparation vs. real-world experience:** Should you focus on interview questions or building actual projects? * **The value of technical interviews:** Are C++ interviews testing the skills developers really need at work? * **Learning C++ in the age of AI:** How should AI change the way we learn programming and prepare for interviews? **Meet t…",
-   "first_seen": "2026-12-12T14:52:57.470300+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/egyptazurecommunity/events/312364387",
-   "title": "GitHub Is More Than Just Code | بالعربي",
-   "link": "https://www.meetup.com/egyptazurecommunity/events/312364387/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2027-01-23T19:00:00+02:00",
-   "location": "Online",
-   "summary": "**🗣️ Session Language: Arabic (العربية)** Most developers think of GitHub as a place to host code, manage repositories, and collaborate with others. But GitHub is much more than just a code hosting platform. In this Arabic-language session, we'll explore how GitHub empowers the entire software development lifecycle, going beyond repositories to unlock its full potential. We'll discover how GitHub helps developers and teams collaborate, manage projects, automate workflows, secure their code, and deliver software more efficiently. ### What We'll Cover * **Collaboration:** Working together effectively with GitHub. * **Project Management:** Organizing tasks, tracking progress, and managing proje…",
    "first_seen": "2026-12-12T14:52:57.470300+00:00"
   },
   {
@@ -94,17 +146,30 @@
    "first_seen": "2026-12-12T07:26:30+00:00"
   },
   {
-   "key": "url:https://techmaniacs.gr/kyvernoepithesi-sti-samsung-diarroi-ano-ton-10-gb-archeion",
-   "title": "Samsung: Χιλιάδες εσωτερικά έγγραφα διέρρευσαν μετά από επίθεση hackers",
-   "link": "https://techmaniacs.gr/kyvernoepithesi-sti-samsung-diarroi-ano-ton-10-gb-archeion/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Νέα κυβερνοεπίθεση στη Samsung φέρνει τον κορεατικό κολοσσό αντιμέτωπο με πιθανή διαρροή χιλιάδων εσωτερικών εγγράφων. Αυτή τη φορά οι χάκερ δεν φαίνεται να μπήκαν απευθείας στο εταιρικό δίκτυο της εταιρείας, αλλά στόχευσαν έναν εξωτερικό συνεργάτη που διαχειρίζεται υπηρεσίες cloud για λογαριασμό της. Σύμφωνα με το νοτιοκορεατικό IT Chosun, όπως το μετέφερε το SamMobile, μπορεί να […] The post Samsung: Χιλιάδες εσωτερικά έγγραφα διέρρευσαν μετά από επίθεση hackers appeared first on Techmaniacs .",
-   "first_seen": "2026-12-11T20:47:52+00:00"
+   "key": "url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804",
+   "title": "AWS Student Builder Group Kickoff | University of Jordan",
+   "link": "https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-27T17:00:00+02:00",
+   "location": "Online",
+   "summary": "**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing & AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…",
+   "first_seen": "2026-12-11T23:39:32.167345+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/developer-group-ahlen/events/317584507",
+   "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1",
+   "link": "https://www.meetup.com/developer-group-ahlen/events/317584507/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-19T18:00:00+02:00",
+   "location": "Online",
+   "summary": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Beginner-friendly hands-on introduction to building autonomous AI agents using Google ADK concepts, MCP, and Serverpod App Studio—going from zero setup to a live full-stack workspace in minutes. Week 1: AI Agents, ADK & Serverpod App Studio 🌐 Format: Online Session (GDG Ahlen & GDG Münster) 📅 Date: December 19, 2026 📍 Location: ONLINE 💻 What to Expect in Week 1: This hands-on session is a beginner-friendly introduction to building real AI Agents—and scaling them into full-stack applications powered by Serverpod and Serverpod App Studio as we kick off our shared 4-week multi-agent app (Home Network Sentinel). Unlike a stan…",
+   "first_seen": "2026-12-11T23:39:32.167345+00:00"
   },
   {
    "key": "url:https://techgear.gr/the-lord-of-the-rings-anakoinothike-neo-action-adventure-paichnidi-me-protagonisti-ton-legolas-51703",
@@ -118,32 +183,6 @@
    "location": "",
    "summary": "Η Crystal Dynamics αποκάλυψε το The Lord of the Rings: Legolas στα The Game Awards 2026. Το action-adventure σε Unreal Engine φέρνει το origin story του.",
    "first_seen": "2026-12-11T19:39:00+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/i-google-anakoinonei-episimos-tin-kykloforia-toy-neoy-design-toy-android-auto",
-   "title": "Η Google ανακοινώνει επισήμως την κυκλοφορία του νέου design του Android Auto",
-   "link": "https://techmaniacs.gr/i-google-anakoinonei-episimos-tin-kykloforia-toy-neoy-design-toy-android-auto/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η Google ανακοινώνει σήμερα την κυκλοφορία του νέου design του Android Auto μέσω του προγράμματος beta, στο οποίο μπορείτε να εγγραφείτε και στην Ελλάδα μέσω του Google Play. Πρόκειται για μία από τις μεγαλύτερες αναβαθμίσεις που έχει κυκλοφορήσει η εταιρεία με πλήθος σημαντικών αλλαγών που οι οδηγοί ζητούσαν εδώ και αρκετό καιρό. Επιτέλους YouTube στο […] The post Η Google ανακοινώνει επισήμως την κυκλοφορία του νέου design του Android Auto appeared first on Techmaniacs .",
-   "first_seen": "2026-12-11T18:58:27+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/ilektrika-aytokinita-ta-nea-iliaka-panel-yposchontai-aytonomia-7-200-chlm-ton-chrono",
-   "title": "Ηλεκτρικά αυτοκίνητα: Τα νέα ηλιακά πάνελ υπόσχονται αυτονομία 7.200 χλμ. τον χρόνο",
-   "link": "https://techmaniacs.gr/ilektrika-aytokinita-ta-nea-iliaka-panel-yposchontai-aytonomia-7-200-chlm-ton-chrono/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Πάνω από 7.200 χιλιόμετρα αυτονομίας τον χρόνο θα μπορούσε να προσθέσει σε ένα ηλεκτρικό SUV η ηλιακή ενέργεια, αν το αμάξωμα ενσωμάτωνε νέας γενιάς φωτοβολταϊκά πάνελ περοβσκίτη-πυριτίου στην οροφή, το καπό και τις πόρτες. Οι πρώτες εκδοχές της τεχνολογίας έχουν ήδη βγει από το εργαστήριο και δοκιμάζονται στον δρόμο. Τα στοιχεία προέρχονται από μελέτη διεθνούς […] The post Ηλεκτρικά αυτοκίνητα: Τα νέα ηλιακά πάνελ υπόσχονται αυτονομία 7.200 χλμ. τον χρόνο appeared first on Techmaniacs .",
-   "first_seen": "2026-12-11T18:04:24+00:00"
   },
   {
    "key": "url:https://startupper.gr/news/290112/i-ellada-apokta-doryforiko-rantar-gia-ta-dark-vessels-me-ton-diagonismo-ton-50-ekat-evro",
@@ -250,19 +289,6 @@
    "first_seen": "2026-12-11T06:45:09+00:00"
   },
   {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317542531",
-   "title": "Saturday Social at Mint Bar – International Mingle event",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317542531/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-12T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
-   "first_seen": "2026-12-11T05:55:57.654576+00:00"
-  },
-  {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317609298",
    "title": "🌙 Thursday Social Night | Meet New People in Athens@Mint bar",
    "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317609298/",
@@ -307,8 +333,8 @@
    "link": "https://www.meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-18T19:00:00+02:00",
    "location": "Online",
    "summary": "https://meet.google.com/xyi-sagc-jwf **AI moves fast — how to stand out and be ahead of everyone** Bring your favorite tools, your latest discoveries, and your questions — this meetup is all about sharing what really works in practice. Alongside other startup founders, we’ll exchange up-to-date insights on AI trends, challenges, and customer stories — helping each other stay current, learn faster, and maybe even get a step ahead of the curve.",
@@ -341,17 +367,17 @@
    "first_seen": "2026-12-07T13:40:37.355996+00:00"
   },
   {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317542496",
-   "title": "Saturday Social at Mint Bar – Meet, Talk & See Where the Night Goes",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317542496/",
+   "key": "url:https://meetup.com/rust-berlin/events/317328457",
+   "title": "Rust Hack and Learn",
+   "link": "https://www.meetup.com/rust-berlin/events/317328457/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-12T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
-   "first_seen": "2026-12-06T17:56:57.813793+00:00"
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-17T20:00:00+02:00",
+   "location": "Online",
+   "summary": "This event is happening online! Check all instructions on our website: https://berline.rs/ \\-\\-\\- Rust is a language empowering everyone to build reliable and efficient software. Let's meet for open hacking and (co)-learning in our bi-weekly learning group! Everyone is welcome. Rusties of all skill levels meet and hack on cool Rust stuff. Please bring a computer. Bring your ideas, questions & projects and let’s meet. * What did you work on this week? * What problems did you solve this week with Rust? * Are you just learning Rust and want some topic explained? * Found an interesting crate you want to talk about? Feel free to join and drop out at any point. Everyone is invited to join us, no t…",
+   "first_seen": "2026-12-06T07:42:49.680863+00:00"
   },
   {
    "key": "url:https://meetup.com/open-coffee-athens/events/317700093",
@@ -391,6 +417,19 @@
    "location": "GWI, 6 Amerikis st., Athens, Athens",
    "summary": "Hello DDDers, What a year it has been! With AI reshaping more and more aspects of our work and life, let's get together to discuss about DDD and ES in the age of AI, with Antonios and Antonis! **Antonios Klimis: Permission, not teaching — DDD meets LLMs and coding agents** Your agent already knows DDD. What it lacks is permission to use it in your codebase, and that permission has to live in files. The model is interchangeable. The harness is what you own. Antonios has an experience of 20+ years shipping backend systems across multiple industries (logistics, insurance, banking). Specialises in event-sourced, CQRS architectures in C#, with a functional style. Comfortable across the full stack…",
    "first_seen": "2026-12-04T14:57:35.265552+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/aws-aleppo-user-group/events/317615679",
+   "title": "AI on AWS from Concept to Application",
+   "link": "https://www.meetup.com/aws-aleppo-user-group/events/317615679/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-19T10:00:00+02:00",
+   "location": "Online",
+   "summary": "AWS User Group Aleppo | Meetup 8 Join us online on Saturday, December 19, 2026, at 11:00 AM (Syria Time) for an exciting technical meetup titled: *AI on AWS from Concept to Application* An interactive technical session exploring Artificial Intelligence, Machine Learning, and Generative AI. We will discover how to select the right AWS AI services for different business requirements through practical scenarios that bridge theoretical concepts and real-world applications. 🎯 Agenda • AI, Machine Learning, Generative AI & RAG. • Choosing the Right AWS AI Services. • Amazon Bedrock & Foundation Models. • Amazon Q Developer & Amazon SageMaker AI. • Responsible AI & Security. • Scenario Quiz & Q&A. …",
+   "first_seen": "2026-12-01T05:50:53.286130+00:00"
   },
   {
    "key": "url:https://meetup.com/athens-software-crafters/events/317604990",
@@ -445,19 +484,6 @@
    "first_seen": "2026-11-27T12:36:08.638804+00:00"
   },
   {
-   "key": "url:https://meetup.com/llm-reading-club/events/317550479",
-   "title": "Build a Reasoning Model (From Scratch)",
-   "link": "https://www.meetup.com/llm-reading-club/events/317550479/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-12T17:30:00+02:00",
-   "location": "Online",
-   "summary": "Join us for the final session in our reading series on *Build a Reasoning Model (From Scratch)* by Sebastian Raschka. We’ll cover **Chapter 8. Distilling Reasoning Models for Efficient Reasoning,** the final chapter of the book, which asks how we can teach a smaller language model to solve math problems by distilling reasoning skills from a stronger model. **Chapter presentation with Sonny Mupfuni : 90 minutes** Sonny will walk us through all nine sections of the chapter. 8.1 Introducing model distillation for reasoning tasks 8.2 Generating a dataset for reasoning distillation 8.3 Loading the MATH training dataset for distillation 8.4 Building training examples 8.5 Loading a pretrained model…",
-   "first_seen": "2026-11-27T01:45:57.096878+00:00"
-  },
-  {
    "key": "url:https://meetup.com/club-futuristico-thessaloniki/events/317159503",
    "title": "First event: Humanoids",
    "link": "https://www.meetup.com/club-futuristico-thessaloniki/events/317159503/",
@@ -482,32 +508,6 @@
    "location": "OK!Thess, ΚΥΔΩΝΙΩΝ 2, όπισθεν Σοφούλη 30, Thessaloniki 546 55, Greece, Thessaloniki, Thessaloniki",
    "summary": "The sequence keeps growing consistently randomly; next one is #199... And this time the topic is: **Nightmare Before Christmas: Ιστορίες Τρέλας δίπλα στο τζάκι του OK!Thess** We will come together with (y)our stories from the trenches, and share these moments of madness, on 3am, weekends, holidays. Sitting around a fake fireplace we will talk about the times we had to turn (y)ourselves into firefighters. 🧑‍💻 => 🧑‍🚒 For this special edition, we will not follow the traditional presentation format. **We ask all of you to share your stories** with our new, fabulous [talk submission form](https://www.thessdevops.org/submit-talk/)! Send us your stories and make sure you choose the *Fireside 🔥* opt…",
    "first_seen": "2026-11-18T00:59:40.103299+00:00"
-  },
-  {
-   "key": "url:https://dev.events/conferences/dev-fest-athens-2026-wf18v18j",
-   "title": "DevFest Athens 2026",
-   "link": "https://dev.events/conferences/dev-fest-athens-2026-wf18v18j",
-   "kind": "events",
-   "category": "Conferences & expos",
-   "source": "dev.events — Greece",
-   "source_url": "https://dev.events/EU/GR/tech",
-   "starts": "2026-12-12T02:00:00+02:00",
-   "location": "Moschato, Greece, Moschato",
-   "summary": "Tech conference in Moschato, Greece",
-   "first_seen": "2026-11-16T19:39:40.463943+00:00"
-  },
-  {
-   "key": "url:https://dev.events/conferences/dev-fest-thessaloniki-2026-g1eewv3n",
-   "title": "DevFest Thessaloniki 2026",
-   "link": "https://dev.events/conferences/dev-fest-thessaloniki-2026-g1eewv3n",
-   "kind": "events",
-   "category": "Conferences & expos",
-   "source": "dev.events — Greece",
-   "source_url": "https://dev.events/EU/GR/tech",
-   "starts": "2026-12-12T02:00:00+02:00",
-   "location": "Thessaloniki, Greece, Thessaloniki",
-   "summary": "Tech conference in Thessaloniki, Greece",
-   "first_seen": "2026-11-10T14:58:27.318863+00:00"
   },
   {
    "key": "url:https://dev.events/conferences/j-crete-uturo1ip",
