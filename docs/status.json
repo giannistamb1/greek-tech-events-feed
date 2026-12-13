@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-13T05:58:54.742424+00:00",
+  "built": "2026-12-13T21:49:26.832177+00:00",
   "items": 43,
   "sources": [
     {
@@ -47,7 +47,7 @@
     {
       "name": "Startupper",
       "fetched": 10,
-      "kept": 2,
+      "kept": 1,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
     {
       "name": "EMEA.gr",
       "fetched": 15,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
@@ -88,7 +88,7 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 168,
+      "fetched": 137,
       "kept": 4,
       "error": ""
     },
@@ -107,7 +107,7 @@
     {
       "name": "Techmaniacs",
       "fetched": 12,
-      "kept": 0,
+      "kept": 2,
       "error": ""
     },
     {

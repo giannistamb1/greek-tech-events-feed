@@ -6,21 +6,66 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 05:58:54 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 21:49:26 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
-<title>[19 Dec] Saturday Social at Mint Bar – International Mingle event</title>
-<link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633335/</link>
-<guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633335</guid>
+<title>[14 Dec] Building Reliable Data Pipelines with AI Agents</title>
+<link>https://www.meetup.com/berlin-datatalks-club/events/317528604/</link>
+<guid isPermaLink="false">url:https://meetup.com/berlin-datatalks-club/events/317528604</guid>
+<pubDate>Sun, 13 Dec 2026 21:49:26 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 14 December 2026, 13:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Building Reliable Data Pipelines with AI Agents with Hrishi Olickel Hrishi Olickel, co-founder and CEO of Southbridge AI, talks about putting AI agents to work inside messy operational data pipelines: the silent failures that happen when models touch tabular data, deterministic code guards around model steps, and testing pipelines against checked edge cases. Ask your questions for Hrishi here: [https://qna.dtcdev.click/r/podcast-data-pipelines-ai-agents](https://qna.dtcdev.click/r/podcast-data-pipelines-ai-agents) We will stream live on our YouTube channel: [https://www.youtube.com/@DataTalksClub](https://www.youtube.com/@DataTalksClub) DataTalks.Club is the place to talk about data. Join ou…&lt;/p&gt;</description>
+</item>
+<item>
+<title>Το παραπλανητικό μήνυμα στο Google Messages για το RCS</title>
+<link>https://techmaniacs.gr/to-paraplanitiko-minyma-sto-google-messages-gia-to-rcs/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/to-paraplanitiko-minyma-sto-google-messages-gia-to-rcs</guid>
+<pubDate>Sun, 13 Dec 2026 20:15:31 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Ένα παραπλανητικό μήνυμα που εμφανίστηκε πρόσφατα στο Android προκάλεσε αναστάτωση στους χρήστες του Google Messages, δίνοντας την εντύπωση ότι οι ομαδικές συνομιλίες MMS καταργούνται οριστικά. Παρότι το πρωτόκολλο RCS χρησιμοποιείται πλέον ευρέως, η Google ξεκαθαρίζει ότι το MMS παραμένει κανονικά στην εφαρμογή. Η παρεξήγηση ξεκίνησε όταν χρήστες χωρίς ενεργό RCS προσπάθησαν να μοιραστούν περιεχόμενο σε […] The post Το παραπλανητικό μήνυμα στο Google Messages για το RCS appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Η Microsoft κυκλοφορεί τα Sico-GUI: Χειρίζονται το κινητό σου όπως ένας άνθρωπος</title>
+<link>https://techmaniacs.gr/i-microsoft-kykloforei-ta-sico-gui-cheirizontai-to-kinito-soy-opos-enas-anthropos/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/i-microsoft-kykloforei-ta-sico-gui-cheirizontai-to-kinito-soy-opos-enas-anthropos</guid>
+<pubDate>Sun, 13 Dec 2026 16:53:44 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Microsoft παρουσίασε το Microsoft Sico-GUI, μια νέα σειρά μοντέλων τεχνητής νοημοσύνης που διατίθενται εντελώς δωρεάν και μπορούν να χειριστούν ένα Android smartphone όπως ακριβώς κάνει ένας άνθρωπος. Κάθε μοντέλο βλέπει την οθόνη, πατάει κουμπιά, κάνει scroll και πληκτρολογεί. Πώς λειτουργεί το Microsoft Sico-GUI Ο τρόπος λειτουργίας του είναι απλός. Του δίνουμε μια εντολή, για […] The post Η Microsoft κυκλοφορεί τα Sico-GUI: Χειρίζονται το κινητό σου όπως ένας άνθρωπος appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Μητσοτάκης: Θα συμμετέχει τη Δευτέρα σε εκδήλωση για τη συμπλήρωση 25 χρόνων λειτουργίας της ΕΑΤΕ</title>
+<link>https://www.insider.gr/eidiseis/436677/mitsotakis-tha-symmetehei-ti-deytera-se-ekdilosi-gia-ti-symplirosi-25-hronon</link>
+<guid isPermaLink="false">url:https://insider.gr/eidiseis/436677/mitsotakis-tha-symmetehei-ti-deytera-se-ekdilosi-gia-ti-symplirosi-25-hronon</guid>
+<pubDate>Sun, 13 Dec 2026 15:42:56 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ο πρωθυπουργός θα έχει συζήτηση με τον Μάρκο Βερέμη, Πρόεδρο της Επιτροπής Καινοτομίας του ΣΕΒ.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Sans AI: το ChatGPT διάβασε έγγραφο 30 σελίδων παρά τη γραμματοσειρά</title>
+<link>https://techblog.gr/internet/sans-ai-to-chatgpt-diavase-engrafo-30-selidon-para-ti-grammatoseira/</link>
+<guid isPermaLink="false">url:https://techblog.gr/internet/sans-ai-to-chatgpt-diavase-engrafo-30-selidon-para-ti-grammatoseira</guid>
+<pubDate>Sun, 13 Dec 2026 09:00:21 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techblog.gr/feed/">Techblog</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Η γραμματοσειρά Sans AI του RMIT κρύβει το κείμενο από τα scrapers, όμως το ChatGPT τη διάβασε από την εικόνα. Δεν δουλεύει με screen readers. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Sans AI: το ChatGPT διάβασε έγγραφο 30 σελίδων παρά τη γραμματοσειρά )&lt;/p&gt;</description>
+</item>
+<item>
+<title>[19 Dec] Saturday Social at Mint Bar – Meet, Talk &amp; See Where the Night Goes</title>
+<link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633303/</link>
+<guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633303</guid>
 <pubDate>Sun, 13 Dec 2026 05:58:54 +0000</pubDate>
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[19 Dec] Saturday Social at Mint Bar – Meet, Talk &amp; See Where the Night Goes</title>
-<link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633303/</link>
-<guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633303</guid>
+<title>[19 Dec] Saturday Social at Mint Bar – International Mingle event</title>
+<link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633335/</link>
+<guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633335</guid>
 <pubDate>Sun, 13 Dec 2026 05:58:54 +0000</pubDate>
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
@@ -54,15 +99,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με αφορμή τις Αρχές του Dumfries House, ο γνωστός φιλόσοφος προειδοποιεί ότι οι εργαστηριακές δοκιμές δεν μπορούν να προβλέψουν πώς θα δράσουν εκατομμύρια πράκτορες τεχνητής νοημοσύνης στον πραγματικό κόσμο.&lt;/p&gt;</description>
 </item>
 <item>
-<title>[17 Dec] Sandboxing AI Agents: From Lambda Agent to Brig</title>
-<link>https://www.meetup.com/docker-athens/events/317788987/</link>
-<guid isPermaLink="false">url:https://meetup.com/docker-athens/events/317788987</guid>
-<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Docker Athens returns for its first meetup of the season! Join us on **Thursday, December 17, at 19:00** for an evening of breaking out (and locking down) AI agents. We will gather at **[Impact Hub Athens, Karaiskaki 28, 105 54, Athens](https://maps.app.goo.gl/C1Qxtk7pgD9v4wCw6).** **Agent sandboxes, harness integration and the Lambda agent** How does one sandbox an agent these days? We'll cover: * Normal vs external sandboxes * How sandboxes plug into agent harnesses, and more * What this looks like in practice, with Lambda Agent, LOGIC's own agent *Presentation by [Antonis Kalipetis](https://www.linkedin.com/in/akalipetis/)* **Beyond isolation: Inside Brig’s open-source agent sandbox** * R…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[16 Dec] Learning C++: Getting the Job vs. Doing the Job</title>
 <link>https://www.meetup.com/meeting-cpp-online/events/317556589/</link>
 <guid isPermaLink="false">url:https://meetup.com/meeting-cpp-online/events/317556589</guid>
@@ -72,13 +108,13 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 16 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Learning C++ and preparing for a C++ interview are not necessarily the same thing. You can spend months studying language features and solving interview questions, but does that prepare you to build and maintain real applications? And how does AI change the skills developers need to learn? Join us for a live discussion where we'll explore: * **Interview preparation vs. real-world experience:** Should you focus on interview questions or building actual projects? * **The value of technical interviews:** Are C++ interviews testing the skills developers really need at work? * **Learning C++ in the age of AI:** How should AI change the way we learn programming and prepare for interviews? **Meet t…&lt;/p&gt;</description>
 </item>
 <item>
-<title>OpenAI: Παρουσίασε το GPT-6.3 Astra επιδιώκοντας να συμβαδίσει με την Anthropic</title>
-<link>https://www.insider.gr/epiheiriseis/436586/openai-paroysiase-gpt-63-astra-epidiokontas-na-symbadisei-me-tin-anthropic</link>
-<guid isPermaLink="false">url:https://insider.gr/epiheiriseis/436586/openai-paroysiase-gpt-63-astra-epidiokontas-na-symbadisei-me-tin-anthropic</guid>
-<pubDate>Sat, 12 Dec 2026 12:56:59 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Την ίδια ώρα εντείνονται οι ανησυχίες ότι η συγκεκριμένη τεχνολογία θα μπορούσε να παραβιάσει την κρ...&lt;/p&gt;</description>
+<title>[17 Dec] Sandboxing AI Agents: From Lambda Agent to Brig</title>
+<link>https://www.meetup.com/docker-athens/events/317788987/</link>
+<guid isPermaLink="false">url:https://meetup.com/docker-athens/events/317788987</guid>
+<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Docker Athens returns for its first meetup of the season! Join us on **Thursday, December 17, at 19:00** for an evening of breaking out (and locking down) AI agents. We will gather at **[Impact Hub Athens, Karaiskaki 28, 105 54, Athens](https://maps.app.goo.gl/C1Qxtk7pgD9v4wCw6).** **Agent sandboxes, harness integration and the Lambda agent** How does one sandbox an agent these days? We'll cover: * Normal vs external sandboxes * How sandboxes plug into agent harnesses, and more * What this looks like in practice, with Lambda Agent, LOGIC's own agent *Presentation by [Antonis Kalipetis](https://www.linkedin.com/in/akalipetis/)* **Beyond isolation: Inside Brig’s open-source agent sandbox** * R…&lt;/p&gt;</description>
 </item>
 <item>
 <title>Revolut: Οι AI agents εκτελούν πλέον 2 εκατ. ελέγχους ξεπλύματος χρήματος τον μήνα – Με έναν μόνο άνθρωπο στην επίβλεψη</title>
@@ -90,15 +126,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Όπως αποκάλυψε η επικεφαλής μάρκετινγκ της Nebius, Lindsey Irvine, από το βήμα του συνεδρίου Brainstorm AI του Fortune.&lt;/p&gt;</description>
 </item>
 <item>
-<title>Έρχονται 50.064 προσλήψεις το 2027 στο δημόσιο</title>
-<link>https://businessvoice.gr/slider-posts/1005161/erchontai-50-064-proslipseis-to-2027-sto-dimosio/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/slider-posts/1005161/erchontai-50-064-proslipseis-to-2027-sto-dimosio</guid>
-<pubDate>Sat, 12 Dec 2026 10:30:00 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Σημαντικό μέρος των μόνιμων θέσεων που αφορούν αποφοίτους Πανεπιστημιακής και Τεχνολογικής Εκπαίδευσης (ΠΕ και ΤΕ) αναμένεται να καλυφθεί από υποψηφίους που συμμετείχαν στον δεύτερο πανελλήνιο γραπτό διαγωνισμό του ΑΣΕΠ&lt;/p&gt;</description>
-</item>
-<item>
 <title>GPT-6.3 Astra: Η OpenAI τριπλασιάζει τη χρήση στο ChatGPT</title>
 <link>https://techblog.gr/software/gpt-6-3-astra-i-openai-triplasiazei-ti-chrisi-sto-chatgpt/</link>
 <guid isPermaLink="false">url:https://techblog.gr/software/gpt-6-3-astra-i-openai-triplasiazei-ti-chrisi-sto-chatgpt</guid>
@@ -108,15 +135,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Η OpenAI παρουσίασε το GPT-6.3 Astra: τριπλάσια χρήση στο ChatGPT Plus, Pro και Business, κατανόηση ήχου και βίντεο και API με 8 δολάρια ανά εκατ. tokens. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( GPT-6.3 Astra: Η OpenAI τριπλασιάζει τη χρήση στο ChatGPT )&lt;/p&gt;</description>
 </item>
 <item>
-<title>[27 Dec] AWS Student Builder Group Kickoff | University of Jordan</title>
-<link>https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/</link>
-<guid isPermaLink="false">url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804</guid>
-<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing &amp;amp; AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[19 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1</title>
 <link>https://www.meetup.com/developer-group-ahlen/events/317584507/</link>
 <guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584507</guid>
@@ -124,6 +142,15 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Beginner-friendly hands-on introduction to building autonomous AI agents using Google ADK concepts, MCP, and Serverpod App Studio—going from zero setup to a live full-stack workspace in minutes. Week 1: AI Agents, ADK &amp;amp; Serverpod App Studio 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 19, 2026 📍 Location: ONLINE 💻 What to Expect in Week 1: This hands-on session is a beginner-friendly introduction to building real AI Agents—and scaling them into full-stack applications powered by Serverpod and Serverpod App Studio as we kick off our shared 4-week multi-agent app (Home Network Sentinel). Unlike a stan…&lt;/p&gt;</description>
+</item>
+<item>
+<title>[27 Dec] AWS Student Builder Group Kickoff | University of Jordan</title>
+<link>https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/</link>
+<guid isPermaLink="false">url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804</guid>
+<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing &amp;amp; AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…&lt;/p&gt;</description>
 </item>
 <item>
 <title>The Lord of the Rings: Ανακοινώθηκε νέο action-adventure παιχνίδι με πρωταγωνιστή τον Legolas</title>
@@ -151,15 +178,6 @@
 <category>Enterprise IT</category>
 <source url="https://www.ictplus.gr/">ICT Plus</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Από τις 18 Φεβρουαρίου 2027 τίθεται σε εφαρμογή μία από τις σημαντικότερες νέες απαιτήσεις της ευρωπαϊκής νομοθεσίας για τις μπαταρίες. Το Ψηφιακό Διαβατήριο Μπαταριών (Digital Battery Passport) εισάγει ένα νέο σύστημα ηλεκτρονικής ταυτοποίησης και παρακολούθησης, το οποίο θα συνοδεύει συγκεκριμένες κατηγορίες μπαταριών σε όλη τη διάρκεια του κύκλου ζωής τους. Η νέα υποχρέωση προβλέπεται στον […] Το άρθρο Ψηφιακό Διαβατήριο Μπαταριών: Η νέα ευρωπαϊκή υποχρέωση που αλλάζει την αγορά των ηλεκτρικών οχημάτων εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Πόσο «κοστίζει» στον πλανήτη μια ερώτηση στο ChatGPT; Οι αριθμοί της OpenAI και οι ενστάσεις των ειδικών</title>
-<link>https://startupper.gr/ai/290133/poso-kostizei-ston-planiti-mia-erotisi-sto-chatgpt-oi-arithmoi-tis-openai-kai-oi-enstaseis-ton-eidikon/</link>
-<guid isPermaLink="false">url:https://startupper.gr/ai/290133/poso-kostizei-ston-planiti-mia-erotisi-sto-chatgpt-oi-arithmoi-tis-openai-kai-oi-enstaseis-ton-eidikon</guid>
-<pubDate>Fri, 11 Dec 2026 12:46:03 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Εν μέσω αυξανόμενων πιέσεων για το περιβαλλοντικό αποτύπωμα των data centers, η OpenAI δημοσίευσε την πιο αναλυτική μέχρι σήμερα έκθεση του κλάδου για την κατανάλωση ενέργειας και νερού ανά αίτημα στο ChatGPT και το Codex The post Πόσο «κοστίζει» στον πλανήτη μια ερώτηση στο ChatGPT; Οι αριθμοί της OpenAI και οι ενστάσεις των ειδικών appeared first on STARTUPPER .&lt;/p&gt;</description>
 </item>
 <item>
 <title>Κυβερνοασφάλεια με διαγωνισμούς του χθες! Ποιος φυλάει τα ψηφιακά σύνορα του Δημοσίου;</title>
@@ -198,13 +216,13 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ερευνητής κυβερνοασφάλειας αναφέρει ότι εντόπισε πρόσβαση σε εκατομμύρια αρχεία ταξιδιωτών, μεταξύ των οποίων έγγραφα ηγετών και επιχειρηματιών. Οι ευπάθειες έχουν διορθωθεί, σύμφωνα με τον ίδιο, αλλά η έκταση πιθανής πρόσβασης από τρίτους παραμένει υπό διερεύνηση.&lt;/p&gt;</description>
 </item>
 <item>
-<title>The Game Awards 2026: Το GTA VI Παιχνίδι της Χρονιάς με 7 βραβεία</title>
-<link>https://techblog.gr/videogames/the-game-awards-2026-to-gta-vi-paichnidi-tis-chronias-me-7-vraveia/</link>
-<guid isPermaLink="false">url:https://techblog.gr/videogames/the-game-awards-2026-to-gta-vi-paichnidi-tis-chronias-me-7-vraveia</guid>
-<pubDate>Fri, 11 Dec 2026 06:45:09 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techblog.gr/feed/">Techblog</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Το GTA VI είναι το Παιχνίδι της Χρονιάς στα The Game Awards 2026 με 7 βραβεία από 8 υποψηφιότητες. Όλοι οι νικητές ανά κατηγορία. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( The Game Awards 2026: Το GTA VI Παιχνίδι της Χρονιάς με 7 βραβεία )&lt;/p&gt;</description>
+<title>[17 Dec] 🌙Thuersday social night|Meet new people in Athens@ Mint Bar 🔥</title>
+<link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317609299/</link>
+<guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317609299</guid>
+<pubDate>Fri, 11 Dec 2026 05:55:57 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 20:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint Music bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🤍 A new season of meeting people starts here. Coming alone? New in Athens? Shy or a little introverted? You’re exactly who we want to welcome. ✨ Every Thursday, we meet at Mint Bar for a relaxed social night where you can come alone, meet new people, and feel comfortable from the moment you arrive. No need to bring friends. No need to be super outgoing. Just come as you are. 🫶 🌍 Locals • Travellers • Expats • Couples • Friends • Solo people Everyone is welcome. Come for good conversati…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[17 Dec] 🌙 Thursday Social Night | Meet New People in Athens@Mint bar</title>
@@ -214,15 +232,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 20:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🤍 A new season of meeting people starts here. Coming alone? New in Athens? Shy or a little introverted? You’re exactly who we want to welcome. ✨ Every Thursday, we meet at Mint Bar for a relaxed social night where you can come alone, meet new people, and feel comfortable from the moment you arrive. No need to bring friends. No need to be super outgoing. Just come as you are. 🫶 🌍 Locals • Travellers • Expats • Couples • Friends • Solo people Everyone is welcome. Come for good conversati…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[17 Dec] 🌙Thuersday social night|Meet new people in Athens@ Mint Bar 🔥</title>
-<link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317609299/</link>
-<guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317609299</guid>
-<pubDate>Fri, 11 Dec 2026 05:55:57 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 20:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint Music bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🤍 A new season of meeting people starts here. Coming alone? New in Athens? Shy or a little introverted? You’re exactly who we want to welcome. ✨ Every Thursday, we meet at Mint Bar for a relaxed social night where you can come alone, meet new people, and feel comfortable from the moment you arrive. No need to bring friends. No need to be super outgoing. Just come as you are. 🫶 🌍 Locals • Travellers • Expats • Couples • Friends • Solo people Everyone is welcome. Come for good conversati…&lt;/p&gt;</description>
 </item>
 <item>
 <title>Xiaomi Watch 6: Επίσημη παρουσίαση με μπαταρία 1.200mAh, κάσα τιτανίου και τα νέα Xiaomi AI Glasses</title>
@@ -295,15 +304,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 15 December 2026, 18:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; GWI, 6 Amerikis st., Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Hello DDDers, What a year it has been! With AI reshaping more and more aspects of our work and life, let's get together to discuss about DDD and ES in the age of AI, with Antonios and Antonis! **Antonios Klimis: Permission, not teaching — DDD meets LLMs and coding agents** Your agent already knows DDD. What it lacks is permission to use it in your codebase, and that permission has to live in files. The model is interchangeable. The harness is what you own. Antonios has an experience of 20+ years shipping backend systems across multiple industries (logistics, insurance, banking). Specialises in event-sourced, CQRS architectures in C#, with a functional style. Comfortable across the full stack…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[19 Dec] AI on AWS from Concept to Application</title>
-<link>https://www.meetup.com/aws-aleppo-user-group/events/317615679/</link>
-<guid isPermaLink="false">url:https://meetup.com/aws-aleppo-user-group/events/317615679</guid>
-<pubDate>Tue, 01 Dec 2026 05:50:53 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 10:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AWS User Group Aleppo | Meetup 8 Join us online on Saturday, December 19, 2026, at 11:00 AM (Syria Time) for an exciting technical meetup titled: *AI on AWS from Concept to Application* An interactive technical session exploring Artificial Intelligence, Machine Learning, and Generative AI. We will discover how to select the right AWS AI services for different business requirements through practical scenarios that bridge theoretical concepts and real-world applications. 🎯 Agenda • AI, Machine Learning, Generative AI &amp;amp; RAG. • Choosing the Right AWS AI Services. • Amazon Bedrock &amp;amp; Foundation Models. • Amazon Q Developer &amp;amp; Amazon SageMaker AI. • Responsible AI &amp;amp; Security. • Scenario Quiz &amp;amp; Q&amp;amp;A. …&lt;/p&gt;</description>
 </item>
 <item>
 <title>[15 Dec] Local AI Installfest</title>

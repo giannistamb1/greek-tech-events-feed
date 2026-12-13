@@ -6,8 +6,44 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 05:58:54 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 21:49:26 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>Το παραπλανητικό μήνυμα στο Google Messages για το RCS</title>
+<link>https://techmaniacs.gr/to-paraplanitiko-minyma-sto-google-messages-gia-to-rcs/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/to-paraplanitiko-minyma-sto-google-messages-gia-to-rcs</guid>
+<pubDate>Sun, 13 Dec 2026 20:15:31 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Ένα παραπλανητικό μήνυμα που εμφανίστηκε πρόσφατα στο Android προκάλεσε αναστάτωση στους χρήστες του Google Messages, δίνοντας την εντύπωση ότι οι ομαδικές συνομιλίες MMS καταργούνται οριστικά. Παρότι το πρωτόκολλο RCS χρησιμοποιείται πλέον ευρέως, η Google ξεκαθαρίζει ότι το MMS παραμένει κανονικά στην εφαρμογή. Η παρεξήγηση ξεκίνησε όταν χρήστες χωρίς ενεργό RCS προσπάθησαν να μοιραστούν περιεχόμενο σε […] The post Το παραπλανητικό μήνυμα στο Google Messages για το RCS appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Η Microsoft κυκλοφορεί τα Sico-GUI: Χειρίζονται το κινητό σου όπως ένας άνθρωπος</title>
+<link>https://techmaniacs.gr/i-microsoft-kykloforei-ta-sico-gui-cheirizontai-to-kinito-soy-opos-enas-anthropos/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/i-microsoft-kykloforei-ta-sico-gui-cheirizontai-to-kinito-soy-opos-enas-anthropos</guid>
+<pubDate>Sun, 13 Dec 2026 16:53:44 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Microsoft παρουσίασε το Microsoft Sico-GUI, μια νέα σειρά μοντέλων τεχνητής νοημοσύνης που διατίθενται εντελώς δωρεάν και μπορούν να χειριστούν ένα Android smartphone όπως ακριβώς κάνει ένας άνθρωπος. Κάθε μοντέλο βλέπει την οθόνη, πατάει κουμπιά, κάνει scroll και πληκτρολογεί. Πώς λειτουργεί το Microsoft Sico-GUI Ο τρόπος λειτουργίας του είναι απλός. Του δίνουμε μια εντολή, για […] The post Η Microsoft κυκλοφορεί τα Sico-GUI: Χειρίζονται το κινητό σου όπως ένας άνθρωπος appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Μητσοτάκης: Θα συμμετέχει τη Δευτέρα σε εκδήλωση για τη συμπλήρωση 25 χρόνων λειτουργίας της ΕΑΤΕ</title>
+<link>https://www.insider.gr/eidiseis/436677/mitsotakis-tha-symmetehei-ti-deytera-se-ekdilosi-gia-ti-symplirosi-25-hronon</link>
+<guid isPermaLink="false">url:https://insider.gr/eidiseis/436677/mitsotakis-tha-symmetehei-ti-deytera-se-ekdilosi-gia-ti-symplirosi-25-hronon</guid>
+<pubDate>Sun, 13 Dec 2026 15:42:56 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ο πρωθυπουργός θα έχει συζήτηση με τον Μάρκο Βερέμη, Πρόεδρο της Επιτροπής Καινοτομίας του ΣΕΒ.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Sans AI: το ChatGPT διάβασε έγγραφο 30 σελίδων παρά τη γραμματοσειρά</title>
+<link>https://techblog.gr/internet/sans-ai-to-chatgpt-diavase-engrafo-30-selidon-para-ti-grammatoseira/</link>
+<guid isPermaLink="false">url:https://techblog.gr/internet/sans-ai-to-chatgpt-diavase-engrafo-30-selidon-para-ti-grammatoseira</guid>
+<pubDate>Sun, 13 Dec 2026 09:00:21 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techblog.gr/feed/">Techblog</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Η γραμματοσειρά Sans AI του RMIT κρύβει το κείμενο από τα scrapers, όμως το ChatGPT τη διάβασε από την εικόνα. Δεν δουλεύει με screen readers. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Sans AI: το ChatGPT διάβασε έγγραφο 30 σελίδων παρά τη γραμματοσειρά )&lt;/p&gt;</description>
+</item>
 <item>
 <title>Samsung: Ερευνά διαρροή χιλιάδων εγγράφων μέσω συνεργάτη της</title>
 <link>https://techblog.gr/internet/samsung-erevna-diarroi-chiliadon-engrafon-meso-synergati-tis/</link>
@@ -36,15 +72,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με αφορμή τις Αρχές του Dumfries House, ο γνωστός φιλόσοφος προειδοποιεί ότι οι εργαστηριακές δοκιμές δεν μπορούν να προβλέψουν πώς θα δράσουν εκατομμύρια πράκτορες τεχνητής νοημοσύνης στον πραγματικό κόσμο.&lt;/p&gt;</description>
 </item>
 <item>
-<title>OpenAI: Παρουσίασε το GPT-6.3 Astra επιδιώκοντας να συμβαδίσει με την Anthropic</title>
-<link>https://www.insider.gr/epiheiriseis/436586/openai-paroysiase-gpt-63-astra-epidiokontas-na-symbadisei-me-tin-anthropic</link>
-<guid isPermaLink="false">url:https://insider.gr/epiheiriseis/436586/openai-paroysiase-gpt-63-astra-epidiokontas-na-symbadisei-me-tin-anthropic</guid>
-<pubDate>Sat, 12 Dec 2026 12:56:59 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Την ίδια ώρα εντείνονται οι ανησυχίες ότι η συγκεκριμένη τεχνολογία θα μπορούσε να παραβιάσει την κρ...&lt;/p&gt;</description>
-</item>
-<item>
 <title>Revolut: Οι AI agents εκτελούν πλέον 2 εκατ. ελέγχους ξεπλύματος χρήματος τον μήνα – Με έναν μόνο άνθρωπο στην επίβλεψη</title>
 <link>https://www.fortunegreece.com/article/revolut-oi-ai-agents-ekteloun-pleon-2-ekat-elegxous-xeplimatos-xrimatos-ton-mina-me-enan-mono-anthropo-stin-epivlepsi/</link>
 <guid isPermaLink="false">url:https://fortunegreece.com/article/revolut-oi-ai-agents-ekteloun-pleon-2-ekat-elegxous-xeplimatos-xrimatos-ton-mina-me-enan-mono-anthropo-stin-epivlepsi</guid>
@@ -52,15 +79,6 @@
 <category>Business &amp; tech media</category>
 <source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Όπως αποκάλυψε η επικεφαλής μάρκετινγκ της Nebius, Lindsey Irvine, από το βήμα του συνεδρίου Brainstorm AI του Fortune.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Έρχονται 50.064 προσλήψεις το 2027 στο δημόσιο</title>
-<link>https://businessvoice.gr/slider-posts/1005161/erchontai-50-064-proslipseis-to-2027-sto-dimosio/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/slider-posts/1005161/erchontai-50-064-proslipseis-to-2027-sto-dimosio</guid>
-<pubDate>Sat, 12 Dec 2026 10:30:00 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Σημαντικό μέρος των μόνιμων θέσεων που αφορούν αποφοίτους Πανεπιστημιακής και Τεχνολογικής Εκπαίδευσης (ΠΕ και ΤΕ) αναμένεται να καλυφθεί από υποψηφίους που συμμετείχαν στον δεύτερο πανελλήνιο γραπτό διαγωνισμό του ΑΣΕΠ&lt;/p&gt;</description>
 </item>
 <item>
 <title>GPT-6.3 Astra: Η OpenAI τριπλασιάζει τη χρήση στο ChatGPT</title>
@@ -99,15 +117,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Από τις 18 Φεβρουαρίου 2027 τίθεται σε εφαρμογή μία από τις σημαντικότερες νέες απαιτήσεις της ευρωπαϊκής νομοθεσίας για τις μπαταρίες. Το Ψηφιακό Διαβατήριο Μπαταριών (Digital Battery Passport) εισάγει ένα νέο σύστημα ηλεκτρονικής ταυτοποίησης και παρακολούθησης, το οποίο θα συνοδεύει συγκεκριμένες κατηγορίες μπαταριών σε όλη τη διάρκεια του κύκλου ζωής τους. Η νέα υποχρέωση προβλέπεται στον […] Το άρθρο Ψηφιακό Διαβατήριο Μπαταριών: Η νέα ευρωπαϊκή υποχρέωση που αλλάζει την αγορά των ηλεκτρικών οχημάτων εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
 </item>
 <item>
-<title>Πόσο «κοστίζει» στον πλανήτη μια ερώτηση στο ChatGPT; Οι αριθμοί της OpenAI και οι ενστάσεις των ειδικών</title>
-<link>https://startupper.gr/ai/290133/poso-kostizei-ston-planiti-mia-erotisi-sto-chatgpt-oi-arithmoi-tis-openai-kai-oi-enstaseis-ton-eidikon/</link>
-<guid isPermaLink="false">url:https://startupper.gr/ai/290133/poso-kostizei-ston-planiti-mia-erotisi-sto-chatgpt-oi-arithmoi-tis-openai-kai-oi-enstaseis-ton-eidikon</guid>
-<pubDate>Fri, 11 Dec 2026 12:46:03 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Εν μέσω αυξανόμενων πιέσεων για το περιβαλλοντικό αποτύπωμα των data centers, η OpenAI δημοσίευσε την πιο αναλυτική μέχρι σήμερα έκθεση του κλάδου για την κατανάλωση ενέργειας και νερού ανά αίτημα στο ChatGPT και το Codex The post Πόσο «κοστίζει» στον πλανήτη μια ερώτηση στο ChatGPT; Οι αριθμοί της OpenAI και οι ενστάσεις των ειδικών appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
 <title>Κυβερνοασφάλεια με διαγωνισμούς του χθες! Ποιος φυλάει τα ψηφιακά σύνορα του Δημοσίου;</title>
 <link>https://www.ictplus.gr/kyvernoasfaleia-me-diagonismous-tou-chthes-poios-fylaei-ta-psifiaka-synora-tou-dimosiou/</link>
 <guid isPermaLink="false">url:https://ictplus.gr/kyvernoasfaleia-me-diagonismous-tou-chthes-poios-fylaei-ta-psifiaka-synora-tou-dimosiou</guid>
@@ -142,15 +151,6 @@
 <category>Business &amp; tech media</category>
 <source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ερευνητής κυβερνοασφάλειας αναφέρει ότι εντόπισε πρόσβαση σε εκατομμύρια αρχεία ταξιδιωτών, μεταξύ των οποίων έγγραφα ηγετών και επιχειρηματιών. Οι ευπάθειες έχουν διορθωθεί, σύμφωνα με τον ίδιο, αλλά η έκταση πιθανής πρόσβασης από τρίτους παραμένει υπό διερεύνηση.&lt;/p&gt;</description>
-</item>
-<item>
-<title>The Game Awards 2026: Το GTA VI Παιχνίδι της Χρονιάς με 7 βραβεία</title>
-<link>https://techblog.gr/videogames/the-game-awards-2026-to-gta-vi-paichnidi-tis-chronias-me-7-vraveia/</link>
-<guid isPermaLink="false">url:https://techblog.gr/videogames/the-game-awards-2026-to-gta-vi-paichnidi-tis-chronias-me-7-vraveia</guid>
-<pubDate>Fri, 11 Dec 2026 06:45:09 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techblog.gr/feed/">Techblog</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Το GTA VI είναι το Παιχνίδι της Χρονιάς στα The Game Awards 2026 με 7 βραβεία από 8 υποψηφιότητες. Όλοι οι νικητές ανά κατηγορία. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( The Game Awards 2026: Το GTA VI Παιχνίδι της Χρονιάς με 7 βραβεία )&lt;/p&gt;</description>
 </item>
 <item>
 <title>Xiaomi Watch 6: Επίσημη παρουσίαση με μπαταρία 1.200mAh, κάσα τιτανίου και τα νέα Xiaomi AI Glasses</title>
