@@ -6,16 +6,160 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 14:21:20 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:02:50 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
-<title>[14 Dec] Make an agent safer to operate: permissions, tests and traces</title>
-<link>https://www.meetup.com/aumos-amsterdam-ai-builders-open-source/events/317480863/</link>
-<guid isPermaLink="false">url:https://meetup.com/aumos-amsterdam-ai-builders-open-source/events/317480863</guid>
-<pubDate>Mon, 14 Dec 2026 14:21:20 +0000</pubDate>
+<title>[15 Dec] Is AI Reading Your CV? Recruiters Answer.</title>
+<link>https://www.meetup.com/projector-global-community/events/317736462/</link>
+<guid isPermaLink="false">url:https://meetup.com/projector-global-community/events/317736462</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:50 +0000</pubDate>
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 14 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;A live, interactive AumOS session, open to everyone. Level: engineering / security / operations. **What you will do:** Understand how a tool-using workflow can fail and define explicit boundaries, tests and operator evidence. **Prerequisites:** Basic APIs or software workflow familiarity helpful; all tool actions remain in a synthetic sandbox. **Take-away:** Permission matrix, negative-test checklist and a small trace review. **Format:** 85 minutes, live online, with a worked example, exercise, discussion and questions. Free and open to everyone, wherever you are. The online room link is shared with everyone who RSVPs, and Meetup shows the start time in your own time zone. Use only public, s…&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 15 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**IMPORTANT! Please register on Luma page** [https://luma.com/gvevix8j](https://luma.com/gvevix8j) Every job seeker has heard it: a bot filters your CV out before a human sees it. So you need the right keywords, an "ATS-friendly" template and an AI rewrite to get past it. ​Three recruiters who have hired for Uber, Miro, Adyen and many other European companies explain what actually happens on our side, what AI really does in hiring today, and what it doesn't. Bring your questions, and we'll answer as many as we can. ​**What we'll talk about** * **​"The ATS rejected me."** What an applicant tracking system does, what it doesn't, and who actually decides whether you move forward. * ​**Keywords,…&lt;/p&gt;</description>
+</item>
+<item>
+<title>[15 Dec] Giving AI Agents Reliable Access to the Web</title>
+<link>https://www.meetup.com/berlin-datatalks-club/events/317528764/</link>
+<guid isPermaLink="false">url:https://meetup.com/berlin-datatalks-club/events/317528764</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:50 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 15 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Giving AI Agents Reliable Access to the Web with Julien Khaleghy How AI Agents Use Live Web and Search Data, with Julien Khaleghy Julien Khaleghy, founder and CEO of SerpApi, talks about giving AI agents reliable access to the web. We will cover: * From scraping image datasets to web data infrastructure * Web and search data as tools and context for AI agents * Search, discover, extract: turning pages into agent-ready data * Keeping agent web data fresh, correct and affordable * Responsible access to public web data Ask your questions for Julien here: [https://qna.dtcdev.click/r/podcast-ai-agents-web-access](https://qna.dtcdev.click/r/podcast-ai-agents-web-access) We will stream live on our …&lt;/p&gt;</description>
+</item>
+<item>
+<title>[20 Jan] Open Innovation Lab: Ανοιχτή Καινοτομία – Παγκόσμια Γνώση – Τοπική Παραγωγή</title>
+<link>https://www.eventbrite.com/e/open-innovation-lab-registration-2006111844530</link>
+<guid isPermaLink="false">url:https://eventbrite.com/e/open-innovation-lab-registration-2006111844530</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:50 +0000</pubDate>
+<category>Eventbrite</category>
+<source url="https://www.eventbrite.com/d/greece/business--events/">Eventbrite — Greece business (tech-filtered)</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 20 January 2027, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; JOIST Innovation Space Ioannina, 1 Leoforos Konstantinoupoleos, Ioannina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece business (tech-filtered) · Eventbrite&lt;/p&gt;&lt;p&gt;Ανακαλύψτε την ανοιχτή καινοτομία και τις εφαρμογές της στην επιχειρηματικότητα και την τοπική παραγωγή.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[17 Dec] Ναυλαγορές σε κρίσιμο σταυροδρόμι: Προκλήσεις και ευκαιρίες για το 2026-202</title>
+<link>https://www.eventbrite.com/e/2026-202-tickets-2006242091101</link>
+<guid isPermaLink="false">url:https://eventbrite.com/e/2026-202-tickets-2006242091101</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:50 +0000</pubDate>
+<category>Eventbrite</category>
+<source url="https://www.eventbrite.com/d/greece/business--events/">Eventbrite — Greece business (tech-filtered)</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; The Eugenides Foundation, 11, Pendelis street, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece business (tech-filtered) · Eventbrite&lt;/p&gt;&lt;p&gt;Η ομάδα της Isalos.net, λίγες μέρες πριν τις γιορτές των Χριστουγέννων διοργανώνει ακόμα μία επιμορφωτική εκδήλωση.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[19 Dec] Founders Running Club :: Athens</title>
+<link>https://www.eventbrite.com/e/founders-running-club-athens-tickets-1977914481458</link>
+<guid isPermaLink="false">url:https://eventbrite.com/e/founders-running-club-athens-tickets-1977914481458</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:50 +0000</pubDate>
+<category>Eventbrite</category>
+<source url="https://www.eventbrite.com/d/greece--athens/startup/">Eventbrite — Athens startups</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; SuiHub Athens, 22 Agiou Markou, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Athens startups · Eventbrite&lt;/p&gt;&lt;p&gt;Global community and weekly runs for founders, investors, operators and creators. SF, Dubai, Cape Town, London, São Paulo and 55+ cities&lt;/p&gt;</description>
+</item>
+<item>
+<title>[17 Dec] Baby Messy Play Christmas Edition * 2-12 months</title>
+<link>https://www.eventbrite.com/e/baby-messy-play-christmas-edition-2-12-months-tickets-2006493006596</link>
+<guid isPermaLink="false">url:https://eventbrite.com/e/baby-messy-play-christmas-edition-2-12-months-tickets-2006493006596</guid>
+<pubDate>Tue, 15 Dec 2026 12:02:50 +0000</pubDate>
+<category>Eventbrite</category>
+<source url="https://www.eventbrite.com/d/greece--athens/startup/">Eventbrite — Athens startups</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Booki Kluki, 10 Filikis Eterias, Glifada&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Athens startups · Eventbrite&lt;/p&gt;&lt;p&gt;Join us for a cozy and creative Christmas messy play, designed for delightful sensory discovery and early development in a safe environment&lt;/p&gt;</description>
+</item>
+<item>
+<title>Όμιλος ΔΕΗ: Τέσσερις εξαγορές εργαστηριακών φορέων σε Ελλάδα και Κύπρο από την PPC Inspectra</title>
+<link>https://startupper.gr/news/290637/omilos-dei-tesseris-exagores-ergastiriakon-foreon-se-ellada-kai-kypro-apo-tin-ppc-inspectra/</link>
+<guid isPermaLink="false">url:https://startupper.gr/news/290637/omilos-dei-tesseris-exagores-ergastiriakon-foreon-se-ellada-kai-kypro-apo-tin-ppc-inspectra</guid>
+<pubDate>Tue, 15 Dec 2026 11:37:09 +0000</pubDate>
+<category>Startups</category>
+<source url="https://startupper.gr/">Startupper</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Αποτελούν τις πρώτες εξαγορές στην αναπτυξιακή πορεία της εταιρείας, οι οποίες υλοποιούν το μοντέλο των δορυφορικών εργαστηρίων (Satellite Labs) και διευρύνουν το αποτύπωμά της σε στρατηγικούς κλάδους The post Όμιλος ΔΕΗ: Τέσσερις εξαγορές εργαστηριακών φορέων σε Ελλάδα και Κύπρο από την PPC Inspectra appeared first on STARTUPPER .&lt;/p&gt;</description>
+</item>
+<item>
+<title>ΕΑΤΕ: Ποιο είναι το επόμενο στοίχημα της ελληνικής τεχνολογίας μετά τα μεγάλα exits</title>
+<link>https://www.fortunegreece.com/article/eate-poio-einai-to-epomeno-stoixima-tis-ellinikis-texnologias-meta-ta-megala-exits/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/eate-poio-einai-to-epomeno-stoixima-tis-ellinikis-texnologias-meta-ta-megala-exits</guid>
+<pubDate>Tue, 15 Dec 2026 11:29:36 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η δημιουργία επιχειρήσεων διεθνούς κλίμακας, η αναζήτηση νέων πηγών επενδυτικών κεφαλαίων και η αξιοποίηση των ευρωπαϊκών κεφαλαιαγορών βρέθηκαν στο επίκεντρο της επετειακής εκδήλωσης για τα 25 χρόνια της ΕΑΤΕ. Στα 6,5 δισ. ευρώ το οικονομικό αποτύπωμα του οικοσυστήματός της.&lt;/p&gt;</description>
+</item>
+<item>
+<title>NextGen Innovators 2027: Άνοιξαν οι αιτήσεις για τον 7ο Μαθητικό Διαγωνισμό Επιχειρηματικότητας του Envolve Entrepreneurship</title>
+<link>https://startupper.gr/news/290620/nextgen-innovators-2027-anoixan-oi-aitiseis-gia-ton-7o-mathitiko-diagonismo-epicheirimatikotitas-tou-envolve-entrepreneurship/</link>
+<guid isPermaLink="false">url:https://startupper.gr/news/290620/nextgen-innovators-2027-anoixan-oi-aitiseis-gia-ton-7o-mathitiko-diagonismo-epicheirimatikotitas-tou-envolve-entrepreneurship</guid>
+<pubDate>Tue, 15 Dec 2026 11:14:20 +0000</pubDate>
+<category>Startups</category>
+<source url="https://startupper.gr/">Startupper</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Με δωρεάν συμμετοχή, εκπαιδευτικά workshops και αιγίδα από το Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού (Υ.ΠΑΙ.Θ.Α.), 13 Δήμους και 6 Περιφέρειες, ο θεσμός επιβραβεύει τη μαθητική καινοτομία σε τομείς όπως το AI, το IoT, τα drones και τα βιώσιμα υλικά με εμπειρίες διεθνούς εμβέλειας, αλλά και υποτροφίες σπουδών και τεχνολογικό εξοπλισμό The post NextGen Innovators 2027: Άνοιξαν οι αιτήσεις για τον 7ο Μαθητικό Διαγωνισμό Επιχειρηματικότητας του Envolve Entrepreneurship appeared first on STARTUPPER .&lt;/p&gt;</description>
+</item>
+<item>
+<title>TCL στην CES 2027: Θα παρουσιάσει τηλεόραση SQD-Mini LED 115 ιντσών</title>
+<link>https://techblog.gr/homecinema/tcl-stin-ces-2027-tha-parousiasei-tileorasi-sqd-mini-led-115-intson/</link>
+<guid isPermaLink="false">url:https://techblog.gr/homecinema/tcl-stin-ces-2027-tha-parousiasei-tileorasi-sqd-mini-led-115-intson</guid>
+<pubDate>Tue, 15 Dec 2026 11:00:50 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techblog.gr/feed/">Techblog</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Η TCL θα δείξει στην CES 2027 (6-9 Ιανουαρίου) τηλεόραση SQD-Mini LED 115 ιντσών και το πρώτο, όπως λέει, monitor SQD-Mini LED στον κόσμο. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( TCL στην CES 2027: Θα παρουσιάσει τηλεόραση SQD-Mini LED 115 ιντσών )&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ανοιχτές οι αιτήσεις για τον 7ο Μαθητικό Διαγωνισμό Επιχειρηματικότητας του Envolve Entrepreneurship</title>
+<link>https://businessvoice.gr/news/1005703/anoichtes-oi-aitiseis-gia-ton-7o-mathitiko-diagonismo-epicheirimatikotitas-tou-envolve-entrepreneurship/</link>
+<guid isPermaLink="false">url:https://businessvoice.gr/news/1005703/anoichtes-oi-aitiseis-gia-ton-7o-mathitiko-diagonismo-epicheirimatikotitas-tou-envolve-entrepreneurship</guid>
+<pubDate>Tue, 15 Dec 2026 10:55:32 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.emea.gr/feed/">EMEA.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Μαθητές και μαθήτριες από όλη την Ελλάδα και την Ομογένεια καλούνται να μετατρέψουν τις ιδέες τους σε βιώσιμες επιχειρηματικές προτάσεις&lt;/p&gt;</description>
+</item>
+<item>
+<title>Telekom: Έτσι θα λειτουργούν οι AI κλήσεις στην Ελλάδα, οι συνδυασμοί πλήκτρων</title>
+<link>https://techmaniacs.gr/telekom-etsi-tha-leitoyrgoyn-oi-ai-kliseis-stin-ellada-oi-syndyasmoi-pliktron/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/telekom-etsi-tha-leitoyrgoyn-oi-ai-kliseis-stin-ellada-oi-syndyasmoi-pliktron</guid>
+<pubDate>Tue, 15 Dec 2026 10:36:57 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Το Techmaniacs.gr είχε εντοπίσει χθες, όπως σας ενημερώσαμε, την ανάρτηση των επίσημων όρων χρήσης στην ιστοσελίδα της Telekom στην Ελλάδα για τις AI κλήσεις με το Magenta AI Assistant. Με την υπηρεσία να κάνει πλέον επίσημη πρεμιέρα σε Ελλάδα και Γερμανία, τα έγγραφα απορρήτου του παρόχου ξεκαθαρίζουν πώς ακριβώς προστατεύονται οι συνομιλίες. Πώς λειτουργεί το […] The post Telekom: Έτσι θα λειτουργούν οι AI κλήσεις στην Ελλάδα, οι συνδυασμοί πλήκτρων appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>ΕΣΠΑ: 40 εκατ. ευρώ για AI στις μικρομεσαίες επιχειρήσεις – Επιδότηση έως 70%</title>
+<link>https://www.ictplus.gr/espa-40-ekat-evro-gia-ai-stis-mikromesaies-epicheiriseis-epidotisi-eos-70/</link>
+<guid isPermaLink="false">url:https://ictplus.gr/espa-40-ekat-evro-gia-ai-stis-mikromesaies-epicheiriseis-epidotisi-eos-70</guid>
+<pubDate>Tue, 15 Dec 2026 09:38:12 +0000</pubDate>
+<category>Enterprise IT</category>
+<source url="https://www.ictplus.gr/">ICT Plus</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Νέα χρηματοδοτική δυνατότητα για την αξιοποίηση της Τεχνητής Νοημοσύνης από τις μικρομεσαίες επιχειρήσεις ενεργοποιεί το ΕΣΠΑ, μέσω της δράσης «AI SKILLS – Αξιοποίηση της Τεχνητής Νοημοσύνης στις ΜμΕ», συνολικού προϋπολογισμού 40 εκατ. ευρώ. Η πρόσκληση, που υπέγραψε ο αναπληρωτής υπουργός Εθνικής Οικονομίας και Οικονομικών Νίκος Παπαθανάσης, εντάσσεται στο πρόγραμμα «Ανταγωνιστικότητα 2021-2027» και στοχεύει στην ανάπτυξη […] Το άρθρο ΕΣΠΑ: 40 εκατ. ευρώ για AI στις μικρομεσαίες επιχειρήσεις – Επιδότηση έως 70% εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Εκδήλωση Μελάνια Τραμπ στο G20 για εκπαίδευση και τεχνητή νοημοσύνη</title>
+<link>https://www.businessdaily.gr/diethni/249189_ekdilosi-melania-tramp-gia-ekpaideysi-paidion-kai-tehniti-noimosyni-sto-g20?utm_source=Feedelio&amp;utm_medium=news&amp;utm_campaign=ape&amp;utm_content=auto</link>
+<guid isPermaLink="false">url:https://businessdaily.gr/diethni/249189_ekdilosi-melania-tramp-gia-ekpaideysi-paidion-kai-tehniti-noimosyni-sto-g20</guid>
+<pubDate>Tue, 15 Dec 2026 09:28:39 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η Μελάνια Τραμπ φιλοξένησε τις συζύγους των ηγετών της G20 στο Μαϊάμι, παρουσιάζοντας πρωτοβουλία για τη στήριξη παιδιών σε αναδοχή, με έμφαση στην...&lt;/p&gt;</description>
+</item>
+<item>
+<title>Project Vellum: Το σχέδιο της Meta για τη σάρωση 20 εκατομμυρίων βιβλίων προς εκπαίδευση της AI</title>
+<link>https://www.techgear.gr/project-vellum-to-schedio-tis-meta-gia-ti-sarosi-20-ekatommyrion-vivlion-pros-ekpaideysi-tis-ai-51748</link>
+<guid isPermaLink="false">url:https://techgear.gr/project-vellum-to-schedio-tis-meta-gia-ti-sarosi-20-ekatommyrion-vivlion-pros-ekpaideysi-tis-ai-51748</guid>
+<pubDate>Tue, 15 Dec 2026 09:10:00 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://www.techgear.gr/">Techgear</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Αποσφραγισμένα έγγραφα αποκαλύπτουν το Project Vellum της Meta για αγορά και σάρωση έως 20 εκατ. βιβλίων προς εκπαίδευση AI, υπό το καθεστώς του fair use.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Δημ. Παπαστεργίου: 320 εκατ. ευρώ για την κυβερνοασφάλεια – Νέα απειλή οι επιθέσεις με εργαλεία AI</title>
+<link>https://www.ictplus.gr/papastergiou-320-ekat-evro-gia-tin-kyvernoasfaleia-nea-apeili-oi-epitheseis-me-ergaleia-ai/</link>
+<guid isPermaLink="false">url:https://ictplus.gr/papastergiou-320-ekat-evro-gia-tin-kyvernoasfaleia-nea-apeili-oi-epitheseis-me-ergaleia-ai</guid>
+<pubDate>Tue, 15 Dec 2026 08:47:20 +0000</pubDate>
+<category>Enterprise IT</category>
+<source url="https://www.ictplus.gr/">ICT Plus</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Η τεχνητή νοημοσύνη αλλάζει τα δεδομένα στην κυβερνοασφάλεια, καθώς τα νέα εργαλεία μπορούν να εντοπίζουν ευπάθειες ακόμη και σε παλαιότερα πληροφοριακά συστήματα, αυξάνοντας τις απαιτήσεις προστασίας των ψηφιακών υποδομών του Δημοσίου. Την ίδια στιγμή, οι επενδύσεις για την ψηφιακή θωράκιση της χώρας ανέρχονται σε 320 εκατ. ευρώ, με έργα που έχουν ολοκληρωθεί ή βρίσκονται σε […] Το άρθρο Δημ. Παπαστεργίου: 320 εκατ. ευρώ για την κυβερνοασφάλεια – Νέα απειλή οι επιθέσεις με εργαλεία AI εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Google Gemini: Νέος δωρεάν AI agent με συνεχή συνομιλία και αναβάθμιση του Gemini 4 Live</title>
+<link>https://www.techgear.gr/google-gemini-neos-dorean-ai-agent-me-synechi-synomilia-kai-anavathmisi-toy-gemini-4-live-51735</link>
+<guid isPermaLink="false">url:https://techgear.gr/google-gemini-neos-dorean-ai-agent-me-synechi-synomilia-kai-anavathmisi-toy-gemini-4-live-51735</guid>
+<pubDate>Mon, 14 Dec 2026 19:46:00 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://www.techgear.gr/">Techgear</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Google λανσάρει δωρεάν τον νέο Gemini agent με συνεχή συνομιλία και το Gemini 4 Live για εργασίες στο παρασκήνιο. Αναλυτικά οι λειτουργίες και η διάθεση.&lt;/p&gt;</description>
 </item>
 <item>
 <title>[17 Dec] Power BI Development in the Agentic Era</title>
@@ -36,132 +180,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Χωρίς να προσδιορίσει τον χρόνο διεξαγωγής των εκλογών, ο πρωθυπουργός παρουσίασε τις προτεραιότητες της επόμενης τετραετίας, με έμφαση στην καινοτομία, την αλλαγή του παραγωγικού μοντέλου και την αμυντική τεχνολογία.&lt;/p&gt;</description>
 </item>
 <item>
-<title>Καλαφάτης: Στόχος η αξιοποίηση 1,8 δισ. ευρώ για καινοτόμες επιχειρήσεις</title>
-<link>https://www.businessdaily.gr/politiki/249029_kalafatis-apo-tin-ereynitiki-aristeia-se-diethnos-antagonistikes-epiheiriseis?utm_source=Feedelio&amp;utm_medium=news&amp;utm_campaign=ape&amp;utm_content=auto</link>
-<guid isPermaLink="false">url:https://businessdaily.gr/politiki/249029_kalafatis-apo-tin-ereynitiki-aristeia-se-diethnos-antagonistikes-epiheiriseis</guid>
-<pubDate>Mon, 14 Dec 2026 13:58:57 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ο Σταύρος Καλαφάτης τόνισε την ανάγκη ταχύτερης μετάβασης από το εργαστήριο στην παγκόσμια αγορά, υπογραμμίζοντας τον πρωταγωνιστικό ρόλο της...&lt;/p&gt;</description>
-</item>
-<item>
-<title>Εξαντλήθηκε η παραγωγή HDD της Seagate για το 2027, συνεχίζονται οι πιέσεις στις τιμές</title>
-<link>https://techmaniacs.gr/seagate-times-skliron-diskon-2027-sold-out/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/seagate-times-skliron-diskon-2027-sold-out</guid>
-<pubDate>Mon, 14 Dec 2026 13:42:12 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Seagate έχει ήδη πουλήσει εκ των προτέρων ολόκληρη την παραγωγή σκληρών δίσκων που μπορεί να κατασκευάσει για το 2027. Η έντονη ζήτηση από data centers και μεγάλους παρόχους cloud πιέζει την αγορά αποθήκευσης και φέρνει νέες αυξήσεις στις τιμές σκληρών δίσκων. Την κατάσταση περιέγραψε ο οικονομικός διευθυντής της εταιρείας, Gianluca Romano, στο συνέδριο Barclays […] The post Εξαντλήθηκε η παραγωγή HDD της Seagate για το 2027, συνεχίζονται οι πιέσεις στις τιμές appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Κ. Μητσοτάκης: Δύο αναφορές για «εκλογές το 2027» εν μέσω σεναρίων για πρόωρες</title>
-<link>https://www.naftemporiki.gr/politics/2202770/k-mitsotakis-dyo-anafores-gia-ekloges-to-2027-en-meso-senarion-gia-proores/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=k-mitsotakis-dyo-anafores-gia-ekloges-to-2027-en-meso-senarion-gia-proores</link>
-<guid isPermaLink="false">url:https://naftemporiki.gr/politics/2202770/k-mitsotakis-dyo-anafores-gia-ekloges-to-2027-en-meso-senarion-gia-proores</guid>
-<pubDate>Mon, 14 Dec 2026 13:16:48 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.naftemporiki.gr/feed/">Naftemporiki</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Naftemporiki · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Δύο γενικόλογες αναφορές για «εκλογές το 2027» επεφύλασσε η παρέμβαση του Κυριάκου Μητσοτάκη κατά τη διάρκεια συνομιλίας του με τον πρόεδρο της Επιτροπής Καινοτομίας του ΣΕΒ, Μάρκο Βερέμη, σε εκδήλωση… Κ. Μητσοτάκης: Δύο αναφορές για «εκλογές το 2027» εν μέσω σεναρίων για πρόωρες - Η ΝΑΥΤΕΜΠΟΡΙΚΗ&lt;/p&gt;</description>
-</item>
-<item>
-<title>Το νέο GLP-1 είναι για τα… μαλλιά</title>
-<link>https://startupper.gr/focus/290232/neo-glp1-gia-tin-karafla-farmaka-alopekias/</link>
-<guid isPermaLink="false">url:https://startupper.gr/focus/290232/neo-glp1-gia-tin-karafla-farmaka-alopekias</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:24 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Μετά τα φάρμακα αδυνατίσματος, οι επενδυτές βάζουν εκατοντάδες εκατομμύρια σε θεραπείες για την τριχόπτωση. Η Veradermics σήκωσε περίπου 767 εκατ. δολάρια μέσα στο 2026, η Pelage 120 εκατ. και η Cosmo ετοιμάζει αίτηση έγκρισης για το πρώτο νέο μηχανισμό δράσης εδώ και τρεις δεκαετίες. The post Το νέο GLP-1 είναι για τα… μαλλιά appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Περιφέρεια Κεντρικής Μακεδονίας: Νέα δράση κυβερνοασφάλειας στην Κάτω Γέφυρα</title>
-<link>https://www.ictplus.gr/perifereia-kentrikis-makedonias-nea-drasi-kyvernoasfaleias-stin-kato-gefyra/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/perifereia-kentrikis-makedonias-nea-drasi-kyvernoasfaleias-stin-kato-gefyra</guid>
-<pubDate>Mon, 14 Dec 2026 11:55:29 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Νέα ενημερωτική εκδήλωση για την κυβερνοασφάλεια και την ασφαλή χρήση του διαδικτύου διοργανώνει την Τετάρτη 16 Δεκεμβρίου 2026 η Αντιπεριφέρεια Ψηφιακής Διακυβέρνησης της Περιφέρειας Κεντρικής Μακεδονίας, στην Κάτω Γέφυρα του Δήμου Χαλκηδόνος. Η εκδήλωση θα πραγματοποιηθεί στις 17:00, στο Πολιτιστικό Κέντρο του Πολιτιστικού Συλλόγου Κάτω Γέφυρας «Άγιος Γεώργιος». Η πρωτοβουλία υλοποιείται σε συνεργασία με τον […] Το άρθρο Περιφέρεια Κεντρικής Μακεδονίας: Νέα δράση κυβερνοασφάλειας στην Κάτω Γέφυρα εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
-<title>ΔΕΗ: Τεχνητή νοημοσύνη και νέες υπηρεσίες για εξατομικευμένη εμπειρία πελάτη</title>
-<link>https://www.ictplus.gr/dei-techniti-noimosyni-kai-nees-ypiresies-gia-exatomikevmeni-ebeiria-pelati/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/dei-techniti-noimosyni-kai-nees-ypiresies-gia-exatomikevmeni-ebeiria-pelati</guid>
-<pubDate>Mon, 14 Dec 2026 11:55:22 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Οι νέες εμπορικές πρωτοβουλίες της ΔΕΗ παρουσιάστηκαν στο 9ο Συνέδριο Εμπορίας του Ομίλου ΔΕΗ, που πραγματοποιήθηκε στις 11 Δεκεμβρίου στο Metropolitan Expo, με κεντρικό μήνυμα «Built Around You». Σε αυτές περιλαμβάνονται νέες εφαρμογές τεχνητής νοημοσύνης, αναβαθμισμένες υπηρεσίες για το σπίτι και νέες προσεγγίσεις στην εξυπηρέτηση των πελατών, με τις οποίες ο Όμιλος ΔΕΗ θα διευρύνει […] Το άρθρο ΔΕΗ: Τεχνητή νοημοσύνη και νέες υπηρεσίες για εξατομικευμένη εμπειρία πελάτη εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
-<title>BEREC: Τρεις νέες διαβουλεύσεις για AI, προσβασιμότητα και τιμές στις τηλεπικοινωνίες</title>
-<link>https://www.ictplus.gr/berec-treis-nees-diavoulefseis-gia-ai-prosvasimotita-kai-times-stis-tilepikoinonies/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/berec-treis-nees-diavoulefseis-gia-ai-prosvasimotita-kai-times-stis-tilepikoinonies</guid>
-<pubDate>Mon, 14 Dec 2026 11:36:06 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Το νέο ευρωπαϊκό κανονιστικό πλαίσιο για τις ηλεκτρονικές επικοινωνίες, οι περιβαλλοντικές επιπτώσεις της Τεχνητής Νοημοσύνης και η προσβασιμότητα των τηλεπικοινωνιακών υπηρεσιών βρίσκονται στο επίκεντρο των προτεραιοτήτων του BEREC για το 2027. Στην 69η Συνεδρίαση της Ολομέλειάς του, που πραγματοποιήθηκε στις 3 και 4 Δεκεμβρίου στην Αμβέρσα, το Σώμα Ευρωπαίων Ρυθμιστών για τις Ηλεκτρονικές Επικοινωνίες (BEREC), στο […] Το άρθρο BEREC: Τρεις νέες διαβουλεύσεις για AI, προσβασιμότητα και τιμές στις τηλεπικοινωνίες εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Space tech: Επενδύσεις 550 εκατ. ευρώ και «άνοιγμα» στην αγορά μέσω του HELLAS SPACE 2.0</title>
-<link>https://startupper.gr/news/290330/space-tech-ependyseis-550-ekat-evro-kai-anoigma-stin-agora-meso-tou-hellas-space-2-0/</link>
-<guid isPermaLink="false">url:https://startupper.gr/news/290330/space-tech-ependyseis-550-ekat-evro-kai-anoigma-stin-agora-meso-tou-hellas-space-2-0</guid>
-<pubDate>Mon, 14 Dec 2026 11:00:28 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Με την προκήρυξη του νέου διαγωνισμού ύψους 50 εκατ. ευρώ για μικροδορυφόρους εντοπισμού ραδιοσημάτων, το Εθνικό Διαστημικό Πρόγραμμα ανεβάζει ταχύτητα. Το μήνυμα του Δημήτρη Παπαστεργίου στην Καλαμπάκα για την εμπορική αξιοποίηση των υποδομών, τη σύνδεση με τους ημιαγωγούς και τα 18 νέα μέλη της ΕΒΙΔΙΤΕ The post Space tech: Επενδύσεις 550 εκατ. ευρώ και «άνοιγμα» στην αγορά μέσω του HELLAS SPACE 2.0 appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
-<title>ΔΕΗ: Νέες υπηρεσίες με AI για εξατομικευμένη εμπειρία πελάτη</title>
-<link>https://www.insider.gr/powering-future/436748/dei-tehniti-noimosyni-kai-nees-ypiresies-gia-exatomikeymeni-empeiria-pelati</link>
-<guid isPermaLink="false">url:https://insider.gr/powering-future/436748/dei-tehniti-noimosyni-kai-nees-ypiresies-gia-exatomikeymeni-empeiria-pelati</guid>
-<pubDate>Mon, 14 Dec 2026 10:48:40 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Οι νέες εμπορικές πρωτοβουλίες παρουσιάστηκαν στο 9ο Συνέδριο Εμπορίας του Ομίλου ΔΕΗ, που πραγματοπ...&lt;/p&gt;</description>
-</item>
-<item>
-<title>iOS 28: Νέο multitasking για iPhone Duo και τα επόμενα iPhone Pro</title>
-<link>https://techblog.gr/software/ios-28-neo-multitasking-gia-iphone-duo-kai-ta-epomena-iphone-pro/</link>
-<guid isPermaLink="false">url:https://techblog.gr/software/ios-28-neo-multitasking-gia-iphone-duo-kai-ta-epomena-iphone-pro</guid>
-<pubDate>Mon, 14 Dec 2026 07:59:00 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techblog.gr/feed/">Techblog</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Η Apple ετοιμάζει νέο multitasking για το iOS 28, με στόχο το iPhone Duo και τα επόμενα iPhone Pro. Παρουσίαση στο WWDC τον Ιούνιο του 2027. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( iOS 28: Νέο multitasking για iPhone Duo και τα επόμενα iPhone Pro )&lt;/p&gt;</description>
-</item>
-<item>
-<title>Open Cosmos: Καμπανάκι των ευρωπαϊκών επιχειρήσεων για την εξάρτηση από ξένους δορυφόρους</title>
-<link>https://startupper.gr/news/290119/open-cosmos-kabanaki-ton-evropaikon-epicheiriseon-gia-tin-exartisi-apo-xenous-doryforous/</link>
-<guid isPermaLink="false">url:https://startupper.gr/news/290119/open-cosmos-kabanaki-ton-evropaikon-epicheiriseon-gia-tin-exartisi-apo-xenous-doryforous</guid>
-<pubDate>Mon, 14 Dec 2026 07:03:11 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Έντονη ανησυχία για την ευαλωτότητα των κρίσιμων ευρωπαϊκών υποδομών -όπως η ενέργεια, οι μεταφορές και οι τηλεπικοινωνίες- λόγω της εξάρτησης από δορυφορικά συστήματα που η Ευρώπη δεν ελέγχει (με το 66% των άνω των 15.700 ενεργών δορυφόρων να συνδέεται με την αμερικανική Starlink), καταγράφει η νέα έκθεση «Mission Europe» της Open Cosmos σε δείγμα 613 ανώτατων στελεχών σε Ελλάδα, Ηνωμένο Βασίλειο, Ισπανία και Πορτογαλία The post Open Cosmos: Καμπανάκι των ευρωπαϊκών επιχειρήσεων για την εξάρτηση από ξένους δορυφόρους appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Το παραπλανητικό μήνυμα στο Google Messages για το RCS</title>
-<link>https://techmaniacs.gr/to-paraplanitiko-minyma-sto-google-messages-gia-to-rcs/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/to-paraplanitiko-minyma-sto-google-messages-gia-to-rcs</guid>
-<pubDate>Sun, 13 Dec 2026 20:15:31 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Ένα παραπλανητικό μήνυμα που εμφανίστηκε πρόσφατα στο Android προκάλεσε αναστάτωση στους χρήστες του Google Messages, δίνοντας την εντύπωση ότι οι ομαδικές συνομιλίες MMS καταργούνται οριστικά. Παρότι το πρωτόκολλο RCS χρησιμοποιείται πλέον ευρέως, η Google ξεκαθαρίζει ότι το MMS παραμένει κανονικά στην εφαρμογή. Η παρεξήγηση ξεκίνησε όταν χρήστες χωρίς ενεργό RCS προσπάθησαν να μοιραστούν περιεχόμενο σε […] The post Το παραπλανητικό μήνυμα στο Google Messages για το RCS appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Η Microsoft κυκλοφορεί τα Sico-GUI: Χειρίζονται το κινητό σου όπως ένας άνθρωπος</title>
-<link>https://techmaniacs.gr/i-microsoft-kykloforei-ta-sico-gui-cheirizontai-to-kinito-soy-opos-enas-anthropos/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/i-microsoft-kykloforei-ta-sico-gui-cheirizontai-to-kinito-soy-opos-enas-anthropos</guid>
-<pubDate>Sun, 13 Dec 2026 16:53:44 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Microsoft παρουσίασε το Microsoft Sico-GUI, μια νέα σειρά μοντέλων τεχνητής νοημοσύνης που διατίθενται εντελώς δωρεάν και μπορούν να χειριστούν ένα Android smartphone όπως ακριβώς κάνει ένας άνθρωπος. Κάθε μοντέλο βλέπει την οθόνη, πατάει κουμπιά, κάνει scroll και πληκτρολογεί. Πώς λειτουργεί το Microsoft Sico-GUI Ο τρόπος λειτουργίας του είναι απλός. Του δίνουμε μια εντολή, για […] The post Η Microsoft κυκλοφορεί τα Sico-GUI: Χειρίζονται το κινητό σου όπως ένας άνθρωπος appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Sans AI: το ChatGPT διάβασε έγγραφο 30 σελίδων παρά τη γραμματοσειρά</title>
-<link>https://techblog.gr/internet/sans-ai-to-chatgpt-diavase-engrafo-30-selidon-para-ti-grammatoseira/</link>
-<guid isPermaLink="false">url:https://techblog.gr/internet/sans-ai-to-chatgpt-diavase-engrafo-30-selidon-para-ti-grammatoseira</guid>
-<pubDate>Sun, 13 Dec 2026 09:00:21 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techblog.gr/feed/">Techblog</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Η γραμματοσειρά Sans AI του RMIT κρύβει το κείμενο από τα scrapers, όμως το ChatGPT τη διάβασε από την εικόνα. Δεν δουλεύει με screen readers. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Sans AI: το ChatGPT διάβασε έγγραφο 30 σελίδων παρά τη γραμματοσειρά )&lt;/p&gt;</description>
-</item>
-<item>
 <title>[19 Dec] Saturday Social at Mint Bar – International Mingle event</title>
 <link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633335/</link>
 <guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633335</guid>
@@ -180,31 +198,13 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…&lt;/p&gt;</description>
 </item>
 <item>
-<title>Samsung: Ερευνά διαρροή χιλιάδων εγγράφων μέσω συνεργάτη της</title>
-<link>https://techblog.gr/internet/samsung-erevna-diarroi-chiliadon-engrafon-meso-synergati-tis/</link>
-<guid isPermaLink="false">url:https://techblog.gr/internet/samsung-erevna-diarroi-chiliadon-engrafon-meso-synergati-tis</guid>
-<pubDate>Sun, 13 Dec 2026 05:54:39 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techblog.gr/feed/">Techblog</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Διαρροή Samsung: χιλιάδες εσωτερικά έγγραφα φέρεται να αντιγράφηκαν από το cloud της μέσω εξωτερικού συνεργάτη. Η εταιρεία ερευνά. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Samsung: Ερευνά διαρροή χιλιάδων εγγράφων μέσω συνεργάτη της )&lt;/p&gt;</description>
-</item>
-<item>
-<title>Η Goldman Sachs αποσύρει οριστικά την αίτηση για το Bitcoin Premium Income ETF</title>
-<link>https://www.fortunegreece.com/article/i-goldman-sachs-aposirei-oristika-tin-aitisi-gia-to-bitcoin-premium-income-etf/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/i-goldman-sachs-aposirei-oristika-tin-aitisi-gia-to-bitcoin-premium-income-etf</guid>
-<pubDate>Sat, 12 Dec 2026 20:11:45 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η επενδυτική τράπεζα υπέβαλε το έντυπο απόσυρσης (Form AW) στην Επιτροπή Κεφαλαιαγοράς των ΗΠΑ (SEC), λίγες ημέρες μετά την ολοκλήρωση της εξαγοράς της NEOS Investments έναντι 2,25 δισ. δολαρίων, η οποία διαθέτει ήδη παρόμοιο επενδυτικό προϊόν (BTCI) στην αγορά.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Γιουβάλ Χαράρι: Θα πάθουμε ό,τι και τα μαμούθ – Η ανατριχιαστική πρόβλεψη για το AI</title>
-<link>https://www.fortunegreece.com/article/yuval-harari-tha-pathoume-oti-kai-ta-mamouth-i-anatrixiastiki-provlepsi-gia-to-ai/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/yuval-harari-tha-pathoume-oti-kai-ta-mamouth-i-anatrixiastiki-provlepsi-gia-to-ai</guid>
-<pubDate>Sat, 12 Dec 2026 17:01:55 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με αφορμή τις Αρχές του Dumfries House, ο γνωστός φιλόσοφος προειδοποιεί ότι οι εργαστηριακές δοκιμές δεν μπορούν να προβλέψουν πώς θα δράσουν εκατομμύρια πράκτορες τεχνητής νοημοσύνης στον πραγματικό κόσμο.&lt;/p&gt;</description>
+<title>[17 Dec] Sandboxing AI Agents: From Lambda Agent to Brig</title>
+<link>https://www.meetup.com/docker-athens/events/317788987/</link>
+<guid isPermaLink="false">url:https://meetup.com/docker-athens/events/317788987</guid>
+<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Docker Athens returns for its first meetup of the season! Join us on **Thursday, December 17, at 19:00** for an evening of breaking out (and locking down) AI agents. We will gather at **[Impact Hub Athens, Karaiskaki 28, 105 54, Athens](https://maps.app.goo.gl/C1Qxtk7pgD9v4wCw6).** **Agent sandboxes, harness integration and the Lambda agent** How does one sandbox an agent these days? We'll cover: * Normal vs external sandboxes * How sandboxes plug into agent harnesses, and more * What this looks like in practice, with Lambda Agent, LOGIC's own agent *Presentation by [Antonis Kalipetis](https://www.linkedin.com/in/akalipetis/)* **Beyond isolation: Inside Brig’s open-source agent sandbox** * R…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[16 Dec] Learning C++: Getting the Job vs. Doing the Job</title>
@@ -216,22 +216,13 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 16 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Learning C++ and preparing for a C++ interview are not necessarily the same thing. You can spend months studying language features and solving interview questions, but does that prepare you to build and maintain real applications? And how does AI change the skills developers need to learn? Join us for a live discussion where we'll explore: * **Interview preparation vs. real-world experience:** Should you focus on interview questions or building actual projects? * **The value of technical interviews:** Are C++ interviews testing the skills developers really need at work? * **Learning C++ in the age of AI:** How should AI change the way we learn programming and prepare for interviews? **Meet t…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[17 Dec] Sandboxing AI Agents: From Lambda Agent to Brig</title>
-<link>https://www.meetup.com/docker-athens/events/317788987/</link>
-<guid isPermaLink="false">url:https://meetup.com/docker-athens/events/317788987</guid>
-<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
+<title>[19 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1</title>
+<link>https://www.meetup.com/developer-group-ahlen/events/317584507/</link>
+<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584507</guid>
+<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Docker Athens returns for its first meetup of the season! Join us on **Thursday, December 17, at 19:00** for an evening of breaking out (and locking down) AI agents. We will gather at **[Impact Hub Athens, Karaiskaki 28, 105 54, Athens](https://maps.app.goo.gl/C1Qxtk7pgD9v4wCw6).** **Agent sandboxes, harness integration and the Lambda agent** How does one sandbox an agent these days? We'll cover: * Normal vs external sandboxes * How sandboxes plug into agent harnesses, and more * What this looks like in practice, with Lambda Agent, LOGIC's own agent *Presentation by [Antonis Kalipetis](https://www.linkedin.com/in/akalipetis/)* **Beyond isolation: Inside Brig’s open-source agent sandbox** * R…&lt;/p&gt;</description>
-</item>
-<item>
-<title>Revolut: Οι AI agents εκτελούν πλέον 2 εκατ. ελέγχους ξεπλύματος χρήματος τον μήνα – Με έναν μόνο άνθρωπο στην επίβλεψη</title>
-<link>https://www.fortunegreece.com/article/revolut-oi-ai-agents-ekteloun-pleon-2-ekat-elegxous-xeplimatos-xrimatos-ton-mina-me-enan-mono-anthropo-stin-epivlepsi/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/revolut-oi-ai-agents-ekteloun-pleon-2-ekat-elegxous-xeplimatos-xrimatos-ton-mina-me-enan-mono-anthropo-stin-epivlepsi</guid>
-<pubDate>Sat, 12 Dec 2026 12:00:09 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Όπως αποκάλυψε η επικεφαλής μάρκετινγκ της Nebius, Lindsey Irvine, από το βήμα του συνεδρίου Brainstorm AI του Fortune.&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Beginner-friendly hands-on introduction to building autonomous AI agents using Google ADK concepts, MCP, and Serverpod App Studio—going from zero setup to a live full-stack workspace in minutes. Week 1: AI Agents, ADK &amp;amp; Serverpod App Studio 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 19, 2026 📍 Location: ONLINE 💻 What to Expect in Week 1: This hands-on session is a beginner-friendly introduction to building real AI Agents—and scaling them into full-stack applications powered by Serverpod and Serverpod App Studio as we kick off our shared 4-week multi-agent app (Home Network Sentinel). Unlike a stan…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[27 Dec] AWS Student Builder Group Kickoff | University of Jordan</title>
@@ -241,15 +232,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing &amp;amp; AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[19 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1</title>
-<link>https://www.meetup.com/developer-group-ahlen/events/317584507/</link>
-<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584507</guid>
-<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Beginner-friendly hands-on introduction to building autonomous AI agents using Google ADK concepts, MCP, and Serverpod App Studio—going from zero setup to a live full-stack workspace in minutes. Week 1: AI Agents, ADK &amp;amp; Serverpod App Studio 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 19, 2026 📍 Location: ONLINE 💻 What to Expect in Week 1: This hands-on session is a beginner-friendly introduction to building real AI Agents—and scaling them into full-stack applications powered by Serverpod and Serverpod App Studio as we kick off our shared 4-week multi-agent app (Home Network Sentinel). Unlike a stan…&lt;/p&gt;</description>
 </item>
 <item>
 <title>The Lord of the Rings: Ανακοινώθηκε νέο action-adventure παιχνίδι με πρωταγωνιστή τον Legolas</title>
@@ -279,15 +261,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 20:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint Music bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🤍 A new season of meeting people starts here. Coming alone? New in Athens? Shy or a little introverted? You’re exactly who we want to welcome. ✨ Every Thursday, we meet at Mint Bar for a relaxed social night where you can come alone, meet new people, and feel comfortable from the moment you arrive. No need to bring friends. No need to be super outgoing. Just come as you are. 🫶 🌍 Locals • Travellers • Expats • Couples • Friends • Solo people Everyone is welcome. Come for good conversati…&lt;/p&gt;</description>
 </item>
 <item>
-<title>Xiaomi Watch 6: Επίσημη παρουσίαση με μπαταρία 1.200mAh, κάσα τιτανίου και τα νέα Xiaomi AI Glasses</title>
-<link>https://www.techgear.gr/xiaomi-watch-6-episimi-paroysiasi-me-mpataria-1-200mah-kasa-titanioy-kai-ta-nea-xiaomi-ai-glasses-51683</link>
-<guid isPermaLink="false">url:https://techgear.gr/xiaomi-watch-6-episimi-paroysiasi-me-mpataria-1-200mah-kasa-titanioy-kai-ta-nea-xiaomi-ai-glasses-51683</guid>
-<pubDate>Thu, 10 Dec 2026 20:28:00 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://www.techgear.gr/">Techgear</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Xiaomi παρουσίασε το Watch 6 με μπαταρία 1.200mAh, κάσα τιτανίου και αισθητήρα EMG, μαζί με τα Xiaomi AI Glasses με κάμερα 12MP και Snapdragon AR1.&lt;/p&gt;</description>
-</item>
-<item>
 <title>[18 Dec] GenAI Hacks for Founders and Startups</title>
 <link>https://www.meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282/</link>
 <guid isPermaLink="false">url:https://meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282</guid>
@@ -304,6 +277,33 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 13:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core Architecture/Functionality works, how its Architecture is so reliable, flexible,etc.This event is a must-attend for anyone seeking to advance their expertise in the field. Let's delve into the intricacies of AI ,RAG, Vector DB, Micro Services ,Load Balancers etc together and pave the way for a successful career in software development and Architect Join Software Architecture WhatsApp group if your from Software Industry …&lt;/p&gt;</description>
+</item>
+<item>
+<title>[19 Dec] Φτιάχνω το Δικό μου Χριστουγεννιάτικο Παραμύθι με Scratch</title>
+<link>https://www.eventbrite.com/e/scratch-registration-2005630896000</link>
+<guid isPermaLink="false">url:https://eventbrite.com/e/scratch-registration-2005630896000</guid>
+<pubDate>Wed, 09 Dec 2026 21:13:35 +0000</pubDate>
+<category>Eventbrite</category>
+<source url="https://www.eventbrite.com/d/greece/science-and-tech--events/">Eventbrite — Greece science &amp; tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; JOIST Innovation Space Ioannina, 1 Leoforos Konstantinoupoleos, Ioannina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece science &amp;amp; tech · Eventbrite&lt;/p&gt;&lt;p&gt;Η φαντασία γίνεται κώδικας! Ένα δημιουργικό χριστουγεννιάτικο εργαστήριο προγραμματισμού, animation &amp;amp; ψηφιακής αφήγησης για παιδιά 6–9 ετών.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[19 Dec] Christmas Space Mission</title>
+<link>https://www.eventbrite.com/e/christmas-space-mission-registration-2006135634687</link>
+<guid isPermaLink="false">url:https://eventbrite.com/e/christmas-space-mission-registration-2006135634687</guid>
+<pubDate>Wed, 09 Dec 2026 21:13:35 +0000</pubDate>
+<category>Eventbrite</category>
+<source url="https://www.eventbrite.com/d/greece/science-and-tech--events/">Eventbrite — Greece science &amp; tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; JOIST Innovation park, Βαλτετσίου &amp;amp; Τριπόλεως, Λάρισα&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece science &amp;amp; tech · Eventbrite&lt;/p&gt;&lt;p&gt;Η Αποστολή των Μικρών Αστροναυτών (Interactive Escape Room)&lt;/p&gt;</description>
+</item>
+<item>
+<title>[14 Jan] ΑΝΙΧΝΕΥΤΕΣ ΤΗΣ ΤΕΧΝΗΣ ΤΟΥ ΔΙΑΣΤΗΜΑΤΟΣ</title>
+<link>https://www.eventbrite.com/e/1993436281580</link>
+<guid isPermaLink="false">url:https://eventbrite.com/e/1993436281580</guid>
+<pubDate>Wed, 09 Dec 2026 21:13:35 +0000</pubDate>
+<category>Eventbrite</category>
+<source url="https://www.eventbrite.com/d/greece/science-and-tech--events/">Eventbrite — Greece science &amp; tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 14 January 2027, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; NCSR Demokritos, Patriarchou Grigoriou E, Agia Paraskevi&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece science &amp;amp; tech · Eventbrite&lt;/p&gt;&lt;p&gt;90’ ΔΗΜΙΟΥΡΓΙΚΗ ΔΡΑΣΗ ΟΠΟΥ ΕΠΙΣΤΗΜΗ ΚΑΙ ΤΕΧΝΗ ΣΥΝΔΥΑΖΟΝΤΑΙ ΓΙΑ ΝΑ ΑΝΑΚΑΛΥΨΟΥΜΕ ΤΟ ΑΟΡΑΤΟ ΣΥΜΠΑΝ – ΚΑΘΕ ΠΕΜΠΤΗ, ΓΙΑ ΜΑΘΗΤΕΣ Γ’-Ε’ ΔΗΜΟΤΙΚΟΥ.&lt;/p&gt;</description>
 </item>
 <item>
 <title>[16 Dec] Angular Athens 32nd Meetup</title>
@@ -324,15 +324,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Benaki Museum - Pireos, Pireos 138, Athina 118 54, Greece, Athina, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Παρασκευή 18 Δεκεμβρίου, από τις 6 το απόγευμα ως αργά, σας περιμένουμε στο Μουσείο Μπενάκη της οδού Πειραιώς για καφέ και πολύ startup networking με εορταστική διάθεση! Επί σκηνής θα βρεθούν: – Ο **[Γιώργος Δημοσθένους](https://www.linkedin.com/in/georgedemosthenous/)**, ιδρυτής &amp;amp; CEO, Θα παρουσιάσει την **[Voda AI](https://voda.ai/)**. Η εταιρεία, με συνολική χρηματοδότηση $26 εκ. και 70 εργαζομένους, οι μισοί εκ των οποίων στην Ελλάδα και την Κύπρο, εξασφαλίζει την καλή λειτουργία δικτύων ύδρευσης σε 31 πολιτείες και 8 χώρες με την χρήση ΑΙ. – Η **[Ειρήνη Σλόσερ](https://www.linkedin.com/in/eirini-schlosser-60469916/)**, ιδρυτής &amp;amp; CEO, θα παρουσιάσει την **[Dyania Health](https://dyaniahe…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[14 Dec] AI Builders SKG - Meetup #3</title>
-<link>https://www.meetup.com/ai-builders-skg/events/317703447/</link>
-<guid isPermaLink="false">url:https://meetup.com/ai-builders-skg/events/317703447</guid>
-<pubDate>Sat, 05 Dec 2026 07:56:40 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 14 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; OK!Thess, ΚΥΔΩΝΙΩΝ 2, όπισθεν Σοφούλη 30, Thessaloniki 546 55, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;This time, at **AI Builders SKG** we'll try something a little different. On Monday, December 14. Two live follow-along sessions, both starting at 18:15. Pick whichever sounds more fun. We'll go step by step, so you can try things as we go or just watch and ask questions. It's fine if the tools are new to you. **Can your agent run the playbook? - Software Factories** Your team has a playbook for shipping software, even if half of it lives in your head. What if an agent could run those plays? Follow along and see how much of your everyday routine you could hand over to a software factory while you call the shots on what to build and why. **A match made in SQL? - Apache Gravitino** Your agent …&lt;/p&gt;</description>
-</item>
-<item>
 <title>[15 Dec] #45: DDD and Event Sourcing in the AI era</title>
 <link>https://www.meetup.com/dddgreece/events/317693662/</link>
 <guid isPermaLink="false">url:https://meetup.com/dddgreece/events/317693662</guid>
@@ -349,15 +340,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 15 December 2026, 18:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Agile Actors, Eth. Antistaseos 62a, Chalandri 152 31, Greece, Chalandri, Chalandri&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;The big AI Labs have taken the world by storm. AI is being used everywhere - not just for writing code. But while frontier models only run in data centers, we don't need frontier models for our everyday tasks! And we certainly don't need to give *ALL* of our personal data to the AI Labs. Come see first hand what you can do with a model you can run at home, today! All you need is some curiosity and the will to explore alternatives ! Remember: there is always another way! ;) We've been using self-hosted models for: * web research, * online shopping, * groceries, * debugging home automations / homelab, * general fun with AI (just ask your (friends') kids!) **How we'll spend the evening** * **Br…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[14 Dec] Women On the RISE Speed Networking</title>
-<link>https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316060527/</link>
-<guid isPermaLink="false">url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316060527</guid>
-<pubDate>Mon, 30 Nov 2026 00:23:34 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 14 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[18 Dec] Kubernetes Athens vol29</title>
@@ -396,6 +378,24 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 18:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; OK!Thess, ΚΥΔΩΝΙΩΝ 2, όπισθεν Σοφούλη 30, Thessaloniki 546 55, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;The sequence keeps growing consistently randomly; next one is #199... And this time the topic is: **Nightmare Before Christmas: Ιστορίες Τρέλας δίπλα στο τζάκι του OK!Thess** We will come together with (y)our stories from the trenches, and share these moments of madness, on 3am, weekends, holidays. Sitting around a fake fireplace we will talk about the times we had to turn (y)ourselves into firefighters. 🧑‍💻 =&amp;gt; 🧑‍🚒 For this special edition, we will not follow the traditional presentation format. **We ask all of you to share your stories** with our new, fabulous [talk submission form](https://www.thessdevops.org/submit-talk/)! Send us your stories and make sure you choose the *Fireside 🔥* opt…&lt;/p&gt;</description>
 </item>
 <item>
+<title>[06 Jan] Property Deal Network Athens - PDN - Property Networking Event</title>
+<link>https://www.eventbrite.co.uk/e/property-deal-network-athens-pdn-property-networking-event-tickets-1999781210433</link>
+<guid isPermaLink="false">url:https://eventbrite.co.uk/e/property-deal-network-athens-pdn-property-networking-event-tickets-1999781210433</guid>
+<pubDate>Thu, 12 Nov 2026 20:00:18 +0000</pubDate>
+<category>Eventbrite</category>
+<source url="https://www.eventbrite.com/d/greece/business--events/">Eventbrite — Greece business (tech-filtered)</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 06 January 2027, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; The Lazy Bulldog Pub, Orfeos &amp;amp; Persefonis, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece business (tech-filtered) · Eventbrite&lt;/p&gt;&lt;p&gt;Free monthly real estate investor networking meetup in Athens. Bring a deal, find capital, JV partners, agents, lenders, developers.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[06 Jan] HUSTLE Athens Entrepreneur Networking Event</title>
+<link>https://www.eventbrite.co.uk/e/hustle-athens-entrepreneur-networking-event-tickets-1999940532971</link>
+<guid isPermaLink="false">url:https://eventbrite.co.uk/e/hustle-athens-entrepreneur-networking-event-tickets-1999940532971</guid>
+<pubDate>Thu, 12 Nov 2026 20:00:18 +0000</pubDate>
+<category>Eventbrite</category>
+<source url="https://www.eventbrite.com/d/greece--athens/startup/">Eventbrite — Athens startups</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 06 January 2027, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; The Lazy Bulldog Pub, Orfeos &amp;amp; Persefonis, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Athens startups · Eventbrite&lt;/p&gt;&lt;p&gt;HUSTLE London Liverpool St Entrepreneur Networking Event&lt;/p&gt;</description>
+</item>
+<item>
 <title>[19 Jul] JCrete</title>
 <link>https://dev.events/conferences/j-crete-uturo1ip</link>
 <guid isPermaLink="false">url:https://dev.events/conferences/j-crete-uturo1ip</guid>
@@ -405,13 +405,13 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 19 July 2027, 03:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Crete, Greece, Crete&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; dev.events — Greece · Conferences &amp;amp; expos&lt;/p&gt;&lt;p&gt;Tech conference in Crete, Greece&lt;/p&gt;</description>
 </item>
 <item>
-<title>Zero-Waste Entrepreneurship Hackathon: Οι νέοι δημιουργούν βιώσιμες επιχειρηματικές ιδέες για ένα πιο κυκλικό μέλλον</title>
-<link>https://startup.gr/zero-waste-entrepreneurship-hackathon-oi-neoi-dimiourgoun-viosimes-epicheirimatikes-idees-gia-ena-pio-kykliko-mellon/</link>
-<guid isPermaLink="false">url:https://startup.gr/zero-waste-entrepreneurship-hackathon-oi-neoi-dimiourgoun-viosimes-epicheirimatikes-idees-gia-ena-pio-kykliko-mellon</guid>
-<pubDate>Mon, 02 Nov 2026 17:31:07 +0000</pubDate>
-<category>Startups</category>
-<source url="https://www.startup.gr/">Startup.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startup.gr · Startups&lt;/p&gt;&lt;p&gt;Μια ολοήμερη δράση βιώσιμης επιχειρηματικότητας, καινοτομίας και συνεργασίας έρχεται στις 27 Νοεμβρίου στην Περαία, με δωρεάν συμμετοχή για νέους και νέες 18-30 ετών. To InfinityGreece, με τη συνδιοργάνωση του Δήμου Θερμαϊκού και του Δημοτικού Συμβουλίου Νέων Θερμαϊκού, παρουσιάζει το Zero-Waste Entrepreneurship Hackathon (ZWE Hackathon), μια ολοήμερη εκπαιδευτική και συμμετοχική δράση που συνδέει τη νεανική επιχειρηματικότητα […]&lt;/p&gt;</description>
+<title>[19 Jun] HXG Expo 2027</title>
+<link>https://www.eventbrite.co.uk/e/hxg-expo-2027-tickets-1976718613585</link>
+<guid isPermaLink="false">url:https://eventbrite.co.uk/e/hxg-expo-2027-tickets-1976718613585</guid>
+<pubDate>Thu, 08 Oct 2026 10:58:00 +0000</pubDate>
+<category>Eventbrite</category>
+<source url="https://www.eventbrite.com/d/greece/business--events/">Eventbrite — Greece business (tech-filtered)</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 June 2027, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mediterranean Exhibition Centre, Lavriou 301, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece business (tech-filtered) · Eventbrite&lt;/p&gt;&lt;p&gt;HXG Expo 2027 is the ultimate in-person hangout for tech lovers and innovators to connect and explore new ideas!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[20 May] The Principal Dev – Masterclass for Tech Leads</title>
