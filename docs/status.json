@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-15T12:02:50.471395+00:00",
-  "items": 47,
+  "built": "2026-12-16T05:59:00.601733+00:00",
+  "items": 41,
   "sources": [
     {
       "name": "Meetup — Athens tech",
@@ -10,27 +10,27 @@
     },
     {
       "name": "Meetup — Thessaloniki tech",
-      "fetched": 11,
-      "kept": 11,
+      "fetched": 12,
+      "kept": 12,
       "error": ""
     },
     {
       "name": "Eventbrite — Greece science & tech",
-      "fetched": 3,
-      "kept": 3,
-      "error": ""
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece/science-and-tech--events/"
     },
     {
       "name": "Eventbrite — Greece business (tech-filtered)",
-      "fetched": 7,
-      "kept": 4,
-      "error": ""
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece/business--events/"
     },
     {
       "name": "Eventbrite — Athens startups",
-      "fetched": 19,
-      "kept": 6,
-      "error": ""
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece--athens/startup/"
     },
     {
       "name": "Stayhappening — Athens",
@@ -47,26 +47,26 @@
     {
       "name": "Startupper",
       "fetched": 10,
-      "kept": 2,
+      "kept": 3,
       "error": ""
     },
     {
       "name": "ICT Plus",
       "fetched": 21,
-      "kept": 2,
+      "kept": 4,
       "error": ""
     },
     {
       "name": "Techgear",
       "fetched": 50,
-      "kept": 3,
+      "kept": 2,
       "error": ""
     },
     {
       "name": "Startup.gr",
-      "fetched": 0,
-      "kept": 0,
-      "error": "ValueError: not a valid feed (<unknown>:94:2: mismatched tag)"
+      "fetched": 6,
+      "kept": 1,
+      "error": ""
     },
     {
       "name": "EMEA.gr",
@@ -88,14 +88,14 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 145,
-      "kept": 2,
+      "fetched": 198,
+      "kept": 3,
       "error": ""
     },
     {
       "name": "Business Daily",
       "fetched": 40,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
@@ -107,14 +107,14 @@
     {
       "name": "Techmaniacs",
       "fetched": 12,
-      "kept": 1,
+      "kept": 2,
       "error": ""
     },
     {
       "name": "Netweek",
-      "fetched": 0,
-      "kept": 0,
-      "error": "ValueError: not a valid feed (<unknown>:94:2: mismatched tag)"
+      "fetched": 10,
+      "kept": 1,
+      "error": ""
     },
     {
       "name": "EU-Startups",
@@ -124,9 +124,9 @@
     },
     {
       "name": "Tech.eu",
-      "fetched": 20,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/feed/"
     },
     {
       "name": "Silicon Canals",
