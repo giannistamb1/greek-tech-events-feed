@@ -6,25 +6,16 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:59:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 17:20:47 +0000</lastBuildDate>
 <ttl>180</ttl>
-<item>
-<title>[28 Dec] Launch Your Business Site with AI: Live, No Code, One Hour [ONLINE]</title>
-<link>https://www.meetup.com/the-ai-business-society/events/317707395/</link>
-<guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317707395</guid>
-<pubDate>Wed, 16 Dec 2026 05:59:00 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 28 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…&lt;/p&gt;</description>
-</item>
 <item>
 <title>[17 Dec] Power BI Development in the Agentic Era</title>
 <link>https://www.meetup.com/microsoft-power-bi-uk/events/317628672/</link>
 <guid isPermaLink="false">url:https://meetup.com/microsoft-power-bi-uk/events/317628672</guid>
 <pubDate>Mon, 14 Dec 2026 14:21:20 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join our Microsoft Fabric - UK User Group for our latest webinar. This session we are excited to announce our host Microsoft MVP Leon Gordon and co-host Microsoft MVP Pragati Jain will be introducing Microsoft Principal GPM at Power BI Sujata Narayana. Join the Microsoft Fabric UK - User Group on - Microsoft Community - https://community.powerbi.com/t5/Power-BI-UK-User-Group/gh-p/pbi_UK_usergroup LinkedIn - https://www.linkedin.com/groups/8909321/ MeetUp - https://www.meetup.com/microsoft-power-bi-uk/ **Session Abstract -** Power BI development has entered a new phase that is shaped by agentic experiences. Join the product team to see how these capabilities are changing the way data solution…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Join our Microsoft Fabric - UK User Group for our latest webinar. This session we are excited to announce our host Microsoft MVP Leon Gordon and co-host Microsoft MVP Pragati Jain will be introducing Microsoft Principal GPM at Power BI Sujata Narayana. Join the Microsoft Fabric UK - User Group on - Microsoft Community - https://community.powerbi.com/t5/Power-BI-UK-User-Group/gh-p/pbi_UK_usergroup LinkedIn - https://www.linkedin.com/groups/8909321/ MeetUp - https://www.meetup.com/microsoft-power-bi-uk/ **Session Abstract -** Power BI development has entered a new phase that is shaped by agentic experiences. Join the product team to see how these capabilities are changing the way data solution…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[19 Dec] Saturday Social at Mint Bar – International Mingle event</title>
@@ -52,15 +43,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 17 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Docker Athens returns for its first meetup of the season! Join us on **Thursday, December 17, at 19:00** for an evening of breaking out (and locking down) AI agents. We will gather at **[Impact Hub Athens, Karaiskaki 28, 105 54, Athens](https://maps.app.goo.gl/C1Qxtk7pgD9v4wCw6).** **Agent sandboxes, harness integration and the Lambda agent** How does one sandbox an agent these days? We'll cover: * Normal vs external sandboxes * How sandboxes plug into agent harnesses, and more * What this looks like in practice, with Lambda Agent, LOGIC's own agent *Presentation by [Antonis Kalipetis](https://www.linkedin.com/in/akalipetis/)* **Beyond isolation: Inside Brig’s open-source agent sandbox** * R…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[16 Dec] Learning C++: Getting the Job vs. Doing the Job</title>
-<link>https://www.meetup.com/meeting-cpp-online/events/317556589/</link>
-<guid isPermaLink="false">url:https://meetup.com/meeting-cpp-online/events/317556589</guid>
-<pubDate>Sat, 12 Dec 2026 14:52:57 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 16 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Learning C++ and preparing for a C++ interview are not necessarily the same thing. You can spend months studying language features and solving interview questions, but does that prepare you to build and maintain real applications? And how does AI change the skills developers need to learn? Join us for a live discussion where we'll explore: * **Interview preparation vs. real-world experience:** Should you focus on interview questions or building actual projects? * **The value of technical interviews:** Are C++ interviews testing the skills developers really need at work? * **Learning C++ in the age of AI:** How should AI change the way we learn programming and prepare for interviews? **Meet t…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[19 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1</title>
@@ -126,15 +108,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 13:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core Architecture/Functionality works, how its Architecture is so reliable, flexible,etc.This event is a must-attend for anyone seeking to advance their expertise in the field. Let's delve into the intricacies of AI ,RAG, Vector DB, Micro Services ,Load Balancers etc together and pave the way for a successful career in software development and Architect Join Software Architecture WhatsApp group if your from Software Industry …&lt;/p&gt;</description>
 </item>
 <item>
-<title>[16 Dec] Angular Athens 32nd Meetup</title>
-<link>https://www.meetup.com/angular-athens/events/317727770/</link>
-<guid isPermaLink="false">url:https://meetup.com/angular-athens/events/317727770</guid>
-<pubDate>Mon, 07 Dec 2026 13:40:37 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 16 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Impact Hub Athens, Karaiskaki 28 10554, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;**Join us for the 32nd edition of the Angular Athens Meetup!** **Mark your calendars for a special Xmas evening—and our final meetup of the year! This time, one of our very own active community members is taking the stage for a very interesting session!** **📅 Date:** Wednesday, December 16, 2026 **🕖 Time:** 7:00 PM - 9:00 PM EEST **📍 Venue:** Impact Hub Athens, Karaiskaki 28, 10554 Athens **🎤 Theoklitos Bampouris** Subject: Small Models, Big Decisions: AI Judgment for Coding Agents and Angular Apps We would like to thank our generous sponsors who support us: **Gold Sponsors:** Code.Hub **Silver Sponsors:** Keyes **Programme** 19:00 - Starting meetup - Grab your wine and take a sit 19:30 - Sm…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[18 Dec] Open Coffee Athens #131</title>
 <link>https://www.meetup.com/open-coffee-athens/events/317700093/</link>
 <guid isPermaLink="false">url:https://meetup.com/open-coffee-athens/events/317700093</guid>
@@ -142,15 +115,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Benaki Museum - Pireos, Pireos 138, Athina 118 54, Greece, Athina, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Παρασκευή 18 Δεκεμβρίου, από τις 6 το απόγευμα ως αργά, σας περιμένουμε στο Μουσείο Μπενάκη της οδού Πειραιώς για καφέ και πολύ startup networking με εορταστική διάθεση! Επί σκηνής θα βρεθούν: – Ο **[Γιώργος Δημοσθένους](https://www.linkedin.com/in/georgedemosthenous/)**, ιδρυτής &amp;amp; CEO, Θα παρουσιάσει την **[Voda AI](https://voda.ai/)**. Η εταιρεία, με συνολική χρηματοδότηση $26 εκ. και 70 εργαζομένους, οι μισοί εκ των οποίων στην Ελλάδα και την Κύπρο, εξασφαλίζει την καλή λειτουργία δικτύων ύδρευσης σε 31 πολιτείες και 8 χώρες με την χρήση ΑΙ. – Η **[Ειρήνη Σλόσερ](https://www.linkedin.com/in/eirini-schlosser-60469916/)**, ιδρυτής &amp;amp; CEO, θα παρουσιάσει την **[Dyania Health](https://dyaniahe…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[18 Dec] AI Reliability On-Call Handoffs + Sovereign Open-Weight AI in Europe</title>
-<link>https://www.meetup.com/the-devops-world-meetup-group/events/317409557/</link>
-<guid isPermaLink="false">url:https://meetup.com/the-devops-world-meetup-group/events/317409557</guid>
-<pubDate>Fri, 04 Dec 2026 04:27:22 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 19:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;* 18:30 - 18:35 – Welcome, Community updates and Intro * 18:35 - 19:10 – Topic 1 **Speaker**: Max Karambelas and George Trammell **Topic Title:** Can Your AI Assistant Pass the On-Call Handoff? The runbook says “roll out to everyone.” Last week's postmortem says “start at 5%.” Which one will your AI follow? **Details**: Your AI assistant can read the payments runbook. It can't know what you learned on call last Friday until you tell it. The runbook says to roll out to everyone. You know to start with 5% of traffic and watch the payment error rate before going further. Re-prompting fixes the plan in front of you. The engineer on the next shift still has to know what to type. In this live demo…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[18 Dec] Kubernetes Athens vol29</title>
@@ -167,8 +131,8 @@
 <guid isPermaLink="false">url:https://meetup.com/wpninjasfi/events/317193524</guid>
 <pubDate>Fri, 27 Nov 2026 12:36:08 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 09:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Moikka ninjaseni! Tässä joulukuun tapahtuman agenda. **Both technical talks are in English. You don’t need to speak Finnish to follow them.** **🕘 Ohjelma** * 9.00–9.10 Tervetuloa ja ajankohtaiset WPNinjasFI-asiat * 9.10–10.00 Windows Resiliency: Is Your WinRE Healthy?, Martin Himken * 10.00–10.10 Lyhyt tauko * 10.10–11.00 Windows Application allow listing – Notes from the field, Kim Oppalfens and Tom Degreef * 11.00–11.15 Kysy ninjoilta – yhteistä keskustelua ja kysymyksiä **Windows Resiliency: Is Your WinRE Healthy?** Is your recovery environment ready when Windows won't boot? The Windows Recovery Environment (WinRE) is easy to overlook until you need it. In this 50-minute session, you will…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 18 December 2026, 09:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Moikka ninjaseni! Tässä joulukuun tapahtuman agenda. **Both technical talks are in English. You don’t need to speak Finnish to follow them.** **🕘 Ohjelma** * 9.00–9.10 Tervetuloa ja ajankohtaiset WPNinjasFI-asiat * 9.10–10.00 Windows Resiliency: Is Your WinRE Healthy?, Martin Himken * 10.00–10.10 Lyhyt tauko * 10.10–11.00 Windows Application allow listing – Notes from the field, Kim Oppalfens and Tom Degreef * 11.00–11.15 Kysy ninjoilta – yhteistä keskustelua ja kysymyksiä **Windows Resiliency: Is Your WinRE Healthy?** Is your recovery environment ready when Windows won't boot? The Windows Recovery Environment (WinRE) is easy to overlook until you need it. In this 50-minute session, you will…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[29 Dec] First event: Humanoids</title>
