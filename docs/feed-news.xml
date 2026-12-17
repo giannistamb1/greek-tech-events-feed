@@ -6,16 +6,79 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:18:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:46:20 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
-<title>«GenAI Empowered Educators»: Για 3η συνεχή χρονιά επιμορφώνει εκπαιδευτικούς στη χρήση GenAI</title>
-<link>https://businessvoice.gr/koinonia/1006524/genai-empowered-educators-gia-3i-synechi-chronia-epimorfonei-ekpaideftikous-sti-chrisi-genai/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/koinonia/1006524/genai-empowered-educators-gia-3i-synechi-chronia-epimorfonei-ekpaideftikous-sti-chrisi-genai</guid>
-<pubDate>Thu, 17 Dec 2026 13:07:07 +0000</pubDate>
+<title>Μόλις 4 ελληνικές στις 900 επιχειρήσεις που έχει χρηματοδοτήσει το EIC</title>
+<link>https://startupper.gr/news/291186/molis-4-ellinikes-stis-900-epicheiriseis-pou-echei-chrimatodotisei-to-eic/</link>
+<guid isPermaLink="false">url:https://startupper.gr/news/291186/molis-4-ellinikes-stis-900-epicheiriseis-pou-echei-chrimatodotisei-to-eic</guid>
+<pubDate>Thu, 17 Dec 2026 18:47:50 +0000</pubDate>
+<category>Startups</category>
+<source url="https://startupper.gr/">Startupper</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Μόλις 4 από τις 900 επιχειρήσεις που έχει χρηματοδοτήσει συνολικά το European Innovation Council (EIC) είναι ελληνικές, σύμφωνα με τον Michiel Scheffer, πρόεδρο του διοικητικού συμβουλίου του EIC, στην κεντρική ομιλία του στο 6ο Emerging Tech Forum της HETiA στην Αθήνα. Το EIC είναι ο ευρωπαϊκός μηχανισμός που χρηματοδοτεί επιχειρήσεις βαθιάς τεχνολογίας από την έρευνα […] The post Μόλις 4 ελληνικές στις 900 επιχειρήσεις που έχει χρηματοδοτήσει το EIC appeared first on STARTUPPER .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ευρωαγορές: Ανοδική αντίδραση μετά τις αποφάσεις ΕΚΤ και BoE</title>
+<link>https://www.insider.gr/agores/437307/eyroagores-anodiki-antidrasi-meta-tis-apofaseis-ekt-kai-boe</link>
+<guid isPermaLink="false">url:https://insider.gr/agores/437307/eyroagores-anodiki-antidrasi-meta-tis-apofaseis-ekt-kai-boe</guid>
+<pubDate>Thu, 17 Dec 2026 17:18:47 +0000</pubDate>
 <category>Business &amp; tech media</category>
-<source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Οι αιτήσεις συμμετοχής θα ανοίξουν στις 22 Δεκεμβρίου 2026, στις 16:00 και θα υποβάλλονται μέσω σχετικής φόρμας&lt;/p&gt;</description>
+<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με κέρδη ολοκλήρωσαν τη συνεδρίαση οι ευρωαγορές, καθώς οι επενδυτές στάθμισαν τις κινήσεις και τα μ...&lt;/p&gt;</description>
+</item>
+<item>
+<title>Παραγωγικότητα: Η Ελλάδα ανεβάζει ταχύτητα, αλλά παραμένει στο 54,5% του ευρωπαϊκού μέσου όρου</title>
+<link>https://www.fortunegreece.com/article/paragogikotita-i-ellada-anevazei-taxitita-alla-paramenei-sto-545-tou-evropaikou-mesou-orou/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/paragogikotita-i-ellada-anevazei-taxitita-alla-paramenei-sto-545-tou-evropaikou-mesou-orou</guid>
+<pubDate>Thu, 17 Dec 2026 17:17:10 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Αύξηση 2,7% το 2025 καταγράφει η έκθεση του ΚΕΠΕ – Το επενδυτικό χάσμα, η τεχνητή νοημοσύνη και οι προϋποθέσεις για τη σύγκλιση με την Ευρώπη.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Το ψευδώνυμο δεν αρκεί: Πώς η AI κάνει πιο εύκολη την ταυτοποίησή μας στο Διαδίκτυο</title>
+<link>https://www.fortunegreece.com/article/to-psevdonimo-den-arkei-pos-i-ai-kanei-pio-efkoli-tin-taftopoiisi-mas-sto-diadiktio/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/to-psevdonimo-den-arkei-pos-i-ai-kanei-pio-efkoli-tin-taftopoiisi-mas-sto-diadiktio</guid>
+<pubDate>Thu, 17 Dec 2026 17:00:03 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ένα παλιό σχόλιο σε φόρουμ και μια φωτογραφία που ανέβασε κάποιος άλλος μπορεί να μοιάζουν ασύνδετα, όμως η AI κάνει ευκολότερη τη σύνδεση τέτοιων ψηφιακών ιχνών με την πραγματική μας ταυτότητα, με συνέπειες για την ιδιωτικότητα, την ελευθερία της έκφρασης και την ψηφιακή διαφήμιση.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ημιαγωγοί: Εθνικό Συμβούλιο το επόμενο τρίμηνο και νέο καθεστώς 150 εκατ. ευρώ για τεχνολογίες και τεχνητή νοημοσύνη</title>
+<link>https://startupper.gr/news/291129/imiagogoi-ethniko-symvoulio-to-epomeno-trimino-kai-neo-kathestos-150-ekat-evro-gia-technologies-kai-techniti-noimosyni/</link>
+<guid isPermaLink="false">url:https://startupper.gr/news/291129/imiagogoi-ethniko-symvoulio-to-epomeno-trimino-kai-neo-kathestos-150-ekat-evro-gia-technologies-kai-techniti-noimosyni</guid>
+<pubDate>Thu, 17 Dec 2026 15:08:25 +0000</pubDate>
+<category>Startups</category>
+<source url="https://startupper.gr/">Startupper</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Νέο αναπτυξιακό καθεστώς ύψους 150 εκατ. ευρώ για τις σύγχρονες τεχνολογίες, με έμφαση στην τεχνητή νοημοσύνη και στις μικρομεσαίες επιχειρήσεις, προανήγγειλε ο υπουργός Ανάπτυξης Τάκης Θεοδωρικάκος στο 6ο Emerging Tech Forum της Ένωσης Ελληνικών Εταιρειών Αναδυόμενων Τεχνολογιών, HETiA, την Πέμπτη 17 Δεκεμβρίου στην Αθήνα. Παρουσιάζοντας τα επόμενα βήματα της Εθνικής Στρατηγικής για τους Ημιαγωγούς και […] The post Ημιαγωγοί: Εθνικό Συμβούλιο το επόμενο τρίμηνο και νέο καθεστώς 150 εκατ. ευρώ για τεχνολογίες και τεχνητή νοημοσύνη appeared first on STARTUPPER .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Plaisiobots: The Race 4.0 – Η ελληνική ρομποτική ταξίδεψε στον κόσμο και διακρίθηκε σε τρεις διεθνείς διοργανώσεις</title>
+<link>https://www.ictplus.gr/plaisiobots-the-race-4-0-i-elliniki-robotiki-taxidepse-ston-kosmo-kai-diakrithike-se-treis-diethneis-diorganoseis/</link>
+<guid isPermaLink="false">url:https://ictplus.gr/plaisiobots-the-race-4-0-i-elliniki-robotiki-taxidepse-ston-kosmo-kai-diakrithike-se-treis-diethneis-diorganoseis</guid>
+<pubDate>Thu, 17 Dec 2026 14:42:59 +0000</pubDate>
+<category>Enterprise IT</category>
+<source url="https://www.ictplus.gr/">ICT Plus</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Με την υποστήριξη του Πλαισίου, τέσσερις ελληνικές ομάδες παρουσίασαν τις καινοτόμες τεχνολογικές λύσεις τους σε Νότια Κορέα, Ρουμανία και Πολωνία, αποσπώντας σημαντικές διεθνείς διακρίσεις, με πολύτιμους συνοδοιπόρους τη Samsung, την HP και την Canon. Το άρθρο Plaisiobots: The Race 4.0 – Η ελληνική ρομποτική ταξίδεψε στον κόσμο και διακρίθηκε σε τρεις διεθνείς διοργανώσεις εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Νέα έρευνα της AWS: Ραγδαία αύξηση των κυβερνοεπιθέσεων που στοχεύουν συστήματα τεχνητής νοημοσύνης</title>
+<link>https://www.ictplus.gr/nea-erevna-tis-aws-ragdaia-afxisi-ton-kyvernoepitheseon-pou-stochevoun-systimata-technitis-noimosynis/</link>
+<guid isPermaLink="false">url:https://ictplus.gr/nea-erevna-tis-aws-ragdaia-afxisi-ton-kyvernoepitheseon-pou-stochevoun-systimata-technitis-noimosynis</guid>
+<pubDate>Thu, 17 Dec 2026 14:09:06 +0000</pubDate>
+<category>Enterprise IT</category>
+<source url="https://www.ictplus.gr/">ICT Plus</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Σύμφωνα με νέα έρευνα της Amazon Web Services (AWS), τα ευρήματα της οποίας παρουσιάστηκαν στο πλαίσιο του AWS re:Invent 2026, οι απόπειρες εκμετάλλευσης γνωστών κενών ασφαλείας σε συστήματα τεχνητής νοημοσύνης αυξήθηκαν κατά 800% μεταξύ του πρώτου και του τρίτου τριμήνου του 2026. Κατά την ίδια περίοδο, η αντίστοιχη αύξηση στις υπόλοιπες τεχνολογίες που παρακολουθεί η […] Το άρθρο Νέα έρευνα της AWS: Ραγδαία αύξηση των κυβερνοεπιθέσεων που στοχεύουν συστήματα τεχνητής νοημοσύνης εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
+</item>
+<item>
+<title>StopKapnisma: Δωρεάν εφαρμογή από την ΕΑΕ με ελληνόφωνη AI βοηθό για διακοπή καπνίσματος</title>
+<link>https://techmaniacs.gr/stopkapnisma-dorean-efarmogi-eae-diakopi-kapnismatos/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/stopkapnisma-dorean-efarmogi-eae-diakopi-kapnismatos</guid>
+<pubDate>Thu, 17 Dec 2026 13:56:01 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Ελληνική Αντικαρκινική Εταιρεία (ΕΑΕ) παρουσίασε το StopKapnisma, μια νέα δωρεάν εφαρμογή για όσους προσπαθούν να κόψουν το κάπνισμα ή το άτμισμα. Βασίζεται στη Stopi, μια ψηφιακή βοηθό τεχνητής νοημοσύνης που μιλά ελληνικά, τόσο γραπτά όσο και με φωνή, για να σε στηρίζει σε όλη τη διαδικασία. Η εφαρμογή απευθύνεται σε κάθε καπνιστή ή ατμιστή, […] The post StopKapnisma: Δωρεάν εφαρμογή από την ΕΑΕ με ελληνόφωνη AI βοηθό για διακοπή καπνίσματος appeared first on Techmaniacs .&lt;/p&gt;</description>
 </item>
 <item>
 <title>Το «στοίχημα» του 1 δισ. ευρώ στο ελληνικό Διάστημα και ο νέος διαγωνισμός 50 εκατ. ευρώ στο HELLAS SPACE 2.0</title>
@@ -36,15 +99,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ο Όμιλος παρουσίασε στην πράξη τις προηγμένες αμυντικές τεχνολογίες του, αναδεικνύοντας τις δυνατότητες της ελληνικής αμυντικής βιομηχανίας.&lt;/p&gt;</description>
 </item>
 <item>
-<title>Δήμος Αθηναίων: Ψηφιακή αναβάθμιση της σχολικής διοίκησης με το D-Management της ΕΠΑΦΟΣ</title>
-<link>https://www.ictplus.gr/dimos-athinaion-psifiaki-anavathmisi-tis-scholikis-dioikisis-me-to-d-management-tis-epafos/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/dimos-athinaion-psifiaki-anavathmisi-tis-scholikis-dioikisis-me-to-d-management-tis-epafos</guid>
-<pubDate>Thu, 17 Dec 2026 10:50:27 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Ολοκληρώθηκε η εγκατάσταση του πληροφοριακού συστήματος και η διασύνδεσή του με τα λογιστικά προγράμματα του Δήμου, σε μια περίοδο αυξημένων διοικητικών και οικονομικών απαιτήσεων για τις σχολικές μονάδες. Το άρθρο Δήμος Αθηναίων: Ψηφιακή αναβάθμιση της σχολικής διοίκησης με το D-Management της ΕΠΑΦΟΣ εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
 <title>Πώς η Τεχνητή Νοημοσύνη αλλάζει τους κανόνες ασφαλείας για τα WordPress websites</title>
 <link>https://startupper.gr/news/291068/pos-i-techniti-noimosyni-allazei-tous-kanones-asfaleias-gia-ta-wordpress-websites/</link>
 <guid isPermaLink="false">url:https://startupper.gr/news/291068/pos-i-techniti-noimosyni-allazei-tous-kanones-asfaleias-gia-ta-wordpress-websites</guid>
@@ -54,15 +108,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Επικαλούμενος τα ευρήματα της έκθεσης ENISA Threat Landscape 2026 για την αξιοποίηση του AI από κακόβουλες ομάδες, ο ιδρυτής και CEO της εταιρείας, Γιάννης Οικονόμου, ανέλυσε στην ομιλία του «Anatomy of a WordPress Server Takeover» πώς μια παραβίαση στο WordPress μπορεί να οδηγήσει σε πλήρη κατάληψη του server The post Πώς η Τεχνητή Νοημοσύνη αλλάζει τους κανόνες ασφαλείας για τα WordPress websites appeared first on STARTUPPER .&lt;/p&gt;</description>
 </item>
 <item>
-<title>Salesforce: Η AI επηρέασε αγορές 77,5 δισ. δολαρίων στη Cyber Week 2026</title>
-<link>https://www.ictplus.gr/salesforce-i-ai-epirease-agores-775-dis-dolarion-sti-cyber-week-2026/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/salesforce-i-ai-epirease-agores-775-dis-dolarion-sti-cyber-week-2026</guid>
-<pubDate>Thu, 17 Dec 2026 10:24:18 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Σε επίπεδα-ρεκόρ οι παγκόσμιες online πωλήσεις, με 352,4 δισ. δολάρια – Οι επιχειρήσεις που αξιοποίησαν AI shopping agents εμφάνισαν 69% ταχύτερη αύξηση πωλήσεων Το άρθρο Salesforce: Η AI επηρέασε αγορές 77,5 δισ. δολαρίων στη Cyber Week 2026 εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
 <title>Salesforce: Η Τεχνητή Νοημοσύνη «οδήγησε» online αγορές 77,5 δισ. δολαρίων στη Cyber Week 2026</title>
 <link>https://startupper.gr/news/291064/salesforce-i-techniti-noimosyni-odigise-online-agores-775-dis-dolarion-sti-cyber-week-2026/</link>
 <guid isPermaLink="false">url:https://startupper.gr/news/291064/salesforce-i-techniti-noimosyni-odigise-online-agores-775-dis-dolarion-sti-cyber-week-2026</guid>
@@ -70,24 +115,6 @@
 <category>Startups</category>
 <source url="https://startupper.gr/">Startupper</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Καθοριστικός μοχλός ανάπτυξης του παγκόσμιου ηλεκτρονικού εμπορίου αναδεικνύεται η Τεχνητή Νοημοσύνη (AI), σύμφωνα με επίσημα στοιχεία της Salesforce The post Salesforce: Η Τεχνητή Νοημοσύνη «οδήγησε» online αγορές 77,5 δισ. δολαρίων στη Cyber Week 2026 appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Gemini Live 1 και Gemini Live Duplex 1: Ήρθαν και βλέπουν, ακούν και μιλάνε ταυτόχρονα</title>
-<link>https://techmaniacs.gr/i-google-molis-efere-tin-epanastasi-ston-tropo-poy-milame-me-tin-ai/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/i-google-molis-efere-tin-epanastasi-ston-tropo-poy-milame-me-tin-ai</guid>
-<pubDate>Thu, 17 Dec 2026 09:51:55 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η ανακοίνωση του Gemini Live Duplex 1 δείχνει ίσως με τον πιο χαρακτηριστικό τρόπο πώς θα μοιάζουν οι φωνητικές συνομιλίες με την τεχνητή νοημοσύνη το επόμενο διάστημα. Πρόκειται για το πρώτο full-duplex μοντέλο της Google, το οποίο βλέπει, ακούει και μιλά ταυτόχρονα, χωρίς να περιμένει να ολοκληρώσει τη φράση του ο χρήστης για να απαντήσει. […] The post Gemini Live 1 και Gemini Live Duplex 1: Ήρθαν και βλέπουν, ακούν και μιλάνε ταυτόχρονα appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Data Centers Δομοκού: Ναι, με προϋποθέσεις</title>
-<link>https://www.ictplus.gr/data-centers-domokou-nai-me-proypotheseis/</link>
-<guid isPermaLink="false">url:https://ictplus.gr/data-centers-domokou-nai-me-proypotheseis</guid>
-<pubDate>Thu, 17 Dec 2026 09:37:49 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.ictplus.gr/">ICT Plus</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Data Centers Δομοκού: Ναι, με προϋποθέσεις Ο δήμαρχος Δομοκού, Χαράλαμπος Λιόλιος, εμφανίζεται θετικός στην προοπτική δημιουργίας Data Centers στην περιοχή, θέτοντας ωστόσο συγκεκριμένες προϋποθέσεις για την υλοποίηση του σχεδιασμού. Σε συνέντευξή του στην εκπομπή «Ράδιο Φόρουμ» του Star FM, τόνισε ότι δεν είναι αρνητικός απέναντι σε μια τέτοια επένδυση, αρκεί να διασφαλιστούν οι βασικοί φυσικοί […] Το άρθρο Data Centers Δομοκού: Ναι, με προϋποθέσεις εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
 </item>
 <item>
 <title>Ανατολική Μακεδονία και Θράκη: 5 εκατ. ευρώ για έρευνα και καινοτομία ΜμΕ, αιτήσεις έως 2 Μαρτίου</title>
@@ -124,33 +151,6 @@
 <category>Tech media</category>
 <source url="https://techblog.gr/feed/">Techblog</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Η Google παρουσίασε τα Gemini Live 1 και Gemini Live Duplex 1. Το Duplex 1 βλέπει, ακούει και μιλάει ταυτόχρονα· το Live 1 ήρθε στην εφαρμογή Gemini. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Gemini Live Duplex 1: Tο AI που βλέπει, ακούει και μιλάει ταυτόχρονα )&lt;/p&gt;</description>
-</item>
-<item>
-<title>Η απάντηση της Sony στο DLSS Ray Reconstruction; Δύο πατέντες δείχνουν τα γραφικά του PlayStation 6</title>
-<link>https://techmaniacs.gr/playstation-6-patentes-sony-ai-grafika-ray-tracing/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/playstation-6-patentes-sony-ai-grafika-ray-tracing</guid>
-<pubDate>Wed, 16 Dec 2026 18:57:43 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Sony φαίνεται να ποντάρει όλο και περισσότερο στην τεχνητή νοημοσύνη για τα γραφικά των επόμενων κονσολών της. Δύο νέες αιτήσεις διπλώματος ευρεσιτεχνίας της Sony Interactive Entertainment, που δημοσιεύτηκαν στις 10 Δεκεμβρίου 2026, περιγράφουν τεχνικές που στοχεύουν σε πολύ καλύτερο φωτισμό και καθαρότερη εικόνα, χωρίς να γονατίζει η κάρτα γραφικών. Η πρώτη αίτηση βάζει ένα […] The post Η απάντηση της Sony στο DLSS Ray Reconstruction; Δύο πατέντες δείχνουν τα γραφικά του PlayStation 6 appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Οι τηλεοράσεις της LG πιάστηκαν να προσαρμόζονται στα τεστ του RTINGS: Τι έδειξε ο κώδικας για Samsung, TCL και Hisense</title>
-<link>https://techmaniacs.gr/tileoraseis-lg-rtings-test-firmware-judder/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/tileoraseis-lg-rtings-test-firmware-judder</guid>
-<pubDate>Wed, 16 Dec 2026 18:05:15 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Μια υπόθεση που χτυπά κατευθείαν στον τρόπο με τον οποίο αξιολογούνται οι τηλεοράσεις έφερε στο φως το RTINGS, ένα από τα πιο γνωστά ανεξάρτητα sites δοκιμών. Η ομάδα του διαπίστωσε ότι συγκεκριμένες τηλεοράσεις της LG εντοπίζουν τα μοτίβα των εργαστηριακών μετρήσεων και αλλάζουν συμπεριφορά, ώστε να βγάζουν καλύτερα σκορ. Το πιο χαρακτηριστικό παράδειγμα είναι η […] The post Οι τηλεοράσεις της LG πιάστηκαν να προσαρμόζονται στα τεστ του RTINGS: Τι έδειξε ο κώδικας για Samsung, TCL και Hisense appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>TrophyΤροφή 2026: Μεγάλη νικήτρια η ομάδα Agrosolutions από το Πανεπιστήμιο Δυτικής Μακεδονίας</title>
-<link>https://startupper.gr/news/290984/trophytrofi-2026-megali-nikitria-i-omada-agrosolutions-apo-to-panepistimio-dytikis-makedonias/</link>
-<guid isPermaLink="false">url:https://startupper.gr/news/290984/trophytrofi-2026-megali-nikitria-i-omada-agrosolutions-apo-to-panepistimio-dytikis-makedonias</guid>
-<pubDate>Wed, 16 Dec 2026 16:04:03 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Με πλήθος συμμετοχών, ομιλίες για το μέλλον του AgriTech και τη βράβευση της ομάδας Agrosolutions (από το Τμήμα Γεωπονίας του Πανεπιστημίου Δυτικής Μακεδονίας στη Φλώρινα για την ιδέα φυσικής φυτοπροστασίας Bio-Kits) ολοκληρώθηκε στη Θεσσαλονίκη, στα γραφεία της Deloitte, η τελική εκδήλωση TrophyΤροφή 2026 του οργανισμού Νέα Γεωργία Νέα Γενιά The post TrophyΤροφή 2026: Μεγάλη νικήτρια η ομάδα Agrosolutions από το Πανεπιστήμιο Δυτικής Μακεδονίας appeared first on STARTUPPER .&lt;/p&gt;</description>
 </item>
 <item>
 <title>Apple: Έως 31 δολάρια την ώρα για όσους χαρτογραφούν τον κόσμο με τα πόδια – Πώς λειτουργεί το πρόγραμμα</title>
@@ -250,24 +250,6 @@
 <category>Tech media</category>
 <source url="https://www.techgear.gr/">Techgear</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Αποσφραγισμένα έγγραφα αποκαλύπτουν το Project Vellum της Meta για αγορά και σάρωση έως 20 εκατ. βιβλίων προς εκπαίδευση AI, υπό το καθεστώς του fair use.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Google Gemini: Νέος δωρεάν AI agent με συνεχή συνομιλία και αναβάθμιση του Gemini 4 Live</title>
-<link>https://www.techgear.gr/google-gemini-neos-dorean-ai-agent-me-synechi-synomilia-kai-anavathmisi-toy-gemini-4-live-51735</link>
-<guid isPermaLink="false">url:https://techgear.gr/google-gemini-neos-dorean-ai-agent-me-synechi-synomilia-kai-anavathmisi-toy-gemini-4-live-51735</guid>
-<pubDate>Mon, 14 Dec 2026 19:46:00 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://www.techgear.gr/">Techgear</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Google λανσάρει δωρεάν τον νέο Gemini agent με συνεχή συνομιλία και το Gemini 4 Live για εργασίες στο παρασκήνιο. Αναλυτικά οι λειτουργίες και η διάθεση.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Zero-Waste Entrepreneurship Hackathon: Οι νέοι δημιουργούν βιώσιμες επιχειρηματικές ιδέες για ένα πιο κυκλικό μέλλον</title>
-<link>https://startup.gr/zero-waste-entrepreneurship-hackathon-oi-neoi-dimiourgoun-viosimes-epicheirimatikes-idees-gia-ena-pio-kykliko-mellon/</link>
-<guid isPermaLink="false">url:https://startup.gr/zero-waste-entrepreneurship-hackathon-oi-neoi-dimiourgoun-viosimes-epicheirimatikes-idees-gia-ena-pio-kykliko-mellon</guid>
-<pubDate>Mon, 02 Nov 2026 17:31:07 +0000</pubDate>
-<category>Startups</category>
-<source url="https://www.startup.gr/">Startup.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startup.gr · Startups&lt;/p&gt;&lt;p&gt;Μια ολοήμερη δράση βιώσιμης επιχειρηματικότητας, καινοτομίας και συνεργασίας έρχεται στις 27 Νοεμβρίου στην Περαία, με δωρεάν συμμετοχή για νέους και νέες 18-30 ετών. To InfinityGreece, με τη συνδιοργάνωση του Δήμου Θερμαϊκού και του Δημοτικού Συμβουλίου Νέων Θερμαϊκού, παρουσιάζει το Zero-Waste Entrepreneurship Hackathon (ZWE Hackathon), μια ολοήμερη εκπαιδευτική και συμμετοχική δράση που συνδέει τη νεανική επιχειρηματικότητα […]&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
