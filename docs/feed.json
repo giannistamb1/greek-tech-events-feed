@@ -1,7 +1,46 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-17T00:14:40.428056+00:00",
+ "built": "2026-12-17T06:07:08.042780+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/baig-academy-of-ai/events/317736347",
+   "title": "Automate Daily Tasks with Grok Bot, No Coding",
+   "link": "https://www.meetup.com/baig-academy-of-ai/events/317736347/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-17T19:00:00+02:00",
+   "location": "Online",
+   "summary": "## What you'll learn * Pick daily tasks worth handing off to Grok Bot Spot repetitive work and personal chores that fit Grok Bot instead of wasting time on busywork. * Connect your everyday apps to a cloud Grok Bot Link email, calendar, and files so your bot can work across your existing tools without coding. * Set up scheduled routines that run on their own Turn repeated tasks into cloud routines that run on a schedule even when your laptop is closed. * Add approval rules to keep control of bot actions Configure checkpoints so Grok Bot asks before sending messages or making important changes. ## Why this topic matters Most professionals spend hours each week sorting emails, updating tools, …",
+   "first_seen": "2026-12-17T06:07:08.042780+00:00"
+  },
+  {
+   "key": "url:https://naftemporiki.gr/business/2204321/logistics-ependysi-958-ekat-eyro-gia-ena-kentro-me-aytonoma-rompot-sti-fyli-to-schedio-tis-akinita-thrias",
+   "title": "Logistics: Επένδυση 95,8 εκατ. ευρώ για ένα κέντρο με αυτόνομα ρομπότ στη Φυλή – Το σχέδιο της Ακίνητα Θριάς",
+   "link": "https://www.naftemporiki.gr/business/2204321/logistics-ependysi-958-ekat-eyro-gia-ena-kentro-me-aytonoma-rompot-sti-fyli-to-schedio-tis-akinita-thrias/?utm_source=rss&utm_medium=rss&utm_campaign=logistics-ependysi-958-ekat-eyro-gia-ena-kentro-me-aytonoma-rompot-sti-fyli-to-schedio-tis-akinita-thrias",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Naftemporiki",
+   "source_url": "https://www.naftemporiki.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Νέο αυτοματοποιημένο κέντρο αποθήκευσης και διανομής εμπορευμάτων στη Φυλή, προϋπολογισμού 95,8 εκατ. ευρώ προ ΦΠΑ, σχεδιάζει να κατασκευάσει η Ακίνητα Θριάς Μονοπρόσωπη Α.Ε. Η εταιρεία έχει υποβάλει αίτηση υπαγωγής στην… Logistics: Επένδυση 95,8 εκατ. ευρώ για ένα κέντρο με αυτόνομα ρομπότ στη Φυλή – Το σχέδιο της Ακίνητα Θριάς - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+   "first_seen": "2026-12-17T04:50:43+00:00"
+  },
+  {
+   "key": "url:https://techblog.gr/software/gemini-live-duplex-1-to-ai-pou-vlepei-akouei-kai-milaei-taftochrona",
+   "title": "Gemini Live Duplex 1: Tο AI που βλέπει, ακούει και μιλάει ταυτόχρονα",
+   "link": "https://techblog.gr/software/gemini-live-duplex-1-to-ai-pou-vlepei-akouei-kai-milaei-taftochrona/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techblog",
+   "source_url": "https://techblog.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η Google παρουσίασε τα Gemini Live 1 και Gemini Live Duplex 1. Το Duplex 1 βλέπει, ακούει και μιλάει ταυτόχρονα· το Live 1 ήρθε στην εφαρμογή Gemini. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Gemini Live Duplex 1: Tο AI που βλέπει, ακούει και μιλάει ταυτόχρονα )",
+   "first_seen": "2026-12-17T04:40:14+00:00"
+  },
   {
    "key": "url:https://insider.gr/agores/437163/kerdi-sti-wall-street-me-stirixi-apo-tehnologia",
    "title": "Κέρδη στη Wall Street με στήριξη από τεχνολογία",
@@ -315,19 +354,6 @@
    "first_seen": "2026-12-16T07:27:16+00:00"
   },
   {
-   "key": "url:https://meetup.com/the-ai-business-society/events/317707395",
-   "title": "Launch Your Business Site with AI: Live, No Code, One Hour [ONLINE]",
-   "link": "https://www.meetup.com/the-ai-business-society/events/317707395/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-28T18:00:00+02:00",
-   "location": "Online",
-   "summary": "You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…",
-   "first_seen": "2026-12-16T05:59:00.601733+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/i-ai-allazei-tin-ergasia-poia-epangelmata-kindinevoun-perissotero",
    "title": "Το AI αλλάζει την εργασία: Ποια επαγγέλματα κινδυνεύουν περισσότερο",
    "link": "https://www.fortunegreece.com/article/i-ai-allazei-tin-ergasia-poia-epangelmata-kindinevoun-perissotero/",
@@ -406,19 +432,6 @@
    "first_seen": "2026-12-15T11:29:36+00:00"
   },
   {
-   "key": "url:https://techblog.gr/homecinema/tcl-stin-ces-2027-tha-parousiasei-tileorasi-sqd-mini-led-115-intson",
-   "title": "TCL στην CES 2027: Θα παρουσιάσει τηλεόραση SQD-Mini LED 115 ιντσών",
-   "link": "https://techblog.gr/homecinema/tcl-stin-ces-2027-tha-parousiasei-tileorasi-sqd-mini-led-115-intson/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techblog",
-   "source_url": "https://techblog.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η TCL θα δείξει στην CES 2027 (6-9 Ιανουαρίου) τηλεόραση SQD-Mini LED 115 ιντσών και το πρώτο, όπως λέει, monitor SQD-Mini LED στον κόσμο. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( TCL στην CES 2027: Θα παρουσιάσει τηλεόραση SQD-Mini LED 115 ιντσών )",
-   "first_seen": "2026-12-15T11:00:50+00:00"
-  },
-  {
    "key": "url:https://techgear.gr/project-vellum-to-schedio-tis-meta-gia-ti-sarosi-20-ekatommyrion-vivlion-pros-ekpaideysi-tis-ai-51748",
    "title": "Project Vellum: Το σχέδιο της Meta για τη σάρωση 20 εκατομμυρίων βιβλίων προς εκπαίδευση της AI",
    "link": "https://www.techgear.gr/project-vellum-to-schedio-tis-meta-gia-ti-sarosi-20-ekatommyrion-vivlion-pros-ekpaideysi-tis-ai-51748",
@@ -430,19 +443,6 @@
    "location": "",
    "summary": "Αποσφραγισμένα έγγραφα αποκαλύπτουν το Project Vellum της Meta για αγορά και σάρωση έως 20 εκατ. βιβλίων προς εκπαίδευση AI, υπό το καθεστώς του fair use.",
    "first_seen": "2026-12-15T09:10:00+00:00"
-  },
-  {
-   "key": "url:https://netweek.gr/aipowergreece-edih-gennatai-yperergastirio-kainotomias",
-   "title": "AIpowerGreece EDIH – Γεννάται υπερεργαστήριο καινοτομίας",
-   "link": "https://netweek.gr/aipowergreece-edih-gennatai-yperergastirio-kainotomias/",
-   "kind": "news",
-   "category": "Enterprise IT",
-   "source": "Netweek",
-   "source_url": "https://www.netweek.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "",
-   "first_seen": "2026-12-15T08:40:01+00:00"
   },
   {
    "key": "url:https://techgear.gr/google-gemini-neos-dorean-ai-agent-me-synechi-synomilia-kai-anavathmisi-toy-gemini-4-live-51735",
@@ -468,19 +468,6 @@
    "starts": "2026-12-17T20:00:00+02:00",
    "location": "Online",
    "summary": "Join our Microsoft Fabric - UK User Group for our latest webinar. This session we are excited to announce our host Microsoft MVP Leon Gordon and co-host Microsoft MVP Pragati Jain will be introducing Microsoft Principal GPM at Power BI Sujata Narayana. Join the Microsoft Fabric UK - User Group on - Microsoft Community - https://community.powerbi.com/t5/Power-BI-UK-User-Group/gh-p/pbi_UK_usergroup LinkedIn - https://www.linkedin.com/groups/8909321/ MeetUp - https://www.meetup.com/microsoft-power-bi-uk/ **Session Abstract -** Power BI development has entered a new phase that is shaped by agentic experiences. Join the product team to see how these capabilities are changing the way data solution…",
-   "first_seen": "2026-12-14T14:21:20.161465+00:00"
-  },
-  {
-   "key": "url:https://fortunegreece.com/article/mitsotakis-to-2027-einai-eklogiki-xronia-to-stoixima-ton-ependiseon-kai-tis-paragogikotitas",
-   "title": "Μητσοτάκης: «Το 2027 είναι εκλογική χρονιά» – Το στοίχημα των επενδύσεων και της παραγωγικότητας",
-   "link": "https://www.fortunegreece.com/article/mitsotakis-to-2027-einai-eklogiki-xronia-to-stoixima-ton-ependiseon-kai-tis-paragogikotitas/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Χωρίς να προσδιορίσει τον χρόνο διεξαγωγής των εκλογών, ο πρωθυπουργός παρουσίασε τις προτεραιότητες της επόμενης τετραετίας, με έμφαση στην καινοτομία, την αλλαγή του παραγωγικού μοντέλου και την αμυντική τεχνολογία.",
    "first_seen": "2026-12-14T14:21:20.161465+00:00"
   },
   {
@@ -614,6 +601,19 @@
    "first_seen": "2026-12-09T21:13:35.351622+00:00"
   },
   {
+   "key": "url:https://meetup.com/rust-berlin/events/317328457",
+   "title": "Rust Hack and Learn",
+   "link": "https://www.meetup.com/rust-berlin/events/317328457/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-17T20:00:00+02:00",
+   "location": "Online",
+   "summary": "This event is happening online! Check all instructions on our website: https://berline.rs/ \\-\\-\\- Rust is a language empowering everyone to build reliable and efficient software. Let's meet for open hacking and (co)-learning in our bi-weekly learning group! Everyone is welcome. Rusties of all skill levels meet and hack on cool Rust stuff. Please bring a computer. Bring your ideas, questions & projects and let’s meet. * What did you work on this week? * What problems did you solve this week with Rust? * Are you just learning Rust and want some topic explained? * Found an interesting crate you want to talk about? Feel free to join and drop out at any point. Everyone is invited to join us, no t…",
+   "first_seen": "2026-12-06T07:42:49.680863+00:00"
+  },
+  {
    "key": "url:https://meetup.com/open-coffee-athens/events/317700093",
    "title": "Open Coffee Athens #131",
    "link": "https://www.meetup.com/open-coffee-athens/events/317700093/",
@@ -625,19 +625,6 @@
    "location": "Benaki Museum - Pireos, Pireos 138, Athina 118 54, Greece, Athina, Athina",
    "summary": "Παρασκευή 18 Δεκεμβρίου, από τις 6 το απόγευμα ως αργά, σας περιμένουμε στο Μουσείο Μπενάκη της οδού Πειραιώς για καφέ και πολύ startup networking με εορταστική διάθεση! Επί σκηνής θα βρεθούν: – Ο **[Γιώργος Δημοσθένους](https://www.linkedin.com/in/georgedemosthenous/)**, ιδρυτής & CEO, Θα παρουσιάσει την **[Voda AI](https://voda.ai/)**. Η εταιρεία, με συνολική χρηματοδότηση $26 εκ. και 70 εργαζομένους, οι μισοί εκ των οποίων στην Ελλάδα και την Κύπρο, εξασφαλίζει την καλή λειτουργία δικτύων ύδρευσης σε 31 πολιτείες και 8 χώρες με την χρήση ΑΙ. – Η **[Ειρήνη Σλόσερ](https://www.linkedin.com/in/eirini-schlosser-60469916/)**, ιδρυτής & CEO, θα παρουσιάσει την **[Dyania Health](https://dyaniahe…",
    "first_seen": "2026-12-05T07:56:40.870744+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/the-devops-world-meetup-group/events/317409557",
-   "title": "AI Reliability On-Call Handoffs + Sovereign Open-Weight AI in Europe",
-   "link": "https://www.meetup.com/the-devops-world-meetup-group/events/317409557/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-18T19:30:00+02:00",
-   "location": "Online",
-   "summary": "* 18:30 - 18:35 – Welcome, Community updates and Intro * 18:35 - 19:10 – Topic 1 **Speaker**: Max Karambelas and George Trammell **Topic Title:** Can Your AI Assistant Pass the On-Call Handoff? The runbook says “roll out to everyone.” Last week's postmortem says “start at 5%.” Which one will your AI follow? **Details**: Your AI assistant can read the payments runbook. It can't know what you learned on call last Friday until you tell it. The runbook says to roll out to everyone. You know to start with 5% of traffic and watch the payment error rate before going further. Re-prompting fixes the plan in front of you. The engineer on the next shift still has to know what to type. In this live demo…",
-   "first_seen": "2026-12-04T04:27:22.993880+00:00"
   },
   {
    "key": "url:https://meetup.com/athens-kubernetes-meetup/events/317598199",
