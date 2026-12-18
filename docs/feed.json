@@ -1,19 +1,175 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-18T09:45:18.927700+00:00",
+ "built": "2026-12-18T17:44:24.689350+00:00",
  "items": [
   {
-   "key": "url:https://meetup.com/smart-ux-design-group/events/317715099",
-   "title": "🎄Calling All Smart UX Enthusiasts: Let's Collaborate!🎄",
-   "link": "https://www.meetup.com/smart-ux-design-group/events/317715099/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-18T19:00:00+02:00",
-   "location": "Online",
-   "summary": "Are you passionate about UX design and looking for new ways to innovate and share knowledge? We're looking for creative minds who want to: * Exchange ideas and best practices * Work together on real-world UX challenges and UX cases * Grow as a community of designers, researchers, and problem-solvers Whether you’re an experienced UX designer or just starting out, your input is invaluable! Let's create something great together. Looking forward to seeing you there! Note: this session will be recorded and made available online to other participants, by participating you agree to this and waive your personal rights.",
-   "first_seen": "2026-12-18T09:45:18.927700+00:00"
+   "key": "url:https://insider.gr/agores/437453/eyroagores-prasino-finale-me-kerdi-ano-toy-1-gia-ton-stoxx",
+   "title": "Ευρωαγορές: Πράσινο φινάλε με κέρδη άνω του 1% για τον Stoxx",
+   "link": "https://www.insider.gr/agores/437453/eyroagores-prasino-finale-me-kerdi-ano-toy-1-gia-ton-stoxx",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Insider.gr",
+   "source_url": "https://www.insider.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Με θετικά πρόσημα ολοκλήρωσαν τη συνεδρίαση της Παρασκευής οι ευρωαγορές. Οι επενδυτές αποτίμησαν τη...",
+   "first_seen": "2026-12-18T17:11:25+00:00"
+  },
+  {
+   "key": "url:https://fortunegreece.com/article/ofet-timithike-me-to-vraveio-elliniki-axia-2026-gia-tin-kainotomia-kai-tin-paragogiki-tou-dinami",
+   "title": "ΟΦΕΤ: Τιμήθηκε με το βραβείο «ΕΛΛΗΝΙΚΗ ΑΞΙΑ 2026» για την καινοτομία και την παραγωγική του δύναμη",
+   "link": "https://www.fortunegreece.com/article/ofet-timithike-me-to-vraveio-elliniki-axia-2026-gia-tin-kainotomia-kai-tin-paragogiki-tou-dinami/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Τον Όμιλο Φαρμακευτικών Επιχειρήσεων Τσέτη (ΟΦΕΤ) βράβευσε ο Σύνδεσμος Βιομηχανιών Ελλάδος (ΣΒΕ) στην 11η τελετή των βραβείων «ΕΛΛΗΝΙΚΗ ΑΞΙΑ». Η νέα επένδυση στην Κηφισιά και το μήνυμα της Ιουλίας Τσέτη για τη νέα γενιά.",
+   "first_seen": "2026-12-18T16:54:07+00:00"
+  },
+  {
+   "key": "url:https://startupper.gr/news/291388/relevance-digital-me-to-vraveio-ai-excellence-sta-google-ads-impact-awards-2026-katakta-to-istoriko-rekor-ton-exi-diethnon-diakriseon",
+   "title": "Relevance Digital: Με το βραβείο AI Excellence στα Google Ads Impact Awards 2026 κατακτά το ιστορικό ρεκόρ των έξι διεθνών διακρίσεων",
+   "link": "https://startupper.gr/news/291388/relevance-digital-me-to-vraveio-ai-excellence-sta-google-ads-impact-awards-2026-katakta-to-istoriko-rekor-ton-exi-diethnon-diakriseon/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Ως η μοναδική ελληνική εταιρεία στους φετινούς τελικούς του Δουβλίνου, η Relevance Digital απέσπασε το βραβείο AI Excellence για ολόκληρη την περιοχή EMEA (Ευρώπη, Μέση Ανατολή και Αφρική), με όχημα τη συνεργασία της με τη Celestino The post Relevance Digital: Με το βραβείο AI Excellence στα Google Ads Impact Awards 2026 κατακτά το ιστορικό ρεκόρ των έξι διεθνών διακρίσεων appeared first on STARTUPPER .",
+   "first_seen": "2026-12-18T16:50:23+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/oneplus-turbo-7-kai-turbo-7-pro-mpataria-10000-mah-charaktiristika-times",
+   "title": "OnePlus Turbo 7 και Turbo 7 Pro: Έως 10.000 mAh και ενεργή ψύξη στο κουτί, αλλά με αισθητά ανεβασμένες τιμές",
+   "link": "https://techmaniacs.gr/oneplus-turbo-7-kai-turbo-7-pro-mpataria-10000-mah-charaktiristika-times/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η OnePlus παρουσίασε στην Κίνα τα νέα OnePlus Turbo 7 και OnePlus Turbo 7 Pro, δύο smartphones που βάζουν στο επίκεντρο την αυτονομία και το gaming, με μπαταρίες 10.000 mAh και 9.000 mAh αντίστοιχα. Οι πωλήσεις τους στην κινεζική αγορά ξεκινούν σήμερα, 18 Δεκεμβρίου 2026. Το απλό OnePlus Turbo 7 κινείται στη μεσαία κατηγορία με […] The post OnePlus Turbo 7 και Turbo 7 Pro: Έως 10.000 mAh και ενεργή ψύξη στο κουτί, αλλά με αισθητά ανεβασμένες τιμές appeared first on Techmaniacs .",
+   "first_seen": "2026-12-18T15:43:45+00:00"
+  },
+  {
+   "key": "url:https://startupper.gr/news/291357/thinking-machines-lab-pos-i-mira-mourati-kontrarei-ti-google-tin-ora-pou-psachnei-apotimisi-40-dis-dolarion",
+   "title": "Thinking Machines Lab: Πώς η Μίρα Μουράτι κοντράρει τη Google την ώρα που ψάχνει αποτίμηση 40 δισ. δολαρίων",
+   "link": "https://startupper.gr/news/291357/thinking-machines-lab-pos-i-mira-mourati-kontrarei-ti-google-tin-ora-pou-psachnei-apotimisi-40-dis-dolarion/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Με 410 δισ. παραμέτρους, δυνατότητα ταυτόχρονης ακρόασης και ομιλίας αλλά και οριακό προβάδισμα έναντι του Gemini 4 Live της Google στον δείκτη Speech to Speech (86,9 έναντι 86,6), το Thinking Machines Lab της Mira Murati άνοιξε στις ΗΠΑ την περιορισμένη προεπισκόπηση του Inkling Interaction The post Thinking Machines Lab: Πώς η Μίρα Μουράτι κοντράρει τη Google την ώρα που ψάχνει αποτίμηση 40 δισ. δολαρίων appeared first on STARTUPPER .",
+   "first_seen": "2026-12-18T14:08:02+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/technologiki-monadikotita-anthropic-jack-clark-2026-claude",
+   "title": "Ξεκίνησε όντως η τεχνολογική μοναδικότητα το 2026; Τι υποστηρίζει η Anthropic με το Claude και γιατί διαφωνούν οι ειδικοί",
+   "link": "https://techmaniacs.gr/technologiki-monadikotita-anthropic-jack-clark-2026-claude/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Ο Jack Clark, συνιδρυτής της Anthropic, υποστήριξε στις 15 Δεκεμβρίου 2026 στο Λονδίνο ότι η τεχνολογική μοναδικότητα έχει ήδη ξεκινήσει από το καλοκαίρι του 2026. Μιλώντας στην εκδήλωση The Anthropic Dialogues, παρουσία στελεχών της εταιρείας και εκπροσώπων της επιστημονικής κοινότητας, δήλωσε ότι ο ρόλος του στην Anthropic είναι πλέον η προετοιμασία για τη μοναδικότητα, την […] The post Ξεκίνησε όντως η τεχνολογική μοναδικότητα το 2026; Τι υποστηρίζει η Anthropic με το Claude και γιατί διαφωνούν οι ειδικοί appeared first on Techmaniacs .",
+   "first_seen": "2026-12-18T14:02:55+00:00"
+  },
+  {
+   "key": "url:https://insider.gr/eidiseis/437419/i-ellada-protoporei-paneyropaika-stin-tehniti-noimosyni-ston-tomea-tis-ygeias",
+   "title": "Η Ελλάδα πρωτοπορεί πανευρωπαϊκά στην τεχνητή νοημοσύνη στον τομέα της υγείας",
+   "link": "https://www.insider.gr/eidiseis/437419/i-ellada-protoporei-paneyropaika-stin-tehniti-noimosyni-ston-tomea-tis-ygeias",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Insider.gr",
+   "source_url": "https://www.insider.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Η αξιοποίηση των δεδομένων υγείας προϋποθέτουν πως οι απαιτήσεις του νόμου θα ενσωματωθούν στο σχεδι...",
+   "first_seen": "2026-12-18T13:40:26+00:00"
+  },
+  {
+   "key": "url:https://startupper.gr/ai/291327/anthropic-i-ai-entopise-270-pithanous-viologikous-stochous-kai-dinei-eos-100-ekat-dolaria-gia-tin-erevna",
+   "title": "Anthropic: Η AI εντόπισε 270 πιθανούς βιολογικούς στόχους και δίνει έως 100 εκατ. δολάρια για την έρευνα",
+   "link": "https://startupper.gr/ai/291327/anthropic-i-ai-entopise-270-pithanous-viologikous-stochous-kai-dinei-eos-100-ekat-dolaria-gia-tin-erevna/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Έναν κατάλογο 270 βιολογικών αλληλουχιών και ερευνητικών υποθέσεων που εντοπίστηκαν με τη βοήθεια πρακτόρων Τεχνητής Νοημοσύνης (Claude) δημοσίευσε η Anthropic, ανακοινώνοντας παράλληλα χρηματοδότηση έως 100 εκατ. δολάρια για την εργαστηριακή τους επαλήθευση The post Anthropic: Η AI εντόπισε 270 πιθανούς βιολογικούς στόχους και δίνει έως 100 εκατ. δολάρια για την έρευνα appeared first on STARTUPPER .",
+   "first_seen": "2026-12-18T13:27:26+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/freefall-i-dorean-open-source-enallaktiki-toy-openai-skydive-se-mac-windows-kai-linux-molis-kykloforise",
+   "title": "Freefall: Η δωρεάν, open-source εναλλακτική του OpenAI Skydive σε Mac, Windows και Linux μόλις κυκλοφόρησε",
+   "link": "https://techmaniacs.gr/freefall-i-dorean-open-source-enallaktiki-toy-openai-skydive-se-mac-windows-kai-linux-molis-kykloforise/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Λίγες μόλις ώρες μετά την επίσημη κυκλοφορία του Skydive της OpenAI στις 14 Δεκεμβρίου 2026, ο Γάλλος developer Walid Boulanouar παρουσίασε μια δωρεάν, open-source εναλλακτική με την ονομασία Freefall. Το εργαλείο δίνει σε οποιοδήποτε συμβατό μοντέλο τεχνητής νοημοσύνης τη δυνατότητα να βλέπει την οθόνη σου και να εκτελεί κλικ, πληκτρολόγηση και κύλιση σε πραγματικό χρόνο […] The post Freefall: Η δωρεάν, open-source εναλλακτική του OpenAI Skydive σε Mac, Windows και Linux μόλις κυκλοφόρησε appeared first on Techmaniacs .",
+   "first_seen": "2026-12-18T13:18:54+00:00"
+  },
+  {
+   "key": "url:https://startupper.gr/news/291276/athenian-nexus-2026-poies-einai-oi-15-startups-pou-diekdikoun-pano-apo-47-ekat-evro",
+   "title": "Athenian Nexus 2026: Ποιες είναι οι 15 startups που διεκδικούν πάνω από 4,7 εκατ. ευρώ",
+   "link": "https://startupper.gr/news/291276/athenian-nexus-2026-poies-einai-oi-15-startups-pou-diekdikoun-pano-apo-47-ekat-evro/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Περισσότεροι από 200 εκπρόσωποι του οικοσυστήματος καινοτομίας έδωσαν το «παρών» στο ACE του ΟΠΑ για την 3η διοργάνωση του Athenian Nexus Investor MeetUp The post Athenian Nexus 2026: Ποιες είναι οι 15 startups που διεκδικούν πάνω από 4,7 εκατ. ευρώ appeared first on STARTUPPER .",
+   "first_seen": "2026-12-18T13:04:59+00:00"
+  },
+  {
+   "key": "url:https://startupper.gr/news/291278/pera-apo-ta-eisitiria-pos-dimiourgei-esoda-to-sygchrono-podosfairo",
+   "title": "Πέρα από τα εισιτήρια: Πώς δημιουργεί έσοδα το σύγχρονο ποδόσφαιρο",
+   "link": "https://startupper.gr/news/291278/pera-apo-ta-eisitiria-pos-dimiourgei-esoda-to-sygchrono-podosfairo/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Για έναν φίλαθλο, το ποδόσφαιρο είναι συνδεδεμένο με τα 90 λεπτά ενός αγώνα. Από επιχειρηματική σκοπιά, όμως, αποτελεί μια βιομηχανία που αναπτύσσει οικονομική δραστηριότητα ακόμη και όταν οι ομάδες δεν αγωνίζονται The post Πέρα από τα εισιτήρια: Πώς δημιουργεί έσοδα το σύγχρονο ποδόσφαιρο appeared first on STARTUPPER .",
+   "first_seen": "2026-12-18T12:32:32+00:00"
+  },
+  {
+   "key": "url:https://techgear.gr/i-anthropic-chrimatodotei-me-100-ekat-dolaria-peiramatikes-epalitheyseis-270-viologikon-ai-ypotheseon-51800",
+   "title": "Η Anthropic χρηματοδοτεί με 100 εκατ. δολάρια πειραματικές επαληθεύσεις 270 βιολογικών AI υποθέσεων",
+   "link": "https://www.techgear.gr/i-anthropic-chrimatodotei-me-100-ekat-dolaria-peiramatikes-epalitheyseis-270-viologikon-ai-ypotheseon-51800",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techgear",
+   "source_url": "https://www.techgear.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Η Anthropic ανοίγει το Claude Conjectures με 270 βιολογικές υποθέσεις από AI και δίνει έως 100 εκατ. δολάρια σε εργαστήρια για πειραματική επαλήθευση.",
+   "first_seen": "2026-12-18T12:14:00+00:00"
+  },
+  {
+   "key": "url:https://ictplus.gr/idyka-choris-chreosi-gia-ta-diagnostika-ergastiria-to-psifiako-apothetirio-exetaseon",
+   "title": "ΗΔΥΚΑ: Χωρίς χρέωση για τα διαγνωστικά εργαστήρια το Ψηφιακό Αποθετήριο εξετάσεων",
+   "link": "https://www.ictplus.gr/idyka-choris-chreosi-gia-ta-diagnostika-ergastiria-to-psifiako-apothetirio-exetaseon/",
+   "kind": "news",
+   "category": "Enterprise IT",
+   "source": "ICT Plus",
+   "source_url": "https://www.ictplus.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Το κόστος ανάπτυξης, λειτουργίας και συντήρησης καλύπτεται από τα υπουργεία Ψηφιακής Διακυβέρνησης και Υγείας – Τι διευκρινίζει η εταιρεία για τις τεχνικές προσαρμογές των εργαστηρίων Το άρθρο ΗΔΥΚΑ: Χωρίς χρέωση για τα διαγνωστικά εργαστήρια το Ψηφιακό Αποθετήριο εξετάσεων εμφανίστηκε πρώτα στο ICTPLUS .",
+   "first_seen": "2026-12-18T11:08:31+00:00"
   },
   {
    "key": "url:https://meetup.com/agent-builders/events/317412198",
@@ -42,19 +198,6 @@
    "first_seen": "2026-12-18T09:37:20+00:00"
   },
   {
-   "key": "url:https://startupper.gr/news/291238/dario-amodei-anthropic-proeidopoiisi-gia-hackpocalypse-stin-kryptografisi-logo-ai",
-   "title": "Dario Amodei (Anthropic): Προειδοποίηση για «hackpocalypse» στην κρυπτογράφηση λόγω AI",
-   "link": "https://startupper.gr/news/291238/dario-amodei-anthropic-proeidopoiisi-gia-hackpocalypse-stin-kryptografisi-logo-ai/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Τον κίνδυνο ενός ξαφνικού «hackpocalypse» στα συστήματα κρυπτογράφησης του διαδικτύου ανέδειξε ο CEO της Anthropic, Ντάριο Αμοντέι, σε συνέντευξή του, περιγράφοντας το οξύ δίλημμα των εργαστηρίων Τεχνητής Νοημοσύνης The post Dario Amodei (Anthropic): Προειδοποίηση για «hackpocalypse» στην κρυπτογράφηση λόγω AI appeared first on STARTUPPER .",
-   "first_seen": "2026-12-18T09:21:33+00:00"
-  },
-  {
    "key": "url:https://ictplus.gr/takis-theodorikakos-me-ethniko-schedio-i-ellada-ependyei-stous-imiagogous-kai-stis-technologies-aichmis",
    "title": "Τάκης Θεοδωρικάκος: «Με εθνικό σχέδιο η Ελλάδα επενδύει στους ημιαγωγούς και στις τεχνολογίες αιχμής»",
    "link": "https://www.ictplus.gr/takis-theodorikakos-me-ethniko-schedio-i-ellada-ependyei-stous-imiagogous-kai-stis-technologies-aichmis/",
@@ -68,19 +211,6 @@
    "first_seen": "2026-12-18T09:02:45+00:00"
   },
   {
-   "key": "url:https://naftemporiki.gr/maritime/2204947/symvoli-tis-helmepa-sto-athens-climate-week-2027",
-   "title": "Συμβολή της HELMEPA στο Athens Climate Week 2027",
-   "link": "https://www.naftemporiki.gr/maritime/2204947/symvoli-tis-helmepa-sto-athens-climate-week-2027/?utm_source=rss&utm_medium=rss&utm_campaign=symvoli-tis-helmepa-sto-athens-climate-week-2027",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Naftemporiki",
-   "source_url": "https://www.naftemporiki.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Στην επίσημη εκδήλωση προετοιμασίας του Athens Climate Week 2027, που πραγματοποιήθηκε στο Οικονομικό Πανεπιστήμιο Αθηνών, συμμετείχε η HELMEPA (πρόεδρος η κα. Σεμίραμις Παληού), με την ιδιότητα του συνιδρυτικού εταίρου της… Συμβολή της HELMEPA στο Athens Climate Week 2027 - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
-   "first_seen": "2026-12-18T08:44:02+00:00"
-  },
-  {
    "key": "url:https://techblog.gr/mobile/o-mkbhd-vravefse-to-iphone-duo-an-kai-leei-oti-den-einai-to-kalytero",
    "title": "Ο MKBHD βράβευσε το iPhone Duo, αν και λέει ότι δεν είναι το καλύτερο",
    "link": "https://techblog.gr/mobile/o-mkbhd-vravefse-to-iphone-duo-an-kai-leei-oti-den-einai-to-kalytero/",
@@ -92,19 +222,6 @@
    "location": "",
    "summary": "Το iPhone Duo κέρδισε το Phone of the Year στα Smartphone Awards του MKBHD, ενώ το Best Foldable πήγε στο Galaxy Z Fold 8. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Ο MKBHD βράβευσε το iPhone Duo, αν και λέει ότι δεν είναι το καλύτερο )",
    "first_seen": "2026-12-18T06:49:23+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/news/291214/elliniko-diastima-ependysi-epipleon-350-ekat-evro-sto-hellas-space-2",
-   "title": "Ελληνικό Διάστημα: Επένδυση επιπλέον 350 εκατ. ευρώ στο Hellas Space 2",
-   "link": "https://startupper.gr/news/291214/elliniko-diastima-ependysi-epipleon-350-ekat-evro-sto-hellas-space-2/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Τη δέσμευση επιπλέον 350 εκατ. ευρώ για το Hellas Space 2, με το 70% των διαγωνισμών του προγράμματος να βρίσκεται ήδη σε εξέλιξη, ανακοίνωσε ο Υπουργός Ψηφιακής Διακυβέρνησης και Τεχνητής Νοημοσύνης, Δημήτρης Παπαστεργίου, από το βήμα του 6ου Emerging Tech Forum της HETiA The post Ελληνικό Διάστημα: Επένδυση επιπλέον 350 εκατ. ευρώ στο Hellas Space 2 appeared first on STARTUPPER .",
-   "first_seen": "2026-12-18T06:02:58+00:00"
   },
   {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317705777",
@@ -133,32 +250,6 @@
    "first_seen": "2026-12-18T00:42:28.593970+00:00"
   },
   {
-   "key": "url:https://insider.gr/agores/437338/ishyro-rali-sti-wall-street-alma-4-o-nasdaq-1000-monades-o-dow",
-   "title": "Ισχυρό ράλι στη Wall Street - Άλμα 4% ο Νasdaq, +1.000 μονάδες ο Dow",
-   "link": "https://www.insider.gr/agores/437338/ishyro-rali-sti-wall-street-alma-4-o-nasdaq-1000-monades-o-dow",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Insider.gr",
-   "source_url": "https://www.insider.gr/rss.xml",
-   "starts": null,
-   "location": "",
-   "summary": "Με ισχυρά κέρδη ολοκλήρωσε τη συνεδρίαση η Wall Street, καθώς οι επενδυτές επανήλθαν στο προσκήνιο μ...",
-   "first_seen": "2026-12-17T21:14:56+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/news/291186/molis-4-ellinikes-stis-900-epicheiriseis-pou-echei-chrimatodotisei-to-eic",
-   "title": "Μόλις 4 ελληνικές στις 900 επιχειρήσεις που έχει χρηματοδοτήσει το EIC",
-   "link": "https://startupper.gr/news/291186/molis-4-ellinikes-stis-900-epicheiriseis-pou-echei-chrimatodotisei-to-eic/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Μόλις 4 από τις 900 επιχειρήσεις που έχει χρηματοδοτήσει συνολικά το European Innovation Council (EIC) είναι ελληνικές, σύμφωνα με τον Michiel Scheffer, πρόεδρο του διοικητικού συμβουλίου του EIC, στην κεντρική ομιλία του στο 6ο Emerging Tech Forum της HETiA στην Αθήνα. Το EIC είναι ο ευρωπαϊκός μηχανισμός που χρηματοδοτεί επιχειρήσεις βαθιάς τεχνολογίας από την έρευνα […] The post Μόλις 4 ελληνικές στις 900 επιχειρήσεις που έχει χρηματοδοτήσει το EIC appeared first on STARTUPPER .",
-   "first_seen": "2026-12-17T18:47:50+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/paragogikotita-i-ellada-anevazei-taxitita-alla-paramenei-sto-545-tou-evropaikou-mesou-orou",
    "title": "Παραγωγικότητα: Η Ελλάδα ανεβάζει ταχύτητα, αλλά παραμένει στο 54,5% του ευρωπαϊκού μέσου όρου",
    "link": "https://www.fortunegreece.com/article/paragogikotita-i-ellada-anevazei-taxitita-alla-paramenei-sto-545-tou-evropaikou-mesou-orou/",
@@ -185,45 +276,6 @@
    "first_seen": "2026-12-17T17:00:03+00:00"
   },
   {
-   "key": "url:https://startupper.gr/news/291129/imiagogoi-ethniko-symvoulio-to-epomeno-trimino-kai-neo-kathestos-150-ekat-evro-gia-technologies-kai-techniti-noimosyni",
-   "title": "Ημιαγωγοί: Εθνικό Συμβούλιο το επόμενο τρίμηνο και νέο καθεστώς 150 εκατ. ευρώ για τεχνολογίες και τεχνητή νοημοσύνη",
-   "link": "https://startupper.gr/news/291129/imiagogoi-ethniko-symvoulio-to-epomeno-trimino-kai-neo-kathestos-150-ekat-evro-gia-technologies-kai-techniti-noimosyni/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Νέο αναπτυξιακό καθεστώς ύψους 150 εκατ. ευρώ για τις σύγχρονες τεχνολογίες, με έμφαση στην τεχνητή νοημοσύνη και στις μικρομεσαίες επιχειρήσεις, προανήγγειλε ο υπουργός Ανάπτυξης Τάκης Θεοδωρικάκος στο 6ο Emerging Tech Forum της Ένωσης Ελληνικών Εταιρειών Αναδυόμενων Τεχνολογιών, HETiA, την Πέμπτη 17 Δεκεμβρίου στην Αθήνα. Παρουσιάζοντας τα επόμενα βήματα της Εθνικής Στρατηγικής για τους Ημιαγωγούς και […] The post Ημιαγωγοί: Εθνικό Συμβούλιο το επόμενο τρίμηνο και νέο καθεστώς 150 εκατ. ευρώ για τεχνολογίες και τεχνητή νοημοσύνη appeared first on STARTUPPER .",
-   "first_seen": "2026-12-17T15:08:25+00:00"
-  },
-  {
-   "key": "url:https://ictplus.gr/plaisiobots-the-race-4-0-i-elliniki-robotiki-taxidepse-ston-kosmo-kai-diakrithike-se-treis-diethneis-diorganoseis",
-   "title": "Plaisiobots: The Race 4.0 – Η ελληνική ρομποτική ταξίδεψε στον κόσμο και διακρίθηκε σε τρεις διεθνείς διοργανώσεις",
-   "link": "https://www.ictplus.gr/plaisiobots-the-race-4-0-i-elliniki-robotiki-taxidepse-ston-kosmo-kai-diakrithike-se-treis-diethneis-diorganoseis/",
-   "kind": "news",
-   "category": "Enterprise IT",
-   "source": "ICT Plus",
-   "source_url": "https://www.ictplus.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Με την υποστήριξη του Πλαισίου, τέσσερις ελληνικές ομάδες παρουσίασαν τις καινοτόμες τεχνολογικές λύσεις τους σε Νότια Κορέα, Ρουμανία και Πολωνία, αποσπώντας σημαντικές διεθνείς διακρίσεις, με πολύτιμους συνοδοιπόρους τη Samsung, την HP και την Canon. Το άρθρο Plaisiobots: The Race 4.0 – Η ελληνική ρομποτική ταξίδεψε στον κόσμο και διακρίθηκε σε τρεις διεθνείς διοργανώσεις εμφανίστηκε πρώτα στο ICTPLUS .",
-   "first_seen": "2026-12-17T14:42:59+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/news/291085/to-stoichima-tou-1-dis-evro-sto-elliniko-diastima-kai-o-neos-diagonismos-50-ekat-evro-sto-hellas-space-2-0",
-   "title": "Το «στοίχημα» του 1 δισ. ευρώ στο ελληνικό Διάστημα και ο νέος διαγωνισμός 50 εκατ. ευρώ στο HELLAS SPACE 2.0",
-   "link": "https://startupper.gr/news/291085/to-stoichima-tou-1-dis-evro-sto-elliniko-diastima-kai-o-neos-diagonismos-50-ekat-evro-sto-hellas-space-2-0/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Με προϋπολογισμό 550 εκατ. ευρώ στα εθνικά διαστημικά προγράμματα και νέο διαγωνισμό 50 εκατ. ευρώ στο HELLAS SPACE 2.0, το ελληνικό οικοσύστημα των 160+ οργανισμών στοχεύει πλέον σε ιδιόκτητα προϊόντα, ιδιωτικά κεφάλαια και κύκλο εργασιών άνω του 1 δισ. ευρώ έως το 2030 The post Το «στοίχημα» του 1 δισ. ευρώ στο ελληνικό Διάστημα και ο νέος διαγωνισμός 50 εκατ. ευρώ στο HELLAS SPACE 2.0 appeared first on STARTUPPER .",
-   "first_seen": "2026-12-17T12:16:06+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/efa-group-drones-texniti-noimosini-kai-ilektronikos-polemos-stin-askisi-stigion-peplo-26",
    "title": "EFA GROUP: Drones, τεχνητή νοημοσύνη και ηλεκτρονικός πόλεμος στην άσκηση «ΣΤΥΓΙΟΝ ΠΕΠΛΟ 26»",
    "link": "https://www.fortunegreece.com/article/efa-group-drones-texniti-noimosini-kai-ilektronikos-polemos-stin-askisi-stigion-peplo-26/",
@@ -235,19 +287,6 @@
    "location": "",
    "summary": "Ο Όμιλος παρουσίασε στην πράξη τις προηγμένες αμυντικές τεχνολογίες του, αναδεικνύοντας τις δυνατότητες της ελληνικής αμυντικής βιομηχανίας.",
    "first_seen": "2026-12-17T11:28:18+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/news/291068/pos-i-techniti-noimosyni-allazei-tous-kanones-asfaleias-gia-ta-wordpress-websites",
-   "title": "Πώς η Τεχνητή Νοημοσύνη αλλάζει τους κανόνες ασφαλείας για τα WordPress websites",
-   "link": "https://startupper.gr/news/291068/pos-i-techniti-noimosyni-allazei-tous-kanones-asfaleias-gia-ta-wordpress-websites/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Επικαλούμενος τα ευρήματα της έκθεσης ENISA Threat Landscape 2026 για την αξιοποίηση του AI από κακόβουλες ομάδες, ο ιδρυτής και CEO της εταιρείας, Γιάννης Οικονόμου, ανέλυσε στην ομιλία του «Anatomy of a WordPress Server Takeover» πώς μια παραβίαση στο WordPress μπορεί να οδηγήσει σε πλήρη κατάληψη του server The post Πώς η Τεχνητή Νοημοσύνη αλλάζει τους κανόνες ασφαλείας για τα WordPress websites appeared first on STARTUPPER .",
-   "first_seen": "2026-12-17T10:26:48+00:00"
   },
   {
    "key": "url:https://techblog.gr/mobile/honor-power-3-episimo-proparangelies-apo-14-ianouariou",
@@ -274,19 +313,6 @@
    "location": "",
    "summary": "Η Google παρουσίασε το Gemini Titanium, μοντέλο κυβερνοασφάλειας που βρήκε 140 κενά στον Chrome και 100+ zero-days, διαθέσιμο μόνο μέσω Fairwind Beacon.",
    "first_seen": "2026-12-17T07:33:00+00:00"
-  },
-  {
-   "key": "url:https://techblog.gr/software/gemini-live-duplex-1-to-ai-pou-vlepei-akouei-kai-milaei-taftochrona",
-   "title": "Gemini Live Duplex 1: Tο AI που βλέπει, ακούει και μιλάει ταυτόχρονα",
-   "link": "https://techblog.gr/software/gemini-live-duplex-1-to-ai-pou-vlepei-akouei-kai-milaei-taftochrona/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techblog",
-   "source_url": "https://techblog.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η Google παρουσίασε τα Gemini Live 1 και Gemini Live Duplex 1. Το Duplex 1 βλέπει, ακούει και μιλάει ταυτόχρονα· το Live 1 ήρθε στην εφαρμογή Gemini. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Gemini Live Duplex 1: Tο AI που βλέπει, ακούει και μιλάει ταυτόχρονα )",
-   "first_seen": "2026-12-17T04:40:14+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/apple-eos-31-dolaria-tin-ora-gia-osous-xartografoun-ton-kosmo-me-ta-podia-pos-leitourgei-to-programma",
@@ -367,19 +393,6 @@
    "first_seen": "2026-12-16T05:59:00.601733+00:00"
   },
   {
-   "key": "url:https://techgear.gr/project-vellum-to-schedio-tis-meta-gia-ti-sarosi-20-ekatommyrion-vivlion-pros-ekpaideysi-tis-ai-51748",
-   "title": "Project Vellum: Το σχέδιο της Meta για τη σάρωση 20 εκατομμυρίων βιβλίων προς εκπαίδευση της AI",
-   "link": "https://www.techgear.gr/project-vellum-to-schedio-tis-meta-gia-ti-sarosi-20-ekatommyrion-vivlion-pros-ekpaideysi-tis-ai-51748",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techgear",
-   "source_url": "https://www.techgear.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Αποσφραγισμένα έγγραφα αποκαλύπτουν το Project Vellum της Meta για αγορά και σάρωση έως 20 εκατ. βιβλίων προς εκπαίδευση AI, υπό το καθεστώς του fair use.",
-   "first_seen": "2026-12-15T09:10:00+00:00"
-  },
-  {
    "key": "url:https://meetup.com/microsoft-power-bi-uk/events/317628672",
    "title": "Power BI Development in the Agentic Era",
    "link": "https://www.meetup.com/microsoft-power-bi-uk/events/317628672/",
@@ -393,9 +406,9 @@
    "first_seen": "2026-12-14T14:21:20.161465+00:00"
   },
   {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633335",
-   "title": "Saturday Social at Mint Bar – International Mingle event",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633335/",
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633303",
+   "title": "Saturday Social at Mint Bar – Meet, Talk & See Where the Night Goes",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633303/",
    "kind": "events",
    "category": "Meetup",
    "source": "Meetup — Athens tech",
@@ -406,9 +419,9 @@
    "first_seen": "2026-12-13T05:58:54.742424+00:00"
   },
   {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633303",
-   "title": "Saturday Social at Mint Bar – Meet, Talk & See Where the Night Goes",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633303/",
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633335",
+   "title": "Saturday Social at Mint Bar – International Mingle event",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633335/",
    "kind": "events",
    "category": "Meetup",
    "source": "Meetup — Athens tech",
@@ -437,8 +450,8 @@
    "link": "https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
    "starts": "2026-12-27T17:00:00+02:00",
    "location": "Online",
    "summary": "**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing & AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…",
@@ -456,45 +469,6 @@
    "location": "Online",
    "summary": "Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core Architecture/Functionality works, how its Architecture is so reliable, flexible,etc.This event is a must-attend for anyone seeking to advance their expertise in the field. Let's delve into the intricacies of AI ,RAG, Vector DB, Micro Services ,Load Balancers etc together and pave the way for a successful career in software development and Architect Join Software Architecture WhatsApp group if your from Software Industry …",
    "first_seen": "2026-12-09T21:13:35.351622+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/open-coffee-athens/events/317700093",
-   "title": "Open Coffee Athens #131",
-   "link": "https://www.meetup.com/open-coffee-athens/events/317700093/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-18T18:00:00+02:00",
-   "location": "Benaki Museum - Pireos, Pireos 138, Athina 118 54, Greece, Athina, Athina",
-   "summary": "Παρασκευή 18 Δεκεμβρίου, από τις 6 το απόγευμα ως αργά, σας περιμένουμε στο Μουσείο Μπενάκη της οδού Πειραιώς για καφέ και πολύ startup networking με εορταστική διάθεση! Επί σκηνής θα βρεθούν: – Ο **[Γιώργος Δημοσθένους](https://www.linkedin.com/in/georgedemosthenous/)**, ιδρυτής & CEO, Θα παρουσιάσει την **[Voda AI](https://voda.ai/)**. Η εταιρεία, με συνολική χρηματοδότηση $26 εκ. και 70 εργαζομένους, οι μισοί εκ των οποίων στην Ελλάδα και την Κύπρο, εξασφαλίζει την καλή λειτουργία δικτύων ύδρευσης σε 31 πολιτείες και 8 χώρες με την χρήση ΑΙ. – Η **[Ειρήνη Σλόσερ](https://www.linkedin.com/in/eirini-schlosser-60469916/)**, ιδρυτής & CEO, θα παρουσιάσει την **[Dyania Health](https://dyaniahe…",
-   "first_seen": "2026-12-05T07:56:40.870744+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/the-devops-world-meetup-group/events/317409557",
-   "title": "AI Reliability On-Call Handoffs + Sovereign Open-Weight AI in Europe",
-   "link": "https://www.meetup.com/the-devops-world-meetup-group/events/317409557/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-18T19:30:00+02:00",
-   "location": "Online",
-   "summary": "* 18:30 - 18:35 – Welcome, Community updates and Intro * 18:35 - 19:10 – Topic 1 **Speaker**: Max Karambelas and George Trammell **Topic Title:** Can Your AI Assistant Pass the On-Call Handoff? The runbook says “roll out to everyone.” Last week's postmortem says “start at 5%.” Which one will your AI follow? **Details**: Your AI assistant can read the payments runbook. It can't know what you learned on call last Friday until you tell it. The runbook says to roll out to everyone. You know to start with 5% of traffic and watch the payment error rate before going further. Re-prompting fixes the plan in front of you. The engineer on the next shift still has to know what to type. In this live demo…",
-   "first_seen": "2026-12-04T04:27:22.993880+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/athens-kubernetes-meetup/events/317598199",
-   "title": "Kubernetes Athens vol29",
-   "link": "https://www.meetup.com/athens-kubernetes-meetup/events/317598199/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-18T19:00:00+02:00",
-   "location": "MORO TECHNOLOGY, 28is Oktovriou 5, Athina, Athina",
-   "summary": "We are pleased to bring you two great talks in this events. This event will be held in the offices of our sponsor Moro Technology, 28is Oktovriou 5, Omonia square, Stoa Trikoupi. **1st talk:** \"A Kubernetes Christmas Carol\" by [Artemis Leonardou](https://www.linkedin.com/in/artemisln/) **Abstract:** What happens when an engineer at an SRE startup for Kubernetes teams realises she can't explain CrashLoopBackOff? Three ghosts visit. The Ghost of Christmas Past: learning to code before LLMs, when breaking things was the only way to learn. The Ghost of Christmas Present: AI writes the YAML, and apps ship without anyone touching a cluster. The Ghost of Christmas Yet to Come: what newcomers should…",
-   "first_seen": "2026-11-27T12:36:08.638804+00:00"
   },
   {
    "key": "url:https://meetup.com/club-futuristico-thessaloniki/events/317159503",
@@ -530,7 +504,7 @@
    "category": "Meetup",
    "source": "Meetup — Athens tech",
    "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-18T21:00:00+02:00",
+   "starts": "2026-12-25T21:00:00+02:00",
    "location": "Online",
    "summary": "AI for DevOps & SRE: From Impressive Demos to Operational Trust What would make you trust an AI agent with operational changes? An agent can generate a valid command and still misunderstand the objective. It can mistake missing telemetry for a healthy service, or choose an action outside the scope you authorized. How do we recognize these failures before they affect real systems? Join Bucharest XDevOps Meetup for a practical, vendor-neutral session exploring the risks of AI-assisted operations and the controls that help manage them. We’ll work through three synthetic scenarios in isolated environments: 1. The command is valid, but the objective is wrong. 2. The query returns no data, but the…",
    "first_seen": "2026-11-05T23:41:04.618908+00:00"
