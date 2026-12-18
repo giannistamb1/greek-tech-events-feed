@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-18T17:44:24.689350+00:00",
-  "items": 41,
+  "built": "2026-12-18T22:06:05.285666+00:00",
+  "items": 43,
   "sources": [
     {
       "name": "Meetup — Athens tech",
@@ -77,18 +77,18 @@
     {
       "name": "Naftemporiki",
       "fetched": 30,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
       "name": "Insider.gr",
       "fetched": 60,
-      "kept": 2,
+      "kept": 3,
       "error": ""
     },
     {
       "name": "Fortune Greece",
-      "fetched": 238,
+      "fetched": 247,
       "kept": 8,
       "error": ""
     },
@@ -118,9 +118,9 @@
     },
     {
       "name": "EU-Startups",
-      "fetched": 0,
+      "fetched": 10,
       "kept": 0,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.eu-startups.com/feed/"
+      "error": ""
     },
     {
       "name": "Tech.eu",
