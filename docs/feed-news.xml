@@ -6,8 +6,17 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 19:46:20 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:42:28 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>Ισχυρό ράλι στη Wall Street - Άλμα 4% ο Νasdaq, +1.000 μονάδες ο Dow</title>
+<link>https://www.insider.gr/agores/437338/ishyro-rali-sti-wall-street-alma-4-o-nasdaq-1000-monades-o-dow</link>
+<guid isPermaLink="false">url:https://insider.gr/agores/437338/ishyro-rali-sti-wall-street-alma-4-o-nasdaq-1000-monades-o-dow</guid>
+<pubDate>Thu, 17 Dec 2026 21:14:56 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με ισχυρά κέρδη ολοκλήρωσε τη συνεδρίαση η Wall Street, καθώς οι επενδυτές επανήλθαν στο προσκήνιο μ...&lt;/p&gt;</description>
+</item>
 <item>
 <title>Μόλις 4 ελληνικές στις 900 επιχειρήσεις που έχει χρηματοδοτήσει το EIC</title>
 <link>https://startupper.gr/news/291186/molis-4-ellinikes-stis-900-epicheiriseis-pou-echei-chrimatodotisei-to-eic/</link>
@@ -70,15 +79,6 @@
 <category>Enterprise IT</category>
 <source url="https://www.ictplus.gr/">ICT Plus</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; ICT Plus · Enterprise IT&lt;/p&gt;&lt;p&gt;Σύμφωνα με νέα έρευνα της Amazon Web Services (AWS), τα ευρήματα της οποίας παρουσιάστηκαν στο πλαίσιο του AWS re:Invent 2026, οι απόπειρες εκμετάλλευσης γνωστών κενών ασφαλείας σε συστήματα τεχνητής νοημοσύνης αυξήθηκαν κατά 800% μεταξύ του πρώτου και του τρίτου τριμήνου του 2026. Κατά την ίδια περίοδο, η αντίστοιχη αύξηση στις υπόλοιπες τεχνολογίες που παρακολουθεί η […] Το άρθρο Νέα έρευνα της AWS: Ραγδαία αύξηση των κυβερνοεπιθέσεων που στοχεύουν συστήματα τεχνητής νοημοσύνης εμφανίστηκε πρώτα στο ICTPLUS .&lt;/p&gt;</description>
-</item>
-<item>
-<title>StopKapnisma: Δωρεάν εφαρμογή από την ΕΑΕ με ελληνόφωνη AI βοηθό για διακοπή καπνίσματος</title>
-<link>https://techmaniacs.gr/stopkapnisma-dorean-efarmogi-eae-diakopi-kapnismatos/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/stopkapnisma-dorean-efarmogi-eae-diakopi-kapnismatos</guid>
-<pubDate>Thu, 17 Dec 2026 13:56:01 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Ελληνική Αντικαρκινική Εταιρεία (ΕΑΕ) παρουσίασε το StopKapnisma, μια νέα δωρεάν εφαρμογή για όσους προσπαθούν να κόψουν το κάπνισμα ή το άτμισμα. Βασίζεται στη Stopi, μια ψηφιακή βοηθό τεχνητής νοημοσύνης που μιλά ελληνικά, τόσο γραπτά όσο και με φωνή, για να σε στηρίζει σε όλη τη διαδικασία. Η εφαρμογή απευθύνεται σε κάθε καπνιστή ή ατμιστή, […] The post StopKapnisma: Δωρεάν εφαρμογή από την ΕΑΕ με ελληνόφωνη AI βοηθό για διακοπή καπνίσματος appeared first on Techmaniacs .&lt;/p&gt;</description>
 </item>
 <item>
 <title>Το «στοίχημα» του 1 δισ. ευρώ στο ελληνικό Διάστημα και ο νέος διαγωνισμός 50 εκατ. ευρώ στο HELLAS SPACE 2.0</title>
