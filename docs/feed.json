@@ -1,15 +1,93 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-19T05:22:36.963914+00:00",
+ "built": "2026-12-19T12:23:09.048875+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/developer-group-ahlen/events/317584538",
+   "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3",
+   "link": "https://www.meetup.com/developer-group-ahlen/events/317584538/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-02T18:00:00+02:00",
+   "location": "Online",
+   "summary": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Orchestrate cooperating AI agents on Serverpod using Google ADK patterns, the Agent2Agent (A2A v1.0) protocol, and native generative UI cards with A2UI v1.0—far beyond plain text chatbots! Week 3: Multi-Agent Orchestration with ADK, A2A & Native A2UI 🌐 Format: Online Session (GDG Ahlen & GDG Münster) 📅 Date: January 2, 2026 📍 Location: ONLINE 💻 What to Expect in Week 3: When a single AI prompt tries to monitor data, reason about security anomalies, and control the user interface all at once, it hallucinates and risks losing control—real-world applications rely on a coordinated team of specialized AI Agents. Applying multi…",
+   "first_seen": "2026-12-19T12:23:09.048875+00:00"
+  },
+  {
+   "key": "url:https://stayhappening.com/e/Μουσείο-Κυκλαδικής-Τέχνης-Εισιτήριο-παράκαμψης-της-ουράς-Αθήνα-tickets-E2IT08J63RU",
+   "title": "Μουσείο Κυκλαδικής Τέχνης: Εισιτήριο παράκαμψης της ουράς (Αθήνα) Tickets",
+   "link": "https://stayhappening.com/e/Μουσείο-Κυκλαδικής-Τέχνης-Εισιτήριο-παράκαμψης-της-ουράς-Αθήνα-tickets-E2IT08J63RU",
+   "kind": "events",
+   "category": "Aggregator",
+   "source": "Stayhappening — Athens",
+   "source_url": "https://www.stayhappening.com/athens",
+   "starts": "2026-12-19T00:00:00+02:00",
+   "location": "Μουσείο Κυκλαδικής Τέχνης, Μουσείο Κυκλαδικής και Αρχαϊκής Τέχνης, Νεοφύτου Δούκα 4, Αθήνα, 106 74, Athens, GR, Μουσείο Κυκλαδικής Τέχνης, Νεοφύτου Δούκα 4, 106 74 Αθήνα, Ελλάδα, Athens",
+   "summary": "",
+   "first_seen": "2026-12-19T12:23:09.048875+00:00"
+  },
+  {
+   "key": "url:https://techblog.gr/software/paraitithike-apo-tin-google-deepmind-fovoumenos-ai-tsernobil",
+   "title": "Παραιτήθηκε από την Google DeepMind φοβούμενος «AI Τσερνόμπιλ»",
+   "link": "https://techblog.gr/software/paraitithike-apo-tin-google-deepmind-fovoumenos-ai-tsernobil/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techblog",
+   "source_url": "https://techblog.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Google DeepMind: παραίτηση του Neel Nanda, που προειδοποιεί για «AI Τσερνόμπιλ» και ζητά πιο αργό ρυθμό στην ανάπτυξη του AI. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Παραιτήθηκε από την Google DeepMind φοβούμενος «AI Τσερνόμπιλ» )",
+   "first_seen": "2026-12-19T11:37:54+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/esoda-tis-anthropic-xeperase-tin-openai-claude-kerdoforia-sec",
+   "title": "Τα έσοδα της Anthropic προσπέρασαν την OpenAI, αλλά αρκούν τα 17 δισ. δολάρια για κερδοφορία;",
+   "link": "https://techmaniacs.gr/esoda-tis-anthropic-xeperase-tin-openai-claude-kerdoforia-sec/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η Anthropic μεγαλώνει το προβάδισμά της απέναντι στην OpenAI στην αγορά των μεγάλων γλωσσικών μοντέλων, σύμφωνα με την έκθεση της Counterpoint Research (17 Δεκεμβρίου 2026) για το τρίτο τρίμηνο του 2026. Τα έσοδα της Anthropic έφτασαν το 45,6% μιας παγκόσμιας αγοράς που ανήλθε συνολικά στα 37,2 δισεκατομμύρια δολάρια, αφήνοντας την OpenAI στη δεύτερη θέση με […] The post Τα έσοδα της Anthropic προσπέρασαν την OpenAI, αλλά αρκούν τα 17 δισ. δολάρια για κερδοφορία; appeared first on Techmaniacs .",
+   "first_seen": "2026-12-19T11:27:56+00:00"
+  },
+  {
+   "key": "url:https://fortunegreece.com/article/admie-enisxiei-tin-kivernoamina-kai-sxediazei-epitirisi-me-drones-se-toulaxiston-40-egkatastaseis",
+   "title": "ΑΔΜΗΕ: Ενισχύει την κυβερνοάμυνα και σχεδιάζει επιτήρηση με drones σε τουλάχιστον 40 εγκαταστάσεις",
+   "link": "https://www.fortunegreece.com/article/admie-enisxiei-tin-kivernoamina-kai-sxediazei-epitirisi-me-drones-se-toulaxiston-40-egkatastaseis/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Μετά τις απόπειρες κυβερνοεπιθέσεων που, σύμφωνα με τον Μάνο Μανουσάκη, αποκρούστηκαν, ο ΑΔΜΗΕ ενισχύει την κυβερνοάμυνά του και ετοιμάζει διαγωνισμό για drones που θα επιτηρούν τουλάχιστον 40 σημεία του συστήματος μεταφοράς ηλεκτρικής ενέργειας.",
+   "first_seen": "2026-12-19T11:00:40+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/ee-afairoumenes-mpataries-fevrouarios-2027-smartphones-exairesi",
+   "title": "ΕΕ: Τι αλλάζει με τις αφαιρούμενες μπαταρίες από τις 18 Φεβρουαρίου 2027 και ποια smartphones μένουν σφραγισμένα",
+   "link": "https://techmaniacs.gr/ee-afairoumenes-mpataries-fevrouarios-2027-smartphones-exairesi/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Από τις 18 Φεβρουαρίου 2027 μπαίνουν σε ισχύ οι νέες απαιτήσεις της Ευρωπαϊκής Ένωσης για τις αφαιρούμενες μπαταρίες. Ο Κανονισμός (ΕΕ) 2023/1542 ορίζει ότι οι φορητές μπαταρίες των ηλεκτρονικών συσκευών πρέπει να μπορούν να αφαιρούνται και να αντικαθίστανται από τον ίδιο τον χρήστη, με απλά εργαλεία που υπάρχουν στο εμπόριο. Αυτό όμως δεν σημαίνει ότι […] The post ΕΕ: Τι αλλάζει με τις αφαιρούμενες μπαταρίες από τις 18 Φεβρουαρίου 2027 και ποια smartphones μένουν σφραγισμένα appeared first on Techmaniacs .",
+   "first_seen": "2026-12-19T10:31:36+00:00"
+  },
   {
    "key": "url:https://meetup.com/developer-group-ahlen/events/317584508",
    "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2",
    "link": "https://www.meetup.com/developer-group-ahlen/events/317584508/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-26T18:00:00+02:00",
    "location": "Online",
    "summary": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app. Week 2: Stateful Agent Backends with Serverpod & Gemini 🌐 Format: Online Session (GDG Ahlen & GDG Münster) 📅 Date: December 26, 2026 📍 Location: ONLINE 💻 What to Expect in Week 2: An AI agent without a real backend is trapped in a temporary chat window—to do meaningful work in production, AI Agents need persistent database state, structured schemas, secure API secret management, and typed server endpoints. Continuing our shared 4-week multi-agent ap…",
@@ -40,19 +118,6 @@
    "location": "Athens, Greece, Athens",
    "summary": "Tech conference in Athens, Greece",
    "first_seen": "2026-12-19T05:22:36.963914+00:00"
-  },
-  {
-   "key": "url:https://naftemporiki.gr/finance/markets/2205410/wall-street-ischyro-rali-me-protagonisti-ton-technologiko-klado-kerdi-kai-gia-toys-treis-deiktes",
-   "title": "Wall Street: Ισχυρό ράλι με πρωταγωνιστή τον τεχνολογικό κλάδο – Κέρδη και για τους τρεις δείκτες",
-   "link": "https://www.naftemporiki.gr/finance/markets/2205410/wall-street-ischyro-rali-me-protagonisti-ton-technologiko-klado-kerdi-kai-gia-toys-treis-deiktes/?utm_source=rss&utm_medium=rss&utm_campaign=wall-street-ischyro-rali-me-protagonisti-ton-technologiko-klado-kerdi-kai-gia-toys-treis-deiktes",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Naftemporiki",
-   "source_url": "https://www.naftemporiki.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Οι τεχνολογικές μετοχές ηγήθηκαν της ευρύτερης ανόδου στη Wall Street στη σημερινή συνεδρίαση, ολοκληρώνοντας ένα τριήμερο ανάκαμψης που επέτρεψε στους βασικούς χρηματιστηριακούς δείκτες να κλείσουν την εβδομάδα με κέρδη. Ο… Wall Street: Ισχυρό ράλι με πρωταγωνιστή τον τεχνολογικό κλάδο – Κέρδη και για τους τρεις δείκτες - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
-   "first_seen": "2026-12-18T21:54:20+00:00"
   },
   {
    "key": "url:https://techmaniacs.gr/motorola-razr-flex-27-teaser-ces-2027-charaktiristika-timi-iphone-duo",
@@ -120,19 +185,6 @@
    "first_seen": "2026-12-18T16:50:23+00:00"
   },
   {
-   "key": "url:https://techmaniacs.gr/oneplus-turbo-7-kai-turbo-7-pro-mpataria-10000-mah-charaktiristika-times",
-   "title": "OnePlus Turbo 7 και Turbo 7 Pro: Έως 10.000 mAh και ενεργή ψύξη στο κουτί, αλλά με αισθητά ανεβασμένες τιμές",
-   "link": "https://techmaniacs.gr/oneplus-turbo-7-kai-turbo-7-pro-mpataria-10000-mah-charaktiristika-times/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η OnePlus παρουσίασε στην Κίνα τα νέα OnePlus Turbo 7 και OnePlus Turbo 7 Pro, δύο smartphones που βάζουν στο επίκεντρο την αυτονομία και το gaming, με μπαταρίες 10.000 mAh και 9.000 mAh αντίστοιχα. Οι πωλήσεις τους στην κινεζική αγορά ξεκινούν σήμερα, 18 Δεκεμβρίου 2026. Το απλό OnePlus Turbo 7 κινείται στη μεσαία κατηγορία με […] The post OnePlus Turbo 7 και Turbo 7 Pro: Έως 10.000 mAh και ενεργή ψύξη στο κουτί, αλλά με αισθητά ανεβασμένες τιμές appeared first on Techmaniacs .",
-   "first_seen": "2026-12-18T15:43:45+00:00"
-  },
-  {
    "key": "url:https://startupper.gr/news/291357/thinking-machines-lab-pos-i-mira-mourati-kontrarei-ti-google-tin-ora-pou-psachnei-apotimisi-40-dis-dolarion",
    "title": "Thinking Machines Lab: Πώς η Μίρα Μουράτι κοντράρει τη Google την ώρα που ψάχνει αποτίμηση 40 δισ. δολαρίων",
    "link": "https://startupper.gr/news/291357/thinking-machines-lab-pos-i-mira-mourati-kontrarei-ti-google-tin-ora-pou-psachnei-apotimisi-40-dis-dolarion/",
@@ -144,32 +196,6 @@
    "location": "",
    "summary": "Με 410 δισ. παραμέτρους, δυνατότητα ταυτόχρονης ακρόασης και ομιλίας αλλά και οριακό προβάδισμα έναντι του Gemini 4 Live της Google στον δείκτη Speech to Speech (86,9 έναντι 86,6), το Thinking Machines Lab της Mira Murati άνοιξε στις ΗΠΑ την περιορισμένη προεπισκόπηση του Inkling Interaction The post Thinking Machines Lab: Πώς η Μίρα Μουράτι κοντράρει τη Google την ώρα που ψάχνει αποτίμηση 40 δισ. δολαρίων appeared first on STARTUPPER .",
    "first_seen": "2026-12-18T14:08:02+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/technologiki-monadikotita-anthropic-jack-clark-2026-claude",
-   "title": "Ξεκίνησε όντως η τεχνολογική μοναδικότητα το 2026; Τι υποστηρίζει η Anthropic με το Claude και γιατί διαφωνούν οι ειδικοί",
-   "link": "https://techmaniacs.gr/technologiki-monadikotita-anthropic-jack-clark-2026-claude/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Ο Jack Clark, συνιδρυτής της Anthropic, υποστήριξε στις 15 Δεκεμβρίου 2026 στο Λονδίνο ότι η τεχνολογική μοναδικότητα έχει ήδη ξεκινήσει από το καλοκαίρι του 2026. Μιλώντας στην εκδήλωση The Anthropic Dialogues, παρουσία στελεχών της εταιρείας και εκπροσώπων της επιστημονικής κοινότητας, δήλωσε ότι ο ρόλος του στην Anthropic είναι πλέον η προετοιμασία για τη μοναδικότητα, την […] The post Ξεκίνησε όντως η τεχνολογική μοναδικότητα το 2026; Τι υποστηρίζει η Anthropic με το Claude και γιατί διαφωνούν οι ειδικοί appeared first on Techmaniacs .",
-   "first_seen": "2026-12-18T14:02:55+00:00"
-  },
-  {
-   "key": "url:https://insider.gr/eidiseis/437419/i-ellada-protoporei-paneyropaika-stin-tehniti-noimosyni-ston-tomea-tis-ygeias",
-   "title": "Η Ελλάδα πρωτοπορεί πανευρωπαϊκά στην τεχνητή νοημοσύνη στον τομέα της υγείας",
-   "link": "https://www.insider.gr/eidiseis/437419/i-ellada-protoporei-paneyropaika-stin-tehniti-noimosyni-ston-tomea-tis-ygeias",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Insider.gr",
-   "source_url": "https://www.insider.gr/rss.xml",
-   "starts": null,
-   "location": "",
-   "summary": "Η αξιοποίηση των δεδομένων υγείας προϋποθέτουν πως οι απαιτήσεις του νόμου θα ενσωματωθούν στο σχεδι...",
-   "first_seen": "2026-12-18T13:40:26+00:00"
   },
   {
    "key": "url:https://startupper.gr/ai/291327/anthropic-i-ai-entopise-270-pithanous-viologikous-stochous-kai-dinei-eos-100-ekat-dolaria-gia-tin-erevna",
@@ -320,24 +346,11 @@
    "link": "https://www.meetup.com/malta-microsoft-ai-user-group/events/315788869/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
    "starts": "2026-12-19T19:00:00+02:00",
    "location": "Online",
    "summary": "The rapid expansion of digital services in telecommunications has introduced new vulnerabilities, particularly in promotional discount ecosystems where fraud actors exploit system latency and identity loopholes at scale. Modern fraud operations leverage automation and synthetic identities to generate high-volume fraudulent requests within minutes, exposing the limitations of traditional rule-based detection systems that rely on static thresholds and delayed processing cycles. This work presents a cloud-native artificial intelligence framework designed to enable real-time fraud detection in high-volume telecom environments. The proposed architecture adopts a distributed microservices approach…",
-   "first_seen": "2026-12-18T00:42:28.593970+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/ac-lhr/events/316209948",
-   "title": "AIDataTech Connect: Global Virtual Networking Event for AI, Data & Tech Pros",
-   "link": "https://www.meetup.com/ac-lhr/events/316209948/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-24T19:00:00+02:00",
-   "location": "Online",
-   "summary": "Are you working in artificial intelligence, data science, or machine learning? Whether you're a developer, researcher, startup founder, or aspiring tech enthusiast — **AIDataTech Connect** is your go-to **AI networking event online** designed to foster career growth, real-time collaboration, and innovation exchange in a dynamic, community-driven environment. This event brings together a global **virtual AI community meetup** hosted on a flexible Slack-style platform that supports group discussions and **1-1 video or text chats**, making it perfect for professionals looking to connect, collaborate, and build with others in the AI ecosystem. 🎥 **Watch how it works:** 👉 [https://www.youtube.com…",
    "first_seen": "2026-12-18T00:42:28.593970+00:00"
   },
   {
@@ -380,19 +393,6 @@
    "first_seen": "2026-12-17T11:28:18+00:00"
   },
   {
-   "key": "url:https://techblog.gr/mobile/honor-power-3-episimo-proparangelies-apo-14-ianouariou",
-   "title": "Honor Power 3: Επίσημο, προπαραγγελίες από 14 Ιανουαρίου",
-   "link": "https://techblog.gr/mobile/honor-power-3-episimo-proparangelies-apo-14-ianouariou/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techblog",
-   "source_url": "https://techblog.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Το Honor Power 3 παρουσιάστηκε με διπλό φλας-«φανάρι» και προπαραγγελίες από 14 Ιανουαρίου 2027. Αναμένεται μπαταρία 14.000 mAh και οθόνη 7 ιντσών. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Honor Power 3: Επίσημο, προπαραγγελίες από 14 Ιανουαρίου )",
-   "first_seen": "2026-12-17T07:39:11+00:00"
-  },
-  {
    "key": "url:https://techgear.gr/gemini-titanium-to-neo-montelo-kyvernoasfaleias-entopise-140-kena-ston-chrome-kai-pano-apo-100-zero-days-51776",
    "title": "Gemini Titanium: Το νέο μοντέλο κυβερνοασφάλειας εντόπισε 140 κενά στον Chrome και πάνω από 100 zero-days",
    "link": "https://www.techgear.gr/gemini-titanium-to-neo-montelo-kyvernoasfaleias-entopise-140-kena-ston-chrome-kai-pano-apo-100-zero-days-51776",
@@ -406,19 +406,6 @@
    "first_seen": "2026-12-17T07:33:00+00:00"
   },
   {
-   "key": "url:https://fortunegreece.com/article/apple-eos-31-dolaria-tin-ora-gia-osous-xartografoun-ton-kosmo-me-ta-podia-pos-leitourgei-to-programma",
-   "title": "Apple: Έως 31 δολάρια την ώρα για όσους χαρτογραφούν τον κόσμο με τα πόδια – Πώς λειτουργεί το πρόγραμμα",
-   "link": "https://www.fortunegreece.com/article/apple-eos-31-dolaria-tin-ora-gia-osous-xartografoun-ton-kosmo-me-ta-podia-pos-leitourgei-to-programma/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Με ειδικά σακίδια εξοπλισμένα με κάμερες και αισθητήρες, οι ομάδες πεζής χαρτογράφησης της Apple ανανεώνουν τους ψηφιακούς χάρτες της εταιρείας – Οι αμοιβές, οι απαιτήσεις και οι ευκαιρίες απασχόλησης.",
-   "first_seen": "2026-12-16T14:29:54+00:00"
-  },
-  {
    "key": "url:https://techgear.gr/i-kina-paroysiase-prototypo-ai-tyfekio-7-62mm-me-aytomati-stocheysi-kai-diktyomena-rompot-51765",
    "title": "Η Κίνα παρουσίασε πρωτότυπο AI τυφέκιο 7,62mm με αυτόματη στόχευση και δικτυωμένα ρομπότ",
    "link": "https://www.techgear.gr/i-kina-paroysiase-prototypo-ai-tyfekio-7-62mm-me-aytomati-stocheysi-kai-diktyomena-rompot-51765",
@@ -430,32 +417,6 @@
    "location": "",
    "summary": "Η NORINCO παρουσίασε στο 16ο Airshow China πρωτότυπο AI τυφέκιο 7,62mm με κινούμενη κάννη αυτόματης στόχευσης και δικτυωμένα ρομπότ Wolf, Tiger και Spider.",
    "first_seen": "2026-12-16T12:56:00+00:00"
-  },
-  {
-   "key": "url:https://fortunegreece.com/article/poso-kindinevei-i-douleia-sas-apo-tin-texniti-noimosini-ta-8-epangelmata-me-ti-megaliteri-ekthesi",
-   "title": "Πόσο κινδυνεύει η δουλειά σας από την τεχνητή νοημοσύνη; Τα 8 επαγγέλματα με τη μεγαλύτερη έκθεση",
-   "link": "https://www.fortunegreece.com/article/poso-kindinevei-i-douleia-sas-apo-tin-texniti-noimosini-ta-8-epangelmata-me-ti-megaliteri-ekthesi/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Περίπου 834 εκατομμύρια θέσεις εργασίας παγκοσμίως βρίσκονται στον χάρτη των αλλαγών που φέρνει η AI. Οι κλάδοι με τη μεγαλύτερη έκθεση, το χάσμα μεταξύ ανδρών και γυναικών και οι προβλέψεις για την αγορά εργασίας έως το 2032.",
-   "first_seen": "2026-12-16T12:46:39+00:00"
-  },
-  {
-   "key": "url:https://fortunegreece.com/article/neo-orosimo-gia-ti-relevance-digital-me-to-ai-excellence-katakta-to-ekto-diethnes-tis-vraveio-apo-ti-google",
-   "title": "Νέο ορόσημο για τη Relevance Digital: με το AI Excellence κατακτά το έκτο διεθνές της βραβείο από τη Google",
-   "link": "https://www.fortunegreece.com/article/neo-orosimo-gia-ti-relevance-digital-me-to-ai-excellence-katakta-to-ekto-diethnes-tis-vraveio-apo-ti-google/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η διάκριση στα Google Ads Impact Awards 2026 για τη συνεργασία με τη Celestino καθιστά τη Relevance Digital την πιο βραβευμένη εταιρεία στην ιστορία του θεσμού.",
-   "first_seen": "2026-12-16T12:17:04+00:00"
   },
   {
    "key": "url:https://techgear.gr/google-lyria-4-neo-montelo-ai-moysikis-me-diarkeia-5-lepton-se-48khz-kai-epexergasia-ana-organo-51762",
@@ -547,32 +508,6 @@
    "location": "Online",
    "summary": "**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing & AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…",
    "first_seen": "2026-12-11T23:39:32.167345+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/software-architecture-or-system-design-training/events/317545444",
-   "title": "AI Architecture (Artificial Intelligence Architecture)",
-   "link": "https://www.meetup.com/software-architecture-or-system-design-training/events/317545444/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-19T13:30:00+02:00",
-   "location": "Online",
-   "summary": "Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core Architecture/Functionality works, how its Architecture is so reliable, flexible,etc.This event is a must-attend for anyone seeking to advance their expertise in the field. Let's delve into the intricacies of AI ,RAG, Vector DB, Micro Services ,Load Balancers etc together and pave the way for a successful career in software development and Architect Join Software Architecture WhatsApp group if your from Software Industry …",
-   "first_seen": "2026-12-09T21:13:35.351622+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/aws-aleppo-user-group/events/317615679",
-   "title": "AI on AWS from Concept to Application",
-   "link": "https://www.meetup.com/aws-aleppo-user-group/events/317615679/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-19T10:00:00+02:00",
-   "location": "Online",
-   "summary": "AWS User Group Aleppo | Meetup 8 Join us online on Saturday, December 19, 2026, at 11:00 AM (Syria Time) for an exciting technical meetup titled: *AI on AWS from Concept to Application* An interactive technical session exploring Artificial Intelligence, Machine Learning, and Generative AI. We will discover how to select the right AWS AI services for different business requirements through practical scenarios that bridge theoretical concepts and real-world applications. 🎯 Agenda • AI, Machine Learning, Generative AI & RAG. • Choosing the Right AWS AI Services. • Amazon Bedrock & Foundation Models. • Amazon Q Developer & Amazon SageMaker AI. • Responsible AI & Security. • Scenario Quiz & Q&A. …",
-   "first_seen": "2026-12-01T05:50:53.286130+00:00"
   },
   {
    "key": "url:https://meetup.com/club-futuristico-thessaloniki/events/317159503",

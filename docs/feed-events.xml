@@ -6,16 +6,34 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 05:22:36 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:23:09 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>[02 Jan] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3</title>
+<link>https://www.meetup.com/developer-group-ahlen/events/317584538/</link>
+<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584538</guid>
+<pubDate>Sat, 19 Dec 2026 12:23:09 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 02 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Orchestrate cooperating AI agents on Serverpod using Google ADK patterns, the Agent2Agent (A2A v1.0) protocol, and native generative UI cards with A2UI v1.0—far beyond plain text chatbots! Week 3: Multi-Agent Orchestration with ADK, A2A &amp;amp; Native A2UI 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: January 2, 2026 📍 Location: ONLINE 💻 What to Expect in Week 3: When a single AI prompt tries to monitor data, reason about security anomalies, and control the user interface all at once, it hallucinates and risks losing control—real-world applications rely on a coordinated team of specialized AI Agents. Applying multi…&lt;/p&gt;</description>
+</item>
+<item>
+<title>[19 Dec] Μουσείο Κυκλαδικής Τέχνης: Εισιτήριο παράκαμψης της ουράς (Αθήνα) Tickets</title>
+<link>https://stayhappening.com/e/Μουσείο-Κυκλαδικής-Τέχνης-Εισιτήριο-παράκαμψης-της-ουράς-Αθήνα-tickets-E2IT08J63RU</link>
+<guid isPermaLink="false">url:https://stayhappening.com/e/Μουσείο-Κυκλαδικής-Τέχνης-Εισιτήριο-παράκαμψης-της-ουράς-Αθήνα-tickets-E2IT08J63RU</guid>
+<pubDate>Sat, 19 Dec 2026 12:23:09 +0000</pubDate>
+<category>Aggregator</category>
+<source url="https://www.stayhappening.com/athens">Stayhappening — Athens</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Μουσείο Κυκλαδικής Τέχνης, Μουσείο Κυκλαδικής και Αρχαϊκής Τέχνης, Νεοφύτου Δούκα 4, Αθήνα, 106 74, Athens, GR, Μουσείο Κυκλαδικής Τέχνης, Νεοφύτου Δούκα 4, 106 74 Αθήνα, Ελλάδα, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Stayhappening — Athens · Aggregator&lt;/p&gt;</description>
+</item>
 <item>
 <title>[26 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2</title>
 <link>https://www.meetup.com/developer-group-ahlen/events/317584508/</link>
 <guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584508</guid>
 <pubDate>Sat, 19 Dec 2026 05:22:36 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app. Week 2: Stateful Agent Backends with Serverpod &amp;amp; Gemini 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 26, 2026 📍 Location: ONLINE 💻 What to Expect in Week 2: An AI agent without a real backend is trapped in a temporary chat window—to do meaningful work in production, AI Agents need persistent database state, structured schemas, secure API secret management, and typed server endpoints. Continuing our shared 4-week multi-agent ap…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app. Week 2: Stateful Agent Backends with Serverpod &amp;amp; Gemini 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 26, 2026 📍 Location: ONLINE 💻 What to Expect in Week 2: An AI agent without a real backend is trapped in a temporary chat window—to do meaningful work in production, AI Agents need persistent database state, structured schemas, secure API secret management, and typed server endpoints. Continuing our shared 4-week multi-agent ap…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[20 Dec] MeDS Club: 300 Patients. Or Were They?</title>
@@ -68,17 +86,8 @@
 <guid isPermaLink="false">url:https://meetup.com/malta-microsoft-ai-user-group/events/315788869</guid>
 <pubDate>Fri, 18 Dec 2026 00:42:28 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;The rapid expansion of digital services in telecommunications has introduced new vulnerabilities, particularly in promotional discount ecosystems where fraud actors exploit system latency and identity loopholes at scale. Modern fraud operations leverage automation and synthetic identities to generate high-volume fraudulent requests within minutes, exposing the limitations of traditional rule-based detection systems that rely on static thresholds and delayed processing cycles. This work presents a cloud-native artificial intelligence framework designed to enable real-time fraud detection in high-volume telecom environments. The proposed architecture adopts a distributed microservices approach…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[24 Dec] AIDataTech Connect: Global Virtual Networking Event for AI, Data &amp; Tech Pros</title>
-<link>https://www.meetup.com/ac-lhr/events/316209948/</link>
-<guid isPermaLink="false">url:https://meetup.com/ac-lhr/events/316209948</guid>
-<pubDate>Fri, 18 Dec 2026 00:42:28 +0000</pubDate>
-<category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 24 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Are you working in artificial intelligence, data science, or machine learning? Whether you're a developer, researcher, startup founder, or aspiring tech enthusiast — **AIDataTech Connect** is your go-to **AI networking event online** designed to foster career growth, real-time collaboration, and innovation exchange in a dynamic, community-driven environment. This event brings together a global **virtual AI community meetup** hosted on a flexible Slack-style platform that supports group discussions and **1-1 video or text chats**, making it perfect for professionals looking to connect, collaborate, and build with others in the AI ecosystem. 🎥 **Watch how it works:** 👉 [https://www.youtube.com…&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;The rapid expansion of digital services in telecommunications has introduced new vulnerabilities, particularly in promotional discount ecosystems where fraud actors exploit system latency and identity loopholes at scale. Modern fraud operations leverage automation and synthetic identities to generate high-volume fraudulent requests within minutes, exposing the limitations of traditional rule-based detection systems that rely on static thresholds and delayed processing cycles. This work presents a cloud-native artificial intelligence framework designed to enable real-time fraud detection in high-volume telecom environments. The proposed architecture adopts a distributed microservices approach…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[28 Dec] Launch Your Business Site with AI: Live, No Code, One Hour [ONLINE]</title>
@@ -133,24 +142,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing &amp;amp; AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[19 Dec] AI Architecture (Artificial Intelligence Architecture)</title>
-<link>https://www.meetup.com/software-architecture-or-system-design-training/events/317545444/</link>
-<guid isPermaLink="false">url:https://meetup.com/software-architecture-or-system-design-training/events/317545444</guid>
-<pubDate>Wed, 09 Dec 2026 21:13:35 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 13:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core Architecture/Functionality works, how its Architecture is so reliable, flexible,etc.This event is a must-attend for anyone seeking to advance their expertise in the field. Let's delve into the intricacies of AI ,RAG, Vector DB, Micro Services ,Load Balancers etc together and pave the way for a successful career in software development and Architect Join Software Architecture WhatsApp group if your from Software Industry …&lt;/p&gt;</description>
-</item>
-<item>
-<title>[19 Dec] AI on AWS from Concept to Application</title>
-<link>https://www.meetup.com/aws-aleppo-user-group/events/317615679/</link>
-<guid isPermaLink="false">url:https://meetup.com/aws-aleppo-user-group/events/317615679</guid>
-<pubDate>Tue, 01 Dec 2026 05:50:53 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 December 2026, 10:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AWS User Group Aleppo | Meetup 8 Join us online on Saturday, December 19, 2026, at 11:00 AM (Syria Time) for an exciting technical meetup titled: *AI on AWS from Concept to Application* An interactive technical session exploring Artificial Intelligence, Machine Learning, and Generative AI. We will discover how to select the right AWS AI services for different business requirements through practical scenarios that bridge theoretical concepts and real-world applications. 🎯 Agenda • AI, Machine Learning, Generative AI &amp;amp; RAG. • Choosing the Right AWS AI Services. • Amazon Bedrock &amp;amp; Foundation Models. • Amazon Q Developer &amp;amp; Amazon SageMaker AI. • Responsible AI &amp;amp; Security. • Scenario Quiz &amp;amp; Q&amp;amp;A. …&lt;/p&gt;</description>
 </item>
 <item>
 <title>[29 Dec] First event: Humanoids</title>
