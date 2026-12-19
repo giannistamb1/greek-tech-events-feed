@@ -1,31 +1,83 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-19T19:08:40.321653+00:00",
+ "built": "2026-12-19T23:54:40.270785+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317727650",
+   "title": "Saturday Social at Mint Bar – International Mingle event",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317727650/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2026-12-26T21:30:00+02:00",
+   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
+   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
+   "first_seen": "2026-12-19T23:54:40.270785+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317727644",
+   "title": "Saturday Social at Mint Bar – Meet, Talk & See Where the Night Goes",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317727644/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2026-12-26T21:30:00+02:00",
+   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
+   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
+   "first_seen": "2026-12-19T23:54:40.270785+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/owasp-cairo-chapter/events/317712745",
+   "title": "AI Meets Quantum: The Battle for the Future of Digital Trust",
+   "link": "https://www.meetup.com/owasp-cairo-chapter/events/317712745/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2027-01-02T10:00:00+02:00",
+   "location": "Online",
+   "summary": "### AI Meets Quantum: The Battle for the Future of Digital Trust 📅 **Saturday, 2 January 2027** 💻 **Online** Join **OWASP Cairo Chapter**, in collaboration with **ITI**, for a forward-looking exploration of how Artificial Intelligence and Quantum Computing are reshaping the future of cybersecurity and digital trust. This event will examine the emerging security challenges introduced by these technologies, from understanding the science behind quantum threats to exploring strategies for building quantum-resistant security. **Sessions:** * **The Science Behind the Threat** * **The Road to Quantum-Safe Security** 🎤 **Speaker:** Ahmed Abdullah Discover what the convergence of AI and quantum tech…",
+   "first_seen": "2026-12-19T23:54:40.270785+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/the-ai-business-society/events/317707364",
+   "title": "The Executive's AI Assistant: Briefings, Decisions and Follow-Ups [ONLINE]",
+   "link": "https://www.meetup.com/the-ai-business-society/events/317707364/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-21T18:00:00+02:00",
+   "location": "Online",
+   "summary": "Monisha runs a practical workshop for London executives on staying on top of everything with Claude, from morning briefings to end-of-week reviews. **What we'll cover:** • Set Claude up as a chief of staff: briefings, agendas and follow-ups • Turn long email threads and documents into one-page summaries • Prep meetings and decisions in minutes, not hours • Keep track of commitments so nothing slips **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** executives, founders and owners who juggle many people, meetings and decisions. **Bring:** a laptop, a Claude account and …",
+   "first_seen": "2026-12-19T23:54:40.270785+00:00"
+  },
+  {
+   "key": "url:https://eventbrite.com/e/founders-running-club-athens-tickets-1977914482461",
+   "title": "Founders Running Club :: Athens",
+   "link": "https://www.eventbrite.com/e/founders-running-club-athens-tickets-1977914482461",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Athens startups",
+   "source_url": "https://www.eventbrite.com/d/greece--athens/startup/",
+   "starts": "2026-12-26T00:00:00+02:00",
+   "location": "SuiHub Athens, 22 Agiou Markou, Athina",
+   "summary": "Global community and weekly runs for founders, investors, operators and creators. SF, Dubai, Cape Town, London, São Paulo and 55+ cities",
+   "first_seen": "2026-12-19T23:54:40.270785+00:00"
+  },
   {
    "key": "url:https://meetup.com/aumos-amsterdam-ai-builders-open-source/events/317480871",
    "title": "Open-source AI contribution clinic: reproduce, review and improve",
    "link": "https://www.meetup.com/aumos-amsterdam-ai-builders-open-source/events/317480871/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-20T13:00:00+02:00",
    "location": "Online",
    "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / open source & research. **What you will do:** Turn a technical question into a small, attributable and reproducible contribution proposal. **Prerequisites:** Bring a public issue, documentation problem or small experiment; beginners can use a guided documentation track. **Take-away:** Reproduction note or draft contribution with setup, expected behavior, observed behavior and limits. **Format:** 90 minutes, live online, with a worked example, exercise, discussion and questions. Free and open to everyone, wherever you are. The online room link is shared with everyone who RSVPs, and Meetup shows the start time in your ow…",
-   "first_seen": "2026-12-19T19:08:40.321653+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/nocrastination/events/317607003",
-   "title": "Monday Readers: Online Book Club, every Monday 19:00",
-   "link": "https://www.meetup.com/nocrastination/events/317607003/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-21T20:00:00+02:00",
-   "location": "Online",
-   "summary": "Step 1: sign up free on nocrastination.app and join this evening there, so we know you're coming: https://www.nocrastination.app/e/600e159d-1010-4989-93b9-3e950053c06e?utm_source=meetup&utm_campaign=monday-readers Monday Readers is our online book club for thoughtful people. Every Monday at 19:00 Vienna time (CET/CEST), online. Want to talk about the book between Mondays? Sign up free on nocrastination.app: the reading group's WhatsApp link is there once you're signed in. Updates: https://whatsapp.com/channel/0029VbDn0atHltY3O4gbhP3z 📖 Format 10 min: hello and a short round of introductions 50 min: silent reading together (19:10–20:00) 45 min: conversation, reflections and insights 🌙 If you …",
    "first_seen": "2026-12-19T19:08:40.321653+00:00"
   },
   {
@@ -68,19 +120,6 @@
    "first_seen": "2026-12-19T12:23:09.048875+00:00"
   },
   {
-   "key": "url:https://stayhappening.com/e/Μουσείο-Κυκλαδικής-Τέχνης-Εισιτήριο-παράκαμψης-της-ουράς-Αθήνα-tickets-E2IT08J63RU",
-   "title": "Μουσείο Κυκλαδικής Τέχνης: Εισιτήριο παράκαμψης της ουράς (Αθήνα) Tickets",
-   "link": "https://stayhappening.com/e/Μουσείο-Κυκλαδικής-Τέχνης-Εισιτήριο-παράκαμψης-της-ουράς-Αθήνα-tickets-E2IT08J63RU",
-   "kind": "events",
-   "category": "Aggregator",
-   "source": "Stayhappening — Athens",
-   "source_url": "https://www.stayhappening.com/athens",
-   "starts": "2026-12-19T00:00:00+02:00",
-   "location": "Μουσείο Κυκλαδικής Τέχνης, Μουσείο Κυκλαδικής και Αρχαϊκής Τέχνης, Νεοφύτου Δούκα 4, Αθήνα, 106 74, Athens, GR, Μουσείο Κυκλαδικής Τέχνης, Νεοφύτου Δούκα 4, 106 74 Αθήνα, Ελλάδα, Athens",
-   "summary": "",
-   "first_seen": "2026-12-19T12:23:09.048875+00:00"
-  },
-  {
    "key": "url:https://techblog.gr/software/paraitithike-apo-tin-google-deepmind-fovoumenos-ai-tsernobil",
    "title": "Παραιτήθηκε από την Google DeepMind φοβούμενος «AI Τσερνόμπιλ»",
    "link": "https://techblog.gr/software/paraitithike-apo-tin-google-deepmind-fovoumenos-ai-tsernobil/",
@@ -94,19 +133,6 @@
    "first_seen": "2026-12-19T11:37:54+00:00"
   },
   {
-   "key": "url:https://techmaniacs.gr/esoda-tis-anthropic-xeperase-tin-openai-claude-kerdoforia-sec",
-   "title": "Τα έσοδα της Anthropic προσπέρασαν την OpenAI, αλλά αρκούν τα 17 δισ. δολάρια για κερδοφορία;",
-   "link": "https://techmaniacs.gr/esoda-tis-anthropic-xeperase-tin-openai-claude-kerdoforia-sec/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η Anthropic μεγαλώνει το προβάδισμά της απέναντι στην OpenAI στην αγορά των μεγάλων γλωσσικών μοντέλων, σύμφωνα με την έκθεση της Counterpoint Research (17 Δεκεμβρίου 2026) για το τρίτο τρίμηνο του 2026. Τα έσοδα της Anthropic έφτασαν το 45,6% μιας παγκόσμιας αγοράς που ανήλθε συνολικά στα 37,2 δισεκατομμύρια δολάρια, αφήνοντας την OpenAI στη δεύτερη θέση με […] The post Τα έσοδα της Anthropic προσπέρασαν την OpenAI, αλλά αρκούν τα 17 δισ. δολάρια για κερδοφορία; appeared first on Techmaniacs .",
-   "first_seen": "2026-12-19T11:27:56+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/admie-enisxiei-tin-kivernoamina-kai-sxediazei-epitirisi-me-drones-se-toulaxiston-40-egkatastaseis",
    "title": "ΑΔΜΗΕ: Ενισχύει την κυβερνοάμυνα και σχεδιάζει επιτήρηση με drones σε τουλάχιστον 40 εγκαταστάσεις",
    "link": "https://www.fortunegreece.com/article/admie-enisxiei-tin-kivernoamina-kai-sxediazei-epitirisi-me-drones-se-toulaxiston-40-egkatastaseis/",
@@ -118,19 +144,6 @@
    "location": "",
    "summary": "Μετά τις απόπειρες κυβερνοεπιθέσεων που, σύμφωνα με τον Μάνο Μανουσάκη, αποκρούστηκαν, ο ΑΔΜΗΕ ενισχύει την κυβερνοάμυνά του και ετοιμάζει διαγωνισμό για drones που θα επιτηρούν τουλάχιστον 40 σημεία του συστήματος μεταφοράς ηλεκτρικής ενέργειας.",
    "first_seen": "2026-12-19T11:00:40+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/ee-afairoumenes-mpataries-fevrouarios-2027-smartphones-exairesi",
-   "title": "ΕΕ: Τι αλλάζει με τις αφαιρούμενες μπαταρίες από τις 18 Φεβρουαρίου 2027 και ποια smartphones μένουν σφραγισμένα",
-   "link": "https://techmaniacs.gr/ee-afairoumenes-mpataries-fevrouarios-2027-smartphones-exairesi/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Από τις 18 Φεβρουαρίου 2027 μπαίνουν σε ισχύ οι νέες απαιτήσεις της Ευρωπαϊκής Ένωσης για τις αφαιρούμενες μπαταρίες. Ο Κανονισμός (ΕΕ) 2023/1542 ορίζει ότι οι φορητές μπαταρίες των ηλεκτρονικών συσκευών πρέπει να μπορούν να αφαιρούνται και να αντικαθίστανται από τον ίδιο τον χρήστη, με απλά εργαλεία που υπάρχουν στο εμπόριο. Αυτό όμως δεν σημαίνει ότι […] The post ΕΕ: Τι αλλάζει με τις αφαιρούμενες μπαταρίες από τις 18 Φεβρουαρίου 2027 και ποια smartphones μένουν σφραγισμένα appeared first on Techmaniacs .",
-   "first_seen": "2026-12-19T10:31:36+00:00"
   },
   {
    "key": "url:https://meetup.com/developer-group-ahlen/events/317584508",
@@ -151,8 +164,8 @@
    "link": "https://www.meetup.com/medical-data-science-meetup-group/events/317640636/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-20T20:00:00+02:00",
    "location": "Online",
    "summary": "**Why Cohort** **Analysis Is Essential for Medical AI Startups** Imagine you’re a medical AI startup with an innovative approach to assessing physical function in elderly patients and hundreds of medical records ready for analysis. Sounds like a good starting point, right? Except some patients were tested multiple times, with each examination counted as a different person. And the dataset? A mixture of teenagers, athletes, elderly patients, and people with severe mobility limitations. Suddenly, those hundreds of records don’t look quite as promising. In our next MeDS Club, Dr. Uri Itai will share this real-world experience and explore why cohort analysis is so important in medical AI. We’ll …",
@@ -411,12 +424,25 @@
    "link": "https://www.meetup.com/the-ai-business-society/events/317707395/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-28T18:00:00+02:00",
    "location": "Online",
    "summary": "You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…",
    "first_seen": "2026-12-16T05:59:00.601733+00:00"
+  },
+  {
+   "key": "url:https://eventbrite.com/e/open-innovation-lab-registration-2006111844530",
+   "title": "Open Innovation Lab: Ανοιχτή Καινοτομία – Παγκόσμια Γνώση – Τοπική Παραγωγή",
+   "link": "https://www.eventbrite.com/e/open-innovation-lab-registration-2006111844530",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Greece business (tech-filtered)",
+   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
+   "starts": "2027-01-20T00:00:00+02:00",
+   "location": "JOIST Innovation Space Ioannina, 1 Leoforos Konstantinoupoleos, Ioannina",
+   "summary": "Ανακαλύψτε την ανοιχτή καινοτομία και τις εφαρμογές της στην επιχειρηματικότητα και την τοπική παραγωγή.",
+   "first_seen": "2026-12-15T12:02:50.471395+00:00"
   },
   {
    "key": "url:https://meetup.com/microsoft-power-bi-uk/events/317628672",
@@ -432,32 +458,6 @@
    "first_seen": "2026-12-14T14:21:20.161465+00:00"
   },
   {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633335",
-   "title": "Saturday Social at Mint Bar – International Mingle event",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633335/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-19T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
-   "first_seen": "2026-12-13T05:58:54.742424+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317633303",
-   "title": "Saturday Social at Mint Bar – Meet, Talk & See Where the Night Goes",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317633303/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-19T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
-   "first_seen": "2026-12-13T05:58:54.742424+00:00"
-  },
-  {
    "key": "url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804",
    "title": "AWS Student Builder Group Kickoff | University of Jordan",
    "link": "https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/",
@@ -471,6 +471,19 @@
    "first_seen": "2026-12-11T23:39:32.167345+00:00"
   },
   {
+   "key": "url:https://eventbrite.com/e/1993436281580",
+   "title": "ΑΝΙΧΝΕΥΤΕΣ ΤΗΣ ΤΕΧΝΗΣ ΤΟΥ ΔΙΑΣΤΗΜΑΤΟΣ",
+   "link": "https://www.eventbrite.com/e/1993436281580",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Greece science & tech",
+   "source_url": "https://www.eventbrite.com/d/greece/science-and-tech--events/",
+   "starts": "2027-01-14T00:00:00+02:00",
+   "location": "NCSR Demokritos, Patriarchou Grigoriou E, Agia Paraskevi",
+   "summary": "90’ ΔΗΜΙΟΥΡΓΙΚΗ ΔΡΑΣΗ ΟΠΟΥ ΕΠΙΣΤΗΜΗ ΚΑΙ ΤΕΧΝΗ ΣΥΝΔΥΑΖΟΝΤΑΙ ΓΙΑ ΝΑ ΑΝΑΚΑΛΥΨΟΥΜΕ ΤΟ ΑΟΡΑΤΟ ΣΥΜΠΑΝ – ΚΑΘΕ ΠΕΜΠΤΗ, ΓΙΑ ΜΑΘΗΤΕΣ Γ’-Ε’ ΔΗΜΟΤΙΚΟΥ.",
+   "first_seen": "2026-12-09T21:13:35.351622+00:00"
+  },
+  {
    "key": "url:https://meetup.com/club-futuristico-thessaloniki/events/317159503",
    "title": "First event: Humanoids",
    "link": "https://www.meetup.com/club-futuristico-thessaloniki/events/317159503/",
@@ -482,6 +495,32 @@
    "location": "Flantza_cafebar, Mavili 21, Thessaloniki 546 30, Greece, Thessaloniki, Thessaloniki",
    "summary": "This is the first event ever! Let's kickstart this with a bang! The hot topic will be Humanoid Robots. How soon are they coming? Are you getting one? It's going to be an open topic with a small introduction and then drinks and socializing. If you are bringing people, let them join the group first. The group is specifically for people interested in the future in different ways, artists are welcome too. \\*This isn't a developer event. Talk about programming, jobs hunting and business networking are discouraged\\*.",
    "first_seen": "2026-11-20T20:28:25.970676+00:00"
+  },
+  {
+   "key": "url:https://eventbrite.co.uk/e/hustle-athens-entrepreneur-networking-event-tickets-1999940532971",
+   "title": "HUSTLE Athens Entrepreneur Networking Event",
+   "link": "https://www.eventbrite.co.uk/e/hustle-athens-entrepreneur-networking-event-tickets-1999940532971",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Greece business (tech-filtered)",
+   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
+   "starts": "2027-01-06T00:00:00+02:00",
+   "location": "The Lazy Bulldog Pub, Orfeos & Persefonis, Athens",
+   "summary": "HUSTLE London Liverpool St Entrepreneur Networking Event",
+   "first_seen": "2026-11-12T20:00:18.247254+00:00"
+  },
+  {
+   "key": "url:https://eventbrite.co.uk/e/property-deal-network-athens-pdn-property-networking-event-tickets-1999781210433",
+   "title": "Property Deal Network Athens - PDN - Property Networking Event",
+   "link": "https://www.eventbrite.co.uk/e/property-deal-network-athens-pdn-property-networking-event-tickets-1999781210433",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Greece business (tech-filtered)",
+   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
+   "starts": "2027-01-06T00:00:00+02:00",
+   "location": "The Lazy Bulldog Pub, Orfeos & Persefonis, Athina",
+   "summary": "Free monthly real estate investor networking meetup in Athens. Bring a deal, find capital, JV partners, agents, lenders, developers.",
+   "first_seen": "2026-11-12T20:00:18.247254+00:00"
   },
   {
    "key": "url:https://dev.events/conferences/j-crete-uturo1ip",
@@ -508,6 +547,19 @@
    "location": "Online",
    "summary": "AI for DevOps & SRE: From Impressive Demos to Operational Trust What would make you trust an AI agent with operational changes? An agent can generate a valid command and still misunderstand the objective. It can mistake missing telemetry for a healthy service, or choose an action outside the scope you authorized. How do we recognize these failures before they affect real systems? Join Bucharest XDevOps Meetup for a practical, vendor-neutral session exploring the risks of AI-assisted operations and the controls that help manage them. We’ll work through three synthetic scenarios in isolated environments: 1. The command is valid, but the objective is wrong. 2. The query returns no data, but the…",
    "first_seen": "2026-11-05T23:41:04.618908+00:00"
+  },
+  {
+   "key": "url:https://eventbrite.co.uk/e/hxg-expo-2027-tickets-1976718613585",
+   "title": "HXG Expo 2027",
+   "link": "https://www.eventbrite.co.uk/e/hxg-expo-2027-tickets-1976718613585",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Greece business (tech-filtered)",
+   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
+   "starts": "2027-06-19T00:00:00+03:00",
+   "location": "Mediterranean Exhibition Centre, Lavriou 301, Athina",
+   "summary": "HXG Expo 2027 is the ultimate in-person hangout for tech lovers and innovators to connect and explore new ideas!",
+   "first_seen": "2026-10-08T10:58:00.575311+00:00"
   },
   {
    "key": "url:https://dev.events/conferences/principal-developer-online-5-2022",

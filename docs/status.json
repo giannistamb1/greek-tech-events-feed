@@ -1,11 +1,11 @@
 {
-  "built": "2026-12-19T19:08:40.321653+00:00",
-  "items": 41,
+  "built": "2026-12-19T23:54:40.270785+00:00",
+  "items": 45,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 8,
-      "kept": 8,
+      "fetched": 12,
+      "kept": 12,
       "error": ""
     },
     {
@@ -16,26 +16,26 @@
     },
     {
       "name": "Eventbrite — Greece science & tech",
-      "fetched": 0,
-      "kept": 0,
-      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece/science-and-tech--events/"
+      "fetched": 1,
+      "kept": 1,
+      "error": ""
     },
     {
       "name": "Eventbrite — Greece business (tech-filtered)",
-      "fetched": 0,
-      "kept": 0,
-      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece/business--events/"
+      "fetched": 7,
+      "kept": 4,
+      "error": ""
     },
     {
       "name": "Eventbrite — Athens startups",
-      "fetched": 0,
-      "kept": 0,
-      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece--athens/startup/"
+      "fetched": 19,
+      "kept": 4,
+      "error": ""
     },
     {
       "name": "Stayhappening — Athens",
       "fetched": 100,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
@@ -64,9 +64,9 @@
     },
     {
       "name": "Startup.gr",
-      "fetched": 6,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "ValueError: not a valid feed (<unknown>:94:2: mismatched tag)"
     },
     {
       "name": "EMEA.gr",
@@ -88,7 +88,7 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 193,
+      "fetched": 195,
       "kept": 6,
       "error": ""
     },
@@ -107,26 +107,26 @@
     {
       "name": "Techmaniacs",
       "fetched": 12,
-      "kept": 3,
+      "kept": 1,
       "error": ""
     },
     {
       "name": "Netweek",
-      "fetched": 10,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "ValueError: not a valid feed (<unknown>:94:2: mismatched tag)"
     },
     {
       "name": "EU-Startups",
-      "fetched": 10,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.eu-startups.com/feed/"
     },
     {
       "name": "Tech.eu",
-      "fetched": 0,
+      "fetched": 20,
       "kept": 0,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/feed/"
+      "error": ""
     },
     {
       "name": "Silicon Canals",
