@@ -1,17 +1,17 @@
 {
-  "built": "2026-12-18T22:06:05.285666+00:00",
-  "items": 43,
+  "built": "2026-12-19T05:22:36.963914+00:00",
+  "items": 48,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 7,
-      "kept": 7,
+      "fetched": 12,
+      "kept": 12,
       "error": ""
     },
     {
       "name": "Meetup — Thessaloniki tech",
-      "fetched": 8,
-      "kept": 8,
+      "fetched": 12,
+      "kept": 12,
       "error": ""
     },
     {
@@ -40,8 +40,8 @@
     },
     {
       "name": "dev.events — Greece",
-      "fetched": 3,
-      "kept": 3,
+      "fetched": 4,
+      "kept": 4,
       "error": ""
     },
     {
