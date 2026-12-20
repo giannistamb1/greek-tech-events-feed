@@ -6,8 +6,17 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 05:12:17 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:29:18 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>[13 Jan] From prompting to building - online course</title>
+<link>https://www.meetup.com/techwomen-cph/events/317655643/</link>
+<guid isPermaLink="false">url:https://meetup.com/techwomen-cph/events/317655643</guid>
+<pubDate>Sun, 20 Dec 2026 12:29:18 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 13 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**Beginner course · Online · 5 × 90 min · No coding needed** This five-part course goes beyond prompting: you learn to give AI the context, tools and a clearly defined task so it can carry out real work, not just answer questions. Over five monthly sessions, you move from using AI as a chatbot to directing AI agents as practical collaborators, with Claude Code as the main tool throughout. Each session adds one building block to your own AI setup and leaves you with something you can use straight away. Your teachers demo their own real setups, and you build your version alongside them. Each session ends with an optional 30-minute open space for setup help and questions. **Sessions** * **13 Ja…&lt;/p&gt;</description>
+</item>
 <item>
 <title>[26 Dec] Saturday Social at Mint Bar – International Mingle event</title>
 <link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317727650/</link>
@@ -27,15 +36,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[02 Jan] AI Meets Quantum: The Battle for the Future of Digital Trust</title>
-<link>https://www.meetup.com/owasp-cairo-chapter/events/317712745/</link>
-<guid isPermaLink="false">url:https://meetup.com/owasp-cairo-chapter/events/317712745</guid>
-<pubDate>Sat, 19 Dec 2026 23:54:40 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 02 January 2027, 10:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;### AI Meets Quantum: The Battle for the Future of Digital Trust 📅 **Saturday, 2 January 2027** 💻 **Online** Join **OWASP Cairo Chapter**, in collaboration with **ITI**, for a forward-looking exploration of how Artificial Intelligence and Quantum Computing are reshaping the future of cybersecurity and digital trust. This event will examine the emerging security challenges introduced by these technologies, from understanding the science behind quantum threats to exploring strategies for building quantum-resistant security. **Sessions:** * **The Science Behind the Threat** * **The Road to Quantum-Safe Security** 🎤 **Speaker:** Ahmed Abdullah Discover what the convergence of AI and quantum tech…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[21 Dec] The Executive's AI Assistant: Briefings, Decisions and Follow-Ups [ONLINE]</title>
 <link>https://www.meetup.com/the-ai-business-society/events/317707364/</link>
 <guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317707364</guid>
@@ -45,42 +45,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 21 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Monisha runs a practical workshop for London executives on staying on top of everything with Claude, from morning briefings to end-of-week reviews. **What we'll cover:** • Set Claude up as a chief of staff: briefings, agendas and follow-ups • Turn long email threads and documents into one-page summaries • Prep meetings and decisions in minutes, not hours • Keep track of commitments so nothing slips **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** executives, founders and owners who juggle many people, meetings and decisions. **Bring:** a laptop, a Claude account and …&lt;/p&gt;</description>
 </item>
 <item>
-<title>[20 Dec] Open-source AI contribution clinic: reproduce, review and improve</title>
-<link>https://www.meetup.com/aumos-amsterdam-ai-builders-open-source/events/317480871/</link>
-<guid isPermaLink="false">url:https://meetup.com/aumos-amsterdam-ai-builders-open-source/events/317480871</guid>
-<pubDate>Sat, 19 Dec 2026 19:08:40 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 20 December 2026, 13:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;A live, interactive AumOS session, open to everyone. Level: engineering / open source &amp;amp; research. **What you will do:** Turn a technical question into a small, attributable and reproducible contribution proposal. **Prerequisites:** Bring a public issue, documentation problem or small experiment; beginners can use a guided documentation track. **Take-away:** Reproduction note or draft contribution with setup, expected behavior, observed behavior and limits. **Format:** 90 minutes, live online, with a worked example, exercise, discussion and questions. Free and open to everyone, wherever you are. The online room link is shared with everyone who RSVPs, and Meetup shows the start time in your ow…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[13 Jan] AWS User Group KRK meetup #79 with Trek2Summit</title>
-<link>https://www.meetup.com/aws-user-group-krakow/events/317735951/</link>
-<guid isPermaLink="false">url:https://meetup.com/aws-user-group-krakow/events/317735951</guid>
-<pubDate>Sat, 19 Dec 2026 19:08:40 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 13 January 2027, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AWS meetup is back at the beginning of 2027. Once both sessions have wrapped up, there'll be ample time for activities that AI can't take from us yet: pizza, beer and banter. 🗓 **Save the Date** **🍔** + 🍺 = Let's gather around appetizers and beverages at **Hevre** or Watch the stream on [YouTube (Link](https://youtube.com/live/bL8wDOAd0Io)) Hosted by: AWS Community Builders: **Maria Kmita &amp;amp; Paweł Kusiński** 🎤 **Speakers**: 〰️ **Rafał Król**, Head of AWS Technologies, Trek2Summit *It's dangerous to go alone! Take this.* 〰️ **Rafał Gądek,** Cloud &amp;amp; AI Engineer, Trek2Summit *Kiro as your platform engineer: teaching an AI agent your landing zone, IaC standards and IAM policies.* 💡 Details about …&lt;/p&gt;</description>
-</item>
-<item>
-<title>[02 Jan] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3</title>
-<link>https://www.meetup.com/developer-group-ahlen/events/317584538/</link>
-<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584538</guid>
-<pubDate>Sat, 19 Dec 2026 12:23:09 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 02 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Orchestrate cooperating AI agents on Serverpod using Google ADK patterns, the Agent2Agent (A2A v1.0) protocol, and native generative UI cards with A2UI v1.0—far beyond plain text chatbots! Week 3: Multi-Agent Orchestration with ADK, A2A &amp;amp; Native A2UI 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: January 2, 2026 📍 Location: ONLINE 💻 What to Expect in Week 3: When a single AI prompt tries to monitor data, reason about security anomalies, and control the user interface all at once, it hallucinates and risks losing control—real-world applications rely on a coordinated team of specialized AI Agents. Applying multi…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[26 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2</title>
-<link>https://www.meetup.com/developer-group-ahlen/events/317584508/</link>
-<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584508</guid>
-<pubDate>Sat, 19 Dec 2026 05:22:36 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app. Week 2: Stateful Agent Backends with Serverpod &amp;amp; Gemini 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 26, 2026 📍 Location: ONLINE 💻 What to Expect in Week 2: An AI agent without a real backend is trapped in a temporary chat window—to do meaningful work in production, AI Agents need persistent database state, structured schemas, secure API secret management, and typed server endpoints. Continuing our shared 4-week multi-agent ap…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[20 Dec] MeDS Club: 300 Patients. Or Were They?</title>
 <link>https://www.meetup.com/medical-data-science-meetup-group/events/317640636/</link>
 <guid isPermaLink="false">url:https://meetup.com/medical-data-science-meetup-group/events/317640636</guid>
@@ -88,6 +52,15 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 20 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;**Why Cohort** **Analysis Is Essential for Medical AI Startups** Imagine you’re a medical AI startup with an innovative approach to assessing physical function in elderly patients and hundreds of medical records ready for analysis. Sounds like a good starting point, right? Except some patients were tested multiple times, with each examination counted as a different person. And the dataset? A mixture of teenagers, athletes, elderly patients, and people with severe mobility limitations. Suddenly, those hundreds of records don’t look quite as promising. In our next MeDS Club, Dr. Uri Itai will share this real-world experience and explore why cohort analysis is so important in medical AI. We’ll …&lt;/p&gt;</description>
+</item>
+<item>
+<title>[26 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2</title>
+<link>https://www.meetup.com/developer-group-ahlen/events/317584508/</link>
+<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584508</guid>
+<pubDate>Sat, 19 Dec 2026 05:22:36 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app. Week 2: Stateful Agent Backends with Serverpod &amp;amp; Gemini 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 26, 2026 📍 Location: ONLINE 💻 What to Expect in Week 2: An AI agent without a real backend is trapped in a temporary chat window—to do meaningful work in production, AI Agents need persistent database state, structured schemas, secure API secret management, and typed server endpoints. Continuing our shared 4-week multi-agent ap…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[16 Jun] ISA OT Cybersecurity Summit</title>
@@ -169,15 +142,6 @@
 <category>Conferences &amp; expos</category>
 <source url="https://dev.events/EU/GR/tech">dev.events — Greece</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 19 July 2027, 03:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Crete, Greece, Crete&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; dev.events — Greece · Conferences &amp;amp; expos&lt;/p&gt;&lt;p&gt;Tech conference in Crete, Greece&lt;/p&gt;</description>
-</item>
-<item>
-<title>[25 Dec] AI for DevOps &amp; SRE: From Impressive Demos to Operational Trust</title>
-<link>https://www.meetup.com/bucharest-xdevops-meetup-group/events/316850587/</link>
-<guid isPermaLink="false">url:https://meetup.com/bucharest-xdevops-meetup-group/events/316850587</guid>
-<pubDate>Thu, 05 Nov 2026 23:41:04 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Friday 25 December 2026, 21:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI for DevOps &amp;amp; SRE: From Impressive Demos to Operational Trust What would make you trust an AI agent with operational changes? An agent can generate a valid command and still misunderstand the objective. It can mistake missing telemetry for a healthy service, or choose an action outside the scope you authorized. How do we recognize these failures before they affect real systems? Join Bucharest XDevOps Meetup for a practical, vendor-neutral session exploring the risks of AI-assisted operations and the controls that help manage them. We’ll work through three synthetic scenarios in isolated environments: 1. The command is valid, but the objective is wrong. 2. The query returns no data, but the…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[20 May] The Principal Dev – Masterclass for Tech Leads</title>
