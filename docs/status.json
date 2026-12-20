@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-19T23:54:40.270785+00:00",
-  "items": 45,
+  "built": "2026-12-20T05:12:17.830456+00:00",
+  "items": 39,
   "sources": [
     {
       "name": "Meetup — Athens tech",
@@ -16,21 +16,21 @@
     },
     {
       "name": "Eventbrite — Greece science & tech",
-      "fetched": 1,
-      "kept": 1,
-      "error": ""
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece/science-and-tech--events/"
     },
     {
       "name": "Eventbrite — Greece business (tech-filtered)",
-      "fetched": 7,
-      "kept": 4,
-      "error": ""
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece/business--events/"
     },
     {
       "name": "Eventbrite — Athens startups",
-      "fetched": 19,
-      "kept": 4,
-      "error": ""
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece--athens/startup/"
     },
     {
       "name": "Stayhappening — Athens",
@@ -64,9 +64,9 @@
     },
     {
       "name": "Startup.gr",
-      "fetched": 0,
+      "fetched": 6,
       "kept": 0,
-      "error": "ValueError: not a valid feed (<unknown>:94:2: mismatched tag)"
+      "error": ""
     },
     {
       "name": "EMEA.gr",
@@ -112,21 +112,21 @@
     },
     {
       "name": "Netweek",
-      "fetched": 0,
+      "fetched": 10,
       "kept": 0,
-      "error": "ValueError: not a valid feed (<unknown>:94:2: mismatched tag)"
+      "error": ""
     },
     {
       "name": "EU-Startups",
-      "fetched": 0,
+      "fetched": 10,
       "kept": 0,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.eu-startups.com/feed/"
+      "error": ""
     },
     {
       "name": "Tech.eu",
-      "fetched": 20,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/feed/"
     },
     {
       "name": "Silicon Canals",
