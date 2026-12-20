@@ -6,8 +6,17 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 12:29:18 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 19:22:15 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>[19 Jan] The NSA was right: 20 ways your C++ can be hacked</title>
+<link>https://www.meetup.com/grcpp-athens/events/317811497/</link>
+<guid isPermaLink="false">url:https://meetup.com/grcpp-athens/events/317811497</guid>
+<pubDate>Sun, 20 Dec 2026 19:22:15 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 19 January 2027, 18:55&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; The Golden Age Hotel of Athens, Michalakopoulou 57, Athina 115 28, Greece, Athina, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;We are happy to announce our next meetup that will be held physically at [The Golden Age Hotel](https://maps.app.goo.gl/1Qp4Dr12HcMTdE437), in Athens. After the talk there will be time for Q&amp;amp;A, food and networking. **🔗 Prerequisites &amp;amp; Target audience 🔗** The talk is aimed at developers who are interested in C++. **🇬🇷 Language 🇬🇧** The talk will be in Greek unless otherwise requested. **🍀 JetBrains license ruffle 🍀** At the end of the event we will ruffle out 2 yearly licenses for a JetBrains IDE. **📃 Agenda 📃** 18:55 - Welcome 19:10 - A message from our sponsor - XM 19:15- "The NSA was right: 20 ways your C++ can be hacked" by Dimitris Platis 20:25 - Snacks, kindly offered by XM 🍕 **🎤 About …&lt;/p&gt;</description>
+</item>
 <item>
 <title>[13 Jan] From prompting to building - online course</title>
 <link>https://www.meetup.com/techwomen-cph/events/317655643/</link>
@@ -43,15 +52,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 21 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Monisha runs a practical workshop for London executives on staying on top of everything with Claude, from morning briefings to end-of-week reviews. **What we'll cover:** • Set Claude up as a chief of staff: briefings, agendas and follow-ups • Turn long email threads and documents into one-page summaries • Prep meetings and decisions in minutes, not hours • Keep track of commitments so nothing slips **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** executives, founders and owners who juggle many people, meetings and decisions. **Bring:** a laptop, a Claude account and …&lt;/p&gt;</description>
-</item>
-<item>
-<title>[20 Dec] MeDS Club: 300 Patients. Or Were They?</title>
-<link>https://www.meetup.com/medical-data-science-meetup-group/events/317640636/</link>
-<guid isPermaLink="false">url:https://meetup.com/medical-data-science-meetup-group/events/317640636</guid>
-<pubDate>Sat, 19 Dec 2026 05:22:36 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 20 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;**Why Cohort** **Analysis Is Essential for Medical AI Startups** Imagine you’re a medical AI startup with an innovative approach to assessing physical function in elderly patients and hundreds of medical records ready for analysis. Sounds like a good starting point, right? Except some patients were tested multiple times, with each examination counted as a different person. And the dataset? A mixture of teenagers, athletes, elderly patients, and people with severe mobility limitations. Suddenly, those hundreds of records don’t look quite as promising. In our next MeDS Club, Dr. Uri Itai will share this real-world experience and explore why cohort analysis is so important in medical AI. We’ll …&lt;/p&gt;</description>
 </item>
 <item>
 <title>[26 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2</title>
@@ -104,8 +104,8 @@
 <guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317707395</guid>
 <pubDate>Wed, 16 Dec 2026 05:59:00 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 28 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 28 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[07 Jan] Power BI Development in the Agentic Era</title>

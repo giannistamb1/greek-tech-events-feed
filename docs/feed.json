@@ -1,7 +1,33 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-20T12:29:18.500691+00:00",
+ "built": "2026-12-20T19:22:15.521403+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/grcpp-athens/events/317811497",
+   "title": "The NSA was right: 20 ways your C++ can be hacked",
+   "link": "https://www.meetup.com/grcpp-athens/events/317811497/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2027-01-19T18:55:00+02:00",
+   "location": "The Golden Age Hotel of Athens, Michalakopoulou 57, Athina 115 28, Greece, Athina, Athina",
+   "summary": "We are happy to announce our next meetup that will be held physically at [The Golden Age Hotel](https://maps.app.goo.gl/1Qp4Dr12HcMTdE437), in Athens. After the talk there will be time for Q&A, food and networking. **🔗 Prerequisites & Target audience 🔗** The talk is aimed at developers who are interested in C++. **🇬🇷 Language 🇬🇧** The talk will be in Greek unless otherwise requested. **🍀 JetBrains license ruffle 🍀** At the end of the event we will ruffle out 2 yearly licenses for a JetBrains IDE. **📃 Agenda 📃** 18:55 - Welcome 19:10 - A message from our sponsor - XM 19:15- \"The NSA was right: 20 ways your C++ can be hacked\" by Dimitris Platis 20:25 - Snacks, kindly offered by XM 🍕 **🎤 About …",
+   "first_seen": "2026-12-20T19:22:15.521403+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/posoi-plironoun-syndromi-gia-to-chatgpt-openai",
+   "title": "Γιατί η OpenAI «μπαίνει μέσα» με 1,2 δισ. χρήστες: Κάτω από 10% πληρώνουν συνδρομή ChatGPT",
+   "link": "https://techmaniacs.gr/posoi-plironoun-syndromi-gia-to-chatgpt-openai/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Το ChatGPT έχει πίσω του ένα τεράστιο κοινό, με 1,2 δισεκατομμύρια εβδομαδιαίους ενεργούς χρήστες, κι όμως λειτουργεί με τεράστιες ζημιές. Ο λόγος είναι απλός, αφού η συντριπτική πλειοψηφία του κοινού δεν είναι διατεθειμένη να πληρώσει για την τεχνητή νοημοσύνη. Η OpenAI δημοσίευσε την πρώτη έκθεση κοινωνικού αντίκτυπού της και σε αυτή επιβεβαιώνει πόσους ενεργούς χρήστες […] The post Γιατί η OpenAI «μπαίνει μέσα» με 1,2 δισ. χρήστες: Κάτω από 10% πληρώνουν συνδρομή ChatGPT appeared first on Techmaniacs .",
+   "first_seen": "2026-12-20T14:59:18+00:00"
+  },
   {
    "key": "url:https://meetup.com/techwomen-cph/events/317655643",
    "title": "From prompting to building - online course",
@@ -55,19 +81,6 @@
    "first_seen": "2026-12-19T23:54:40.270785+00:00"
   },
   {
-   "key": "url:https://techmaniacs.gr/xformat-space-92-ergaleia-entelos-dorean",
-   "title": "xformat.space: 92 εργαλεία μετατροπής και επεξεργασίας αρχείων εντελώς δωρεάν",
-   "link": "https://techmaniacs.gr/xformat-space-92-ergaleia-entelos-dorean/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Το Xformat.space είναι μια δωρεάν διαδικτυακή εργαλειοθήκη που συγκεντρώνει 92 εργαλεία μετατροπής και επεξεργασίας αρχείων απευθείας στον browser. Αυτό που το διαφοροποιεί από άλλα εργαλεία είναι η έμφαση στην ιδιωτικότητα. Τα αρχεία δεν ανεβαίνουν σε κάποιον server, δεν απαιτείται εγγραφή ή παραχώρηση στοιχείων όπως το email, ούτε χρειάζεται εγκατάσταση προγράμματος. Τέλος, δεν χρησιμοποιεί υδατογράφημα (watermark). […] The post xformat.space: 92 εργαλεία μετατροπής και επεξεργασίας αρχείων εντελώς δωρεάν appeared first on Techmaniacs .",
-   "first_seen": "2026-12-19T14:11:22+00:00"
-  },
-  {
    "key": "url:https://techblog.gr/software/paraitithike-apo-tin-google-deepmind-fovoumenos-ai-tsernobil",
    "title": "Παραιτήθηκε από την Google DeepMind φοβούμενος «AI Τσερνόμπιλ»",
    "link": "https://techblog.gr/software/paraitithike-apo-tin-google-deepmind-fovoumenos-ai-tsernobil/",
@@ -92,19 +105,6 @@
    "location": "",
    "summary": "Μετά τις απόπειρες κυβερνοεπιθέσεων που, σύμφωνα με τον Μάνο Μανουσάκη, αποκρούστηκαν, ο ΑΔΜΗΕ ενισχύει την κυβερνοάμυνά του και ετοιμάζει διαγωνισμό για drones που θα επιτηρούν τουλάχιστον 40 σημεία του συστήματος μεταφοράς ηλεκτρικής ενέργειας.",
    "first_seen": "2026-12-19T11:00:40+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/medical-data-science-meetup-group/events/317640636",
-   "title": "MeDS Club: 300 Patients. Or Were They?",
-   "link": "https://www.meetup.com/medical-data-science-meetup-group/events/317640636/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-20T20:00:00+02:00",
-   "location": "Online",
-   "summary": "**Why Cohort** **Analysis Is Essential for Medical AI Startups** Imagine you’re a medical AI startup with an innovative approach to assessing physical function in elderly patients and hundreds of medical records ready for analysis. Sounds like a good starting point, right? Except some patients were tested multiple times, with each examination counted as a different person. And the dataset? A mixture of teenagers, athletes, elderly patients, and people with severe mobility limitations. Suddenly, those hundreds of records don’t look quite as promising. In our next MeDS Club, Dr. Uri Itai will share this real-world experience and explore why cohort analysis is so important in medical AI. We’ll …",
-   "first_seen": "2026-12-19T05:22:36.963914+00:00"
   },
   {
    "key": "url:https://meetup.com/developer-group-ahlen/events/317584508",
@@ -170,32 +170,6 @@
    "location": "",
    "summary": "Με 410 δισ. παραμέτρους, δυνατότητα ταυτόχρονης ακρόασης και ομιλίας αλλά και οριακό προβάδισμα έναντι του Gemini 4 Live της Google στον δείκτη Speech to Speech (86,9 έναντι 86,6), το Thinking Machines Lab της Mira Murati άνοιξε στις ΗΠΑ την περιορισμένη προεπισκόπηση του Inkling Interaction The post Thinking Machines Lab: Πώς η Μίρα Μουράτι κοντράρει τη Google την ώρα που ψάχνει αποτίμηση 40 δισ. δολαρίων appeared first on STARTUPPER .",
    "first_seen": "2026-12-18T14:08:02+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/ai/291327/anthropic-i-ai-entopise-270-pithanous-viologikous-stochous-kai-dinei-eos-100-ekat-dolaria-gia-tin-erevna",
-   "title": "Anthropic: Η AI εντόπισε 270 πιθανούς βιολογικούς στόχους και δίνει έως 100 εκατ. δολάρια για την έρευνα",
-   "link": "https://startupper.gr/ai/291327/anthropic-i-ai-entopise-270-pithanous-viologikous-stochous-kai-dinei-eos-100-ekat-dolaria-gia-tin-erevna/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Έναν κατάλογο 270 βιολογικών αλληλουχιών και ερευνητικών υποθέσεων που εντοπίστηκαν με τη βοήθεια πρακτόρων Τεχνητής Νοημοσύνης (Claude) δημοσίευσε η Anthropic, ανακοινώνοντας παράλληλα χρηματοδότηση έως 100 εκατ. δολάρια για την εργαστηριακή τους επαλήθευση The post Anthropic: Η AI εντόπισε 270 πιθανούς βιολογικούς στόχους και δίνει έως 100 εκατ. δολάρια για την έρευνα appeared first on STARTUPPER .",
-   "first_seen": "2026-12-18T13:27:26+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/news/291276/athenian-nexus-2026-poies-einai-oi-15-startups-pou-diekdikoun-pano-apo-47-ekat-evro",
-   "title": "Athenian Nexus 2026: Ποιες είναι οι 15 startups που διεκδικούν πάνω από 4,7 εκατ. ευρώ",
-   "link": "https://startupper.gr/news/291276/athenian-nexus-2026-poies-einai-oi-15-startups-pou-diekdikoun-pano-apo-47-ekat-evro/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Περισσότεροι από 200 εκπρόσωποι του οικοσυστήματος καινοτομίας έδωσαν το «παρών» στο ACE του ΟΠΑ για την 3η διοργάνωση του Athenian Nexus Investor MeetUp The post Athenian Nexus 2026: Ποιες είναι οι 15 startups που διεκδικούν πάνω από 4,7 εκατ. ευρώ appeared first on STARTUPPER .",
-   "first_seen": "2026-12-18T13:04:59+00:00"
   },
   {
    "key": "url:https://techgear.gr/i-anthropic-chrimatodotei-me-100-ekat-dolaria-peiramatikes-epalitheyseis-270-viologikon-ai-ypotheseon-51800",
@@ -307,8 +281,8 @@
    "link": "https://www.meetup.com/the-ai-business-society/events/317707395/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
    "starts": "2026-12-28T18:00:00+02:00",
    "location": "Online",
    "summary": "You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…",
