@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-21T00:27:11.082195+00:00",
-  "items": 31,
+  "built": "2026-12-21T10:45:14.829005+00:00",
+  "items": 33,
   "sources": [
     {
       "name": "Meetup — Athens tech",
@@ -47,7 +47,7 @@
     {
       "name": "Startupper",
       "fetched": 10,
-      "kept": 2,
+      "kept": 3,
       "error": ""
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "Naftemporiki",
       "fetched": 30,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
@@ -88,8 +88,8 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 149,
-      "kept": 3,
+      "fetched": 91,
+      "kept": 1,
       "error": ""
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Techblog",
       "fetched": 20,
-      "kept": 2,
+      "kept": 3,
       "error": ""
     },
     {
