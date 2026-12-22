@@ -6,25 +6,25 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 02:42:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:23:31 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
-<title>[11 Jan] Women On the RISE Speed Networking</title>
-<link>https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316269584/</link>
-<guid isPermaLink="false">url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316269584</guid>
-<pubDate>Mon, 21 Dec 2026 21:07:32 +0000</pubDate>
+<title>[23 Dec] The Quick Video Edit: An AI Workflow for Busy Owners [ONLINE]</title>
+<link>https://www.meetup.com/the-ai-business-society/events/317849693/</link>
+<guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317849693</guid>
+<pubDate>Tue, 22 Dec 2026 10:23:31 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 11 January 2027, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 23 December 2026, 22:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Most business videos don't need hours of polish. They need a clean, quick edit. We'll show business owners in London how Claude can take most of the editing work off their plate, with real examples on screen. **What we'll cover:** • Turning customer questions into video ideas • Turning a raw phone clip into a short video you can post • Turning one recording into several short clips • Using Claude to write titles, descriptions and hashtags • Using Claude to plan, script and caption your videos • How to get the editing done for you **Format:** 45 minutes online, with screen demos of each step from raw clip to finished video. **Who it's for:** owners in London who want to post more video withou…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[31 Dec] Rust Hack and Learn</title>
-<link>https://www.meetup.com/rust-berlin/events/317328460/</link>
-<guid isPermaLink="false">url:https://meetup.com/rust-berlin/events/317328460</guid>
-<pubDate>Mon, 21 Dec 2026 21:07:32 +0000</pubDate>
+<title>[26 Dec] Hack The Box Meetup: Jordan #09</title>
+<link>https://www.meetup.com/hack-the-box-meetup-amman-jo/events/317910031/</link>
+<guid isPermaLink="false">url:https://meetup.com/hack-the-box-meetup-amman-jo/events/317910031</guid>
+<pubDate>Tue, 22 Dec 2026 10:23:31 +0000</pubDate>
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 31 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;This event is happening online! Check all instructions on our website: https://berline.rs/ \-\-\- Rust is a language empowering everyone to build reliable and efficient software. Let's meet for open hacking and (co)-learning in our bi-weekly learning group! Everyone is welcome. Rusties of all skill levels meet and hack on cool Rust stuff. Please bring a computer. Bring your ideas, questions &amp;amp; projects and let’s meet. * What did you work on this week? * What problems did you solve this week with Rust? * Are you just learning Rust and want some topic explained? * Found an interesting crate you want to talk about? Feel free to join and drop out at any point. Everyone is invited to join us, no t…&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 12:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join us in the meetup for HackTheBox Jordan community! This meetup will be online in the HTB Jordan Discord Server. We will be solving some labs, have a deep-dive about HTB Academy and do some giveways. See you there!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[25 Dec] United in Techno - XMAS Return</title>
@@ -63,15 +63,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 11 January 2027, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;In this first session, we set everything up together and build something small. **What happens** * We set up an AI agent (Claude Code) in a folder it can't leave. Then you try to break it yourself, and see that it holds. * We build your first small thing together, in plain words. * You leave with the setup on your own computer, ready to keep going. **Who it's for** Anyone curious. No coding skills needed. What you need * A laptop or desktop running on Mac, Windows or Linux * A paid Claude plan (Claude Code comes with it) As it is with any AI environment: what the AI reads is sent to a company (in this case: Anthropic). So we only work with things that aren't private.&lt;/p&gt;</description>
 </item>
 <item>
-<title>[06 Jan] Online Networking for Woman in Tech (Europe)</title>
-<link>https://www.meetup.com/woman-in-technogy-barcelona/events/316661392/</link>
-<guid isPermaLink="false">url:https://meetup.com/woman-in-technogy-barcelona/events/316661392</guid>
-<pubDate>Mon, 21 Dec 2026 00:27:11 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 06 January 2027, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**Event Summary** 5 minutes. Two women. One spark. Online. Rotate through 1-on-1 video conversations with 15+ women in tech and find your next partner, mentor, co-founder, or collaborator, from wherever you are. **Description** Want to meet interesting women in tech without the pressure, and without leaving home? This is online speed networking: a gentle, human format where you have 1-on-1 conversations with women you’d actually want to know. No pitches. No performing. Just real talks with real people. **How it works:** We all meet in a group video call to say hello and set the tone. Then the platform pairs you with another woman in a private video room. You have 5 minutes to talk. Ask each …&lt;/p&gt;</description>
-</item>
-<item>
 <title>[19 Jan] The NSA was right: 20 ways your C++ can be hacked</title>
 <link>https://www.meetup.com/grcpp-athens/events/317811497/</link>
 <guid isPermaLink="false">url:https://meetup.com/grcpp-athens/events/317811497</guid>
@@ -108,13 +99,13 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[26 Dec] Founders Running Club :: Athens</title>
-<link>https://www.eventbrite.com/e/founders-running-club-athens-tickets-1977914482461</link>
-<guid isPermaLink="false">url:https://eventbrite.com/e/founders-running-club-athens-tickets-1977914482461</guid>
-<pubDate>Sat, 19 Dec 2026 23:54:40 +0000</pubDate>
-<category>Eventbrite</category>
-<source url="https://www.eventbrite.com/d/greece--athens/startup/">Eventbrite — Athens startups</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; SuiHub Athens, 22 Agiou Markou, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Athens startups · Eventbrite&lt;/p&gt;&lt;p&gt;Global community and weekly runs for founders, investors, operators and creators. SF, Dubai, Cape Town, London, São Paulo and 55+ cities&lt;/p&gt;</description>
+<title>[22 Dec] Open-source AI contribution clinic: reproduce, review and improve</title>
+<link>https://www.meetup.com/aumos-amsterdam-ai-builders-open-source/events/317480871/</link>
+<guid isPermaLink="false">url:https://meetup.com/aumos-amsterdam-ai-builders-open-source/events/317480871</guid>
+<pubDate>Sat, 19 Dec 2026 19:08:40 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 22 December 2026, 20:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;A live, interactive AumOS session, open to everyone. Level: engineering / open source &amp;amp; research. **What you will do:** Turn a technical question into a small, attributable and reproducible contribution proposal. **Prerequisites:** Bring a public issue, documentation problem or small experiment; beginners can use a guided documentation track. **Take-away:** Reproduction note or draft contribution with setup, expected behavior, observed behavior and limits. **Format:** 90 minutes, live online, with a worked example, exercise, discussion and questions. Free and open to everyone, wherever you are. The online room link is shared with everyone who RSVPs, and Meetup shows the start time in your ow…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[26 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2</title>
@@ -122,8 +113,8 @@
 <guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584508</guid>
 <pubDate>Sat, 19 Dec 2026 05:22:36 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app. Week 2: Stateful Agent Backends with Serverpod &amp;amp; Gemini 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 26, 2026 📍 Location: ONLINE 💻 What to Expect in Week 2: An AI agent without a real backend is trapped in a temporary chat window—to do meaningful work in production, AI Agents need persistent database state, structured schemas, secure API secret management, and typed server endpoints. Continuing our shared 4-week multi-agent ap…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app. Week 2: Stateful Agent Backends with Serverpod &amp;amp; Gemini 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 26, 2026 📍 Location: ONLINE 💻 What to Expect in Week 2: An AI agent without a real backend is trapped in a temporary chat window—to do meaningful work in production, AI Agents need persistent database state, structured schemas, secure API secret management, and typed server endpoints. Continuing our shared 4-week multi-agent ap…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[16 Jun] ISA OT Cybersecurity Summit</title>
@@ -162,15 +153,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 28 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[20 Jan] Open Innovation Lab: Ανοιχτή Καινοτομία – Παγκόσμια Γνώση – Τοπική Παραγωγή</title>
-<link>https://www.eventbrite.com/e/open-innovation-lab-registration-2006111844530</link>
-<guid isPermaLink="false">url:https://eventbrite.com/e/open-innovation-lab-registration-2006111844530</guid>
-<pubDate>Tue, 15 Dec 2026 12:02:50 +0000</pubDate>
-<category>Eventbrite</category>
-<source url="https://www.eventbrite.com/d/greece/business--events/">Eventbrite — Greece business (tech-filtered)</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 20 January 2027, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; JOIST Innovation Space Ioannina, 1 Leoforos Konstantinoupoleos, Ioannina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece business (tech-filtered) · Eventbrite&lt;/p&gt;&lt;p&gt;Ανακαλύψτε την ανοιχτή καινοτομία και τις εφαρμογές της στην επιχειρηματικότητα και την τοπική παραγωγή.&lt;/p&gt;</description>
-</item>
-<item>
 <title>[07 Jan] Power BI Development in the Agentic Era</title>
 <link>https://www.meetup.com/microsoft-power-bi-uk/events/317628672/</link>
 <guid isPermaLink="false">url:https://meetup.com/microsoft-power-bi-uk/events/317628672</guid>
@@ -185,17 +167,8 @@
 <guid isPermaLink="false">url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804</guid>
 <pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing &amp;amp; AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[14 Jan] ΑΝΙΧΝΕΥΤΕΣ ΤΗΣ ΤΕΧΝΗΣ ΤΟΥ ΔΙΑΣΤΗΜΑΤΟΣ</title>
-<link>https://www.eventbrite.com/e/1993436281580</link>
-<guid isPermaLink="false">url:https://eventbrite.com/e/1993436281580</guid>
-<pubDate>Wed, 09 Dec 2026 21:13:35 +0000</pubDate>
-<category>Eventbrite</category>
-<source url="https://www.eventbrite.com/d/greece/science-and-tech--events/">Eventbrite — Greece science &amp; tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 14 January 2027, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; NCSR Demokritos, Patriarchou Grigoriou E, Agia Paraskevi&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece science &amp;amp; tech · Eventbrite&lt;/p&gt;&lt;p&gt;90’ ΔΗΜΙΟΥΡΓΙΚΗ ΔΡΑΣΗ ΟΠΟΥ ΕΠΙΣΤΗΜΗ ΚΑΙ ΤΕΧΝΗ ΣΥΝΔΥΑΖΟΝΤΑΙ ΓΙΑ ΝΑ ΑΝΑΚΑΛΥΨΟΥΜΕ ΤΟ ΑΟΡΑΤΟ ΣΥΜΠΑΝ – ΚΑΘΕ ΠΕΜΠΤΗ, ΓΙΑ ΜΑΘΗΤΕΣ Γ’-Ε’ ΔΗΜΟΤΙΚΟΥ.&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing &amp;amp; AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[29 Dec] First event: Humanoids</title>
@@ -207,24 +180,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 29 December 2026, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Flantza_cafebar, Mavili 21, Thessaloniki 546 30, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;This is the first event ever! Let's kickstart this with a bang! The hot topic will be Humanoid Robots. How soon are they coming? Are you getting one? It's going to be an open topic with a small introduction and then drinks and socializing. If you are bringing people, let them join the group first. The group is specifically for people interested in the future in different ways, artists are welcome too. \*This isn't a developer event. Talk about programming, jobs hunting and business networking are discouraged\*.&lt;/p&gt;</description>
 </item>
 <item>
-<title>[06 Jan] HUSTLE Athens Entrepreneur Networking Event</title>
-<link>https://www.eventbrite.co.uk/e/hustle-athens-entrepreneur-networking-event-tickets-1999940532971</link>
-<guid isPermaLink="false">url:https://eventbrite.co.uk/e/hustle-athens-entrepreneur-networking-event-tickets-1999940532971</guid>
-<pubDate>Thu, 12 Nov 2026 20:00:18 +0000</pubDate>
-<category>Eventbrite</category>
-<source url="https://www.eventbrite.com/d/greece/business--events/">Eventbrite — Greece business (tech-filtered)</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 06 January 2027, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; The Lazy Bulldog Pub, Orfeos &amp;amp; Persefonis, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece business (tech-filtered) · Eventbrite&lt;/p&gt;&lt;p&gt;HUSTLE London Liverpool St Entrepreneur Networking Event&lt;/p&gt;</description>
-</item>
-<item>
-<title>[06 Jan] Property Deal Network Athens - PDN - Property Networking Event</title>
-<link>https://www.eventbrite.co.uk/e/property-deal-network-athens-pdn-property-networking-event-tickets-1999781210433</link>
-<guid isPermaLink="false">url:https://eventbrite.co.uk/e/property-deal-network-athens-pdn-property-networking-event-tickets-1999781210433</guid>
-<pubDate>Thu, 12 Nov 2026 20:00:18 +0000</pubDate>
-<category>Eventbrite</category>
-<source url="https://www.eventbrite.com/d/greece/business--events/">Eventbrite — Greece business (tech-filtered)</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 06 January 2027, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; The Lazy Bulldog Pub, Orfeos &amp;amp; Persefonis, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece business (tech-filtered) · Eventbrite&lt;/p&gt;&lt;p&gt;Free monthly real estate investor networking meetup in Athens. Bring a deal, find capital, JV partners, agents, lenders, developers.&lt;/p&gt;</description>
-</item>
-<item>
 <title>[19 Jul] JCrete</title>
 <link>https://dev.events/conferences/j-crete-uturo1ip</link>
 <guid isPermaLink="false">url:https://dev.events/conferences/j-crete-uturo1ip</guid>
@@ -232,15 +187,6 @@
 <category>Conferences &amp; expos</category>
 <source url="https://dev.events/EU/GR/tech">dev.events — Greece</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 19 July 2027, 03:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Crete, Greece, Crete&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; dev.events — Greece · Conferences &amp;amp; expos&lt;/p&gt;&lt;p&gt;Tech conference in Crete, Greece&lt;/p&gt;</description>
-</item>
-<item>
-<title>[19 Jun] HXG Expo 2027</title>
-<link>https://www.eventbrite.co.uk/e/hxg-expo-2027-tickets-1976718613585</link>
-<guid isPermaLink="false">url:https://eventbrite.co.uk/e/hxg-expo-2027-tickets-1976718613585</guid>
-<pubDate>Thu, 08 Oct 2026 10:58:00 +0000</pubDate>
-<category>Eventbrite</category>
-<source url="https://www.eventbrite.com/d/greece/business--events/">Eventbrite — Greece business (tech-filtered)</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 19 June 2027, 00:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mediterranean Exhibition Centre, Lavriou 301, Athina&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Eventbrite — Greece business (tech-filtered) · Eventbrite&lt;/p&gt;&lt;p&gt;HXG Expo 2027 is the ultimate in-person hangout for tech lovers and innovators to connect and explore new ideas!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[20 May] The Principal Dev – Masterclass for Tech Leads</title>

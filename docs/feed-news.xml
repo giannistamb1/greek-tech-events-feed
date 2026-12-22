@@ -6,16 +6,70 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 02:42:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:23:31 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
-<title>AKTOR: Οριακή αύξηση της short θέσης της Qube, παραμένει χαμηλότερα από τα επίπεδα της 9ης Δεκεμβρίου</title>
-<link>https://businessvoice.gr/news/1007605/aktor-qube-research-short-thesi-dekemvrios-2026/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/news/1007605/aktor-qube-research-short-thesi-dekemvrios-2026</guid>
-<pubDate>Mon, 21 Dec 2026 21:30:39 +0000</pubDate>
+<title>Χριστούγεννα χωρίς κρατήσεις: Έξι αποδράσεις τελευταίας στιγμής από την Αθήνα που δεν απαιτούν διανυκτέρευση</title>
+<link>https://businessvoice.gr/life/1007861/christougenna-2026-apodraseis-teleftaias-stigmis-apo-athina/</link>
+<guid isPermaLink="false">url:https://businessvoice.gr/life/1007861/christougenna-2026-apodraseis-teleftaias-stigmis-apo-athina</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:49 +0000</pubDate>
 <category>Business &amp; tech media</category>
 <source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Στο 0,80901% διαμορφώθηκε η καθαρή αρνητική θέση στην AKTOR στις 18 Δεκεμβρίου, έναντι 0,79348% την προηγούμενη ημέρα. Η μεταβολή παραμένει περιορισμένη, με την έκθεση του επενδυτικού οίκου να υπολείπεται των επιπέδων της 9ης Δεκεμβρίου 2026.&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Το τριήμερο των Χριστουγέννων προσφέρει ευκαιρίες για μικρές αποδράσεις από την Αθήνα, ακόμη και χωρίς προγραμματισμό εβδομάδων. Παραθαλάσσιες διαδρομές, ιστορικές πόλεις, φυσικά τοπία και εορταστικές εκδηλώσεις συνθέτουν έξι διαφορετικές προτάσεις, με επιλογές για οικογένειες, ζευγάρια και παρέες της τελευταίας στιγμής.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Data centers: Τα όρια των τραπεζών και το νέο χρηματοδοτικό μοντέλο της τεχνητής νοημοσύνης</title>
+<link>https://businessvoice.gr/oikonomia/1007708/data-centers-ai-financing-rba-blackstone-aws/</link>
+<guid isPermaLink="false">url:https://businessvoice.gr/oikonomia/1007708/data-centers-ai-financing-rba-blackstone-aws</guid>
+<pubDate>Tue, 22 Dec 2026 09:56:04 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.emea.gr/feed/">EMEA.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Τα πρακτικά της κεντρικής τράπεζας της Αυστραλίας και η συμφωνία της Blackstone με την AWS αναδεικνύουν δύο διαφορετικές πλευρές της χρηματοδότησης των υποδομών τεχνητής νοημοσύνης, καθώς η τραπεζική έκθεση, η μόχλευση και η αναζήτηση εναλλακτικών κεφαλαίων αποκτούν ολοένα μεγαλύτερη σημασία.&lt;/p&gt;</description>
+</item>
+<item>
+<title>EcoLog: Infrastructure key to developing the liquid hydrogen market</title>
+<link>https://www.naftemporiki.gr/english/2206669/ecolog-infrastructure-key-to-developing-the-liquid-hydrogen-market/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=ecolog-infrastructure-key-to-developing-the-liquid-hydrogen-market</link>
+<guid isPermaLink="false">url:https://naftemporiki.gr/english/2206669/ecolog-infrastructure-key-to-developing-the-liquid-hydrogen-market</guid>
+<pubDate>Tue, 22 Dec 2026 09:53:11 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.naftemporiki.gr/feed/">Naftemporiki</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Naftemporiki · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;EcoLog, the company controlled by Peter Livanos, highlighted the prospects for the liquid hydrogen market and the need to develop appropriate infrastructure during European Hydrogen Week. As the company’s CEO,… EcoLog: Infrastructure key to developing the liquid hydrogen market - Η ΝΑΥΤΕΜΠΟΡΙΚΗ&lt;/p&gt;</description>
+</item>
+<item>
+<title>«Σήμερα αποχωρίζεται η OpenAI από την κόρη»</title>
+<link>https://www.naftemporiki.gr/opinion/2206097/simera-apochorizetai-i-openai-apo-tin-kori/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=simera-apochorizetai-i-openai-apo-tin-kori</link>
+<guid isPermaLink="false">url:https://naftemporiki.gr/opinion/2206097/simera-apochorizetai-i-openai-apo-tin-kori</guid>
+<pubDate>Tue, 22 Dec 2026 09:39:41 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.naftemporiki.gr/feed/">Naftemporiki</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Naftemporiki · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;«Μόλις τελειώσω με τη δουλειά». Έτσι μεταθέτουμε ένα δείπνο, μια επίσκεψη, ένα Σαββατοκύριακο με την οικογένεια. Στο εργαστήριο της OpenAI, ο επικεφαλής μιας ομάδας AI agents αντέστρεψε τη σειρά. Η… «Σήμερα αποχωρίζεται η OpenAI από την κόρη» - Η ΝΑΥΤΕΜΠΟΡΙΚΗ&lt;/p&gt;</description>
+</item>
+<item>
+<title>Υποκλοπές: Τα έγγραφα για την ΕΥΠ που κατέθεσε η πλευρά Ντίλιαν – Στο δικαστήριο καλούνται 59 πρόσωπα</title>
+<link>https://www.fortunegreece.com/article/ipoklopes-ta-engrafa-gia-tin-efp-pou-katethese-i-plevra-ntilian-sto-dikastirio-kalountai-59-prosopa/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/ipoklopes-ta-engrafa-gia-tin-efp-pou-katethese-i-plevra-ntilian-sto-dikastirio-kalountai-59-prosopa</guid>
+<pubDate>Tue, 22 Dec 2026 09:00:46 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με την κατάθεση του πρώην διοικητή της ΕΥΠ, Παναγιώτη Κοντολέοντος, και την προσκόμιση εγγράφων από την πλευρά του Ταλ Ντίλιαν συνεχίστηκε η δευτεροβάθμια δίκη για τις υποκλοπές μέσω Predator. Το δικαστήριο καλεί 59 πρόσωπα που φέρονται να είχαν στοχοποιηθεί με το λογισμικό, ενώ ο ιδρυτής της Intellexa καλείται αύριο στην Εισαγγελία του Αρείου Πάγου.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Οι Χριστουγεννιάτικες προσφορές σε κινητή, σταθερή και τηλεόραση στην Ελλάδα</title>
+<link>https://techmaniacs.gr/oi-christoygenniatikes-prosfores-se-kiniti-statheri-kai-tileorasi-stin-ellada/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/oi-christoygenniatikes-prosfores-se-kiniti-statheri-kai-tileorasi-stin-ellada</guid>
+<pubDate>Tue, 22 Dec 2026 08:46:43 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Οι πάροχοι σταθερής και κινητής τηλεφωνίας έχουν παρουσιάσει τώρα για τα Χριστούγεννα τις προσφορές τους σε κινητή, σταθερή και ίντερνετ, δίνοντάς μας είτε απεριόριστα λεπτά ομιλίας, είτε δωρεάν συνδρομητική τηλεόραση, είτε απεριόριστα δεδομένα. Μέσω αυτών, οι περισσότεροι χρήστες στην Ελλάδα μπορούν να έχουν δωρεάν παροχές τώρα τα Χριστούγεννα. Ποιος πάροχος όμως δίνει πραγματικά δωρεάν απεριόριστα […] The post Οι Χριστουγεννιάτικες προσφορές σε κινητή, σταθερή και τηλεόραση στην Ελλάδα appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ακίνητα: Στοχευμένο ενδιαφέρον και θετικές προοπτικές - Στεγαστικό πρόβλημα «βλέπει» η ΤτΕ</title>
+<link>https://www.insider.gr/real-estate/437684/akinita-stoheymeno-endiaferon-kai-thetikes-prooptikes-stegastiko-problima-blepei</link>
+<guid isPermaLink="false">url:https://insider.gr/real-estate/437684/akinita-stoheymeno-endiaferon-kai-thetikes-prooptikes-stegastiko-problima-blepei</guid>
+<pubDate>Tue, 22 Dec 2026 05:22:23 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.insider.gr/rss.xml">Insider.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Insider.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Τι αναφέρει η ΤτΕ στην έκθεσή της για το εγχώριο real estate, τις τιμές, το επενδυτικό ενδιαφέρον, τ...&lt;/p&gt;</description>
 </item>
 <item>
 <title>Proton Translate: Η απάντηση στο Google Translate με δωρεάν μετάφραση σε 75 γλώσσες, κρυπτογράφηση και Lumo AI</title>
@@ -108,15 +162,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Νέο συναγερμό για την ασφάλεια των αυτόνομων συστημάτων Τεχνητής Νοημοσύνης προκαλεί η προκαταρκτική έκθεση της OpenAI, η οποία αναγκάστηκε να αναστείλει το πειραματικό μοντέλο EIM1 The post OpenAI: Τράβηξε την πρίζα σε πείραμα με AI agents που έφτιαξαν «κόρη» και έκαναν γάμο appeared first on STARTUPPER .&lt;/p&gt;</description>
 </item>
 <item>
-<title>ΕΣΠΑ STEP και Defence: 40 εκατ. ευρώ για νέες μεσαίες και μεγάλες επιχειρήσεις εκτός Αττικής, αιτήσεις από 23 Δεκεμβρίου</title>
-<link>https://startupper.gr/news/291591/espa-step-kai-defence-40-ekat-evro-gia-nees-mesaies-kai-megales-epicheiriseis-ektos-attikis-aitiseis-apo-23-dekemvriou/</link>
-<guid isPermaLink="false">url:https://startupper.gr/news/291591/espa-step-kai-defence-40-ekat-evro-gia-nees-mesaies-kai-megales-epicheiriseis-ektos-attikis-aitiseis-apo-23-dekemvriou</guid>
-<pubDate>Mon, 21 Dec 2026 07:40:10 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Υπεγράφη η πρόσκληση νέας δράσης ΕΣΠΑ «Ανταγωνιστικότητα 2021-2027» με δημόσια δαπάνη 40 εκατ. ευρώ για νέες και υπό σύσταση μεσαίες και μεγάλες επιχειρήσεις σε τομείς Στρατηγικών Τεχνολογιών για την Ευρώπη και Άμυνας και Ασφάλειας. Την προκήρυξη υπέγραψε ο αναπληρωτής υπουργός Εθνικής Οικονομίας και Οικονομικών Νίκος Παπαθανάσης. Η δράση καλύπτει όλη τη χώρα εκτός περιφέρειας Αττικής. […] The post ΕΣΠΑ STEP και Defence: 40 εκατ. ευρώ για νέες μεσαίες και μεγάλες επιχειρήσεις εκτός Αττικής, αιτήσεις από 23 Δεκεμβρίου appeared first on STARTUPPER .&lt;/p&gt;</description>
-</item>
-<item>
 <title>Κενό στο Gemini έστελνε τους τίτλους των συνομιλιών σου σε όλους</title>
 <link>https://techblog.gr/software/keno-sto-gemini-estelne-tous-titlous-ton-synomilion-sou-se-olous/</link>
 <guid isPermaLink="false">url:https://techblog.gr/software/keno-sto-gemini-estelne-tous-titlous-ton-synomilion-sou-se-olous</guid>
@@ -124,24 +169,6 @@
 <category>Tech media</category>
 <source url="https://techblog.gr/feed/">Techblog</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Διαρροή Gemini: Τίτλοι συνομιλιών χρηστών ορατοί σε οποιονδήποτε, χωρίς σύνδεση. Η Google το έκλεισε και έδωσε 31.337 δολάρια στον ερευνητή. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Κενό στο Gemini έστελνε τους τίτλους των συνομιλιών σου σε όλους )&lt;/p&gt;</description>
-</item>
-<item>
-<title>Από την ασπρόμαυρη TV του 1973 στο AI: Η Samsung στη CES 2027</title>
-<link>https://techblog.gr/homecinema/apo-tin-aspromavri-tv-tou-1973-sto-ai-i-samsung-sti-ces-2027/</link>
-<guid isPermaLink="false">url:https://techblog.gr/homecinema/apo-tin-aspromavri-tv-tou-1973-sto-ai-i-samsung-sti-ces-2027</guid>
-<pubDate>Mon, 21 Dec 2026 06:19:26 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techblog.gr/feed/">Techblog</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techblog · Tech media&lt;/p&gt;&lt;p&gt;Samsung The First Look 2027: Η παρουσίαση των νέων τηλεοράσεων γίνεται στις 4 Ιανουαρίου 2027 στο Λας Βέγκας, δύο μέρες πριν από τη CES 2027. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Από την ασπρόμαυρη TV του 1973 στο AI: Η Samsung στη CES 2027 )&lt;/p&gt;</description>
-</item>
-<item>
-<title>ΑΔΜΗΕ: Ενισχύει την κυβερνοάμυνα και σχεδιάζει επιτήρηση με drones σε τουλάχιστον 40 εγκαταστάσεις</title>
-<link>https://www.fortunegreece.com/article/admie-enisxiei-tin-kivernoamina-kai-sxediazei-epitirisi-me-drones-se-toulaxiston-40-egkatastaseis/</link>
-<guid isPermaLink="false">url:https://fortunegreece.com/article/admie-enisxiei-tin-kivernoamina-kai-sxediazei-epitirisi-me-drones-se-toulaxiston-40-egkatastaseis</guid>
-<pubDate>Sat, 19 Dec 2026 11:00:40 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Μετά τις απόπειρες κυβερνοεπιθέσεων που, σύμφωνα με τον Μάνο Μανουσάκη, αποκρούστηκαν, ο ΑΔΜΗΕ ενισχύει την κυβερνοάμυνά του και ετοιμάζει διαγωνισμό για drones που θα επιτηρούν τουλάχιστον 40 σημεία του συστήματος μεταφοράς ηλεκτρικής ενέργειας.&lt;/p&gt;</description>
 </item>
 <item>
 <title>ΗΔΥΚΑ: Χωρίς χρέωση για τα διαγνωστικά εργαστήρια το Ψηφιακό Αποθετήριο εξετάσεων</title>
