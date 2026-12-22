@@ -1,7 +1,20 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-21T21:07:32.280761+00:00",
+ "built": "2026-12-22T02:42:50.754197+00:00",
  "items": [
+  {
+   "key": "url:https://businessvoice.gr/news/1007605/aktor-qube-research-short-thesi-dekemvrios-2026",
+   "title": "AKTOR: Οριακή αύξηση της short θέσης της Qube, παραμένει χαμηλότερα από τα επίπεδα της 9ης Δεκεμβρίου",
+   "link": "https://businessvoice.gr/news/1007605/aktor-qube-research-short-thesi-dekemvrios-2026/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Στο 0,80901% διαμορφώθηκε η καθαρή αρνητική θέση στην AKTOR στις 18 Δεκεμβρίου, έναντι 0,79348% την προηγούμενη ημέρα. Η μεταβολή παραμένει περιορισμένη, με την έκθεση του επενδυτικού οίκου να υπολείπεται των επιπέδων της 9ης Δεκεμβρίου 2026.",
+   "first_seen": "2026-12-21T21:30:39+00:00"
+  },
   {
    "key": "url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316269584",
    "title": "Women On the RISE Speed Networking",
@@ -172,32 +185,6 @@
    "first_seen": "2026-12-21T14:16:18+00:00"
   },
   {
-   "key": "url:https://insider.gr/market-news/437675/brabeio-elliniki-axia-2026-ston-ofet-diakrithike-gia-ti-farmakeytiki-kainotomia",
-   "title": "Βραβείο ΕΛΛΗΝΙΚΗ ΑΞΙΑ 2026 στον ΟΦΕΤ: Διακρίθηκε για τη φαρμακευτική καινοτομία &amp; τη βιομηχανική παραγωγή",
-   "link": "https://www.insider.gr/market-news/437675/brabeio-elliniki-axia-2026-ston-ofet-diakrithike-gia-ti-farmakeytiki-kainotomia",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Insider.gr",
-   "source_url": "https://www.insider.gr/rss.xml",
-   "starts": null,
-   "location": "",
-   "summary": "Για την ανάδειξη της ελληνικής φαρμακευτικής καινοτομίας, τη διασύνδεση της επιστημονικής έρευνας με...",
-   "first_seen": "2026-12-21T12:56:35+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/vodafone-nea-technologia-keraion-stin-ellada-yposchetai-kalyteres-tachytites-se-ores-aichmis",
-   "title": "Vodafone: Νέα τεχνολογία κεραιών στην Ελλάδα υπόσχεται καλύτερες ταχύτητες σε ώρες αιχμής",
-   "link": "https://techmaniacs.gr/vodafone-nea-technologia-keraion-stin-ellada-yposchetai-kalyteres-tachytites-se-ores-aichmis/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Σε μεγάλα αστικά κέντρα, όπως η Αθήνα, αλλά και κοντά σε χώρους εκδηλώσεων ή μεγάλων συναυλιών, παρατηρείται ένα παράδοξο στα δίκτυα κινητής. Το κινητό μπορεί να εμφανίζει ικανοποιητικό σήμα, όμως οι απότομες αιχμές στη ζήτηση επηρεάζουν τους σταθμούς βάσης, οι οποίοι δεν μπορούν να μετακινήσουν τη χωρητικότητά τους εκεί όπου συγκεντρώνεται το πλήθος. Αυτό το […] The post Vodafone: Νέα τεχνολογία κεραιών στην Ελλάδα υπόσχεται καλύτερες ταχύτητες σε ώρες αιχμής appeared first on Techmaniacs .",
-   "first_seen": "2026-12-21T12:07:53+00:00"
-  },
-  {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317792094",
    "title": "🌙Thuersday social night|Meet new people in Athens@ Mint Bar 🔥",
    "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317792094/",
@@ -341,6 +328,19 @@
    "first_seen": "2026-12-19T23:54:40.270785+00:00"
   },
   {
+   "key": "url:https://eventbrite.com/e/founders-running-club-athens-tickets-1977914482461",
+   "title": "Founders Running Club :: Athens",
+   "link": "https://www.eventbrite.com/e/founders-running-club-athens-tickets-1977914482461",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Athens startups",
+   "source_url": "https://www.eventbrite.com/d/greece--athens/startup/",
+   "starts": "2026-12-26T00:00:00+02:00",
+   "location": "SuiHub Athens, 22 Agiou Markou, Athina",
+   "summary": "Global community and weekly runs for founders, investors, operators and creators. SF, Dubai, Cape Town, London, São Paulo and 55+ cities",
+   "first_seen": "2026-12-19T23:54:40.270785+00:00"
+  },
+  {
    "key": "url:https://fortunegreece.com/article/admie-enisxiei-tin-kivernoamina-kai-sxediazei-epitirisi-me-drones-se-toulaxiston-40-egkatastaseis",
    "title": "ΑΔΜΗΕ: Ενισχύει την κυβερνοάμυνα και σχεδιάζει επιτήρηση με drones σε τουλάχιστον 40 εγκαταστάσεις",
    "link": "https://www.fortunegreece.com/article/admie-enisxiei-tin-kivernoamina-kai-sxediazei-epitirisi-me-drones-se-toulaxiston-40-egkatastaseis/",
@@ -432,6 +432,19 @@
    "first_seen": "2026-12-16T05:59:00.601733+00:00"
   },
   {
+   "key": "url:https://eventbrite.com/e/open-innovation-lab-registration-2006111844530",
+   "title": "Open Innovation Lab: Ανοιχτή Καινοτομία – Παγκόσμια Γνώση – Τοπική Παραγωγή",
+   "link": "https://www.eventbrite.com/e/open-innovation-lab-registration-2006111844530",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Greece business (tech-filtered)",
+   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
+   "starts": "2027-01-20T00:00:00+02:00",
+   "location": "JOIST Innovation Space Ioannina, 1 Leoforos Konstantinoupoleos, Ioannina",
+   "summary": "Ανακαλύψτε την ανοιχτή καινοτομία και τις εφαρμογές της στην επιχειρηματικότητα και την τοπική παραγωγή.",
+   "first_seen": "2026-12-15T12:02:50.471395+00:00"
+  },
+  {
    "key": "url:https://meetup.com/microsoft-power-bi-uk/events/317628672",
    "title": "Power BI Development in the Agentic Era",
    "link": "https://www.meetup.com/microsoft-power-bi-uk/events/317628672/",
@@ -458,6 +471,19 @@
    "first_seen": "2026-12-11T23:39:32.167345+00:00"
   },
   {
+   "key": "url:https://eventbrite.com/e/1993436281580",
+   "title": "ΑΝΙΧΝΕΥΤΕΣ ΤΗΣ ΤΕΧΝΗΣ ΤΟΥ ΔΙΑΣΤΗΜΑΤΟΣ",
+   "link": "https://www.eventbrite.com/e/1993436281580",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Greece science & tech",
+   "source_url": "https://www.eventbrite.com/d/greece/science-and-tech--events/",
+   "starts": "2027-01-14T00:00:00+02:00",
+   "location": "NCSR Demokritos, Patriarchou Grigoriou E, Agia Paraskevi",
+   "summary": "90’ ΔΗΜΙΟΥΡΓΙΚΗ ΔΡΑΣΗ ΟΠΟΥ ΕΠΙΣΤΗΜΗ ΚΑΙ ΤΕΧΝΗ ΣΥΝΔΥΑΖΟΝΤΑΙ ΓΙΑ ΝΑ ΑΝΑΚΑΛΥΨΟΥΜΕ ΤΟ ΑΟΡΑΤΟ ΣΥΜΠΑΝ – ΚΑΘΕ ΠΕΜΠΤΗ, ΓΙΑ ΜΑΘΗΤΕΣ Γ’-Ε’ ΔΗΜΟΤΙΚΟΥ.",
+   "first_seen": "2026-12-09T21:13:35.351622+00:00"
+  },
+  {
    "key": "url:https://meetup.com/club-futuristico-thessaloniki/events/317159503",
    "title": "First event: Humanoids",
    "link": "https://www.meetup.com/club-futuristico-thessaloniki/events/317159503/",
@@ -471,6 +497,32 @@
    "first_seen": "2026-11-20T20:28:25.970676+00:00"
   },
   {
+   "key": "url:https://eventbrite.co.uk/e/hustle-athens-entrepreneur-networking-event-tickets-1999940532971",
+   "title": "HUSTLE Athens Entrepreneur Networking Event",
+   "link": "https://www.eventbrite.co.uk/e/hustle-athens-entrepreneur-networking-event-tickets-1999940532971",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Greece business (tech-filtered)",
+   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
+   "starts": "2027-01-06T00:00:00+02:00",
+   "location": "The Lazy Bulldog Pub, Orfeos & Persefonis, Athens",
+   "summary": "HUSTLE London Liverpool St Entrepreneur Networking Event",
+   "first_seen": "2026-11-12T20:00:18.247254+00:00"
+  },
+  {
+   "key": "url:https://eventbrite.co.uk/e/property-deal-network-athens-pdn-property-networking-event-tickets-1999781210433",
+   "title": "Property Deal Network Athens - PDN - Property Networking Event",
+   "link": "https://www.eventbrite.co.uk/e/property-deal-network-athens-pdn-property-networking-event-tickets-1999781210433",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Greece business (tech-filtered)",
+   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
+   "starts": "2027-01-06T00:00:00+02:00",
+   "location": "The Lazy Bulldog Pub, Orfeos & Persefonis, Athina",
+   "summary": "Free monthly real estate investor networking meetup in Athens. Bring a deal, find capital, JV partners, agents, lenders, developers.",
+   "first_seen": "2026-11-12T20:00:18.247254+00:00"
+  },
+  {
    "key": "url:https://dev.events/conferences/j-crete-uturo1ip",
    "title": "JCrete",
    "link": "https://dev.events/conferences/j-crete-uturo1ip",
@@ -482,6 +534,19 @@
    "location": "Crete, Greece, Crete",
    "summary": "Tech conference in Crete, Greece",
    "first_seen": "2026-11-10T14:58:27.318863+00:00"
+  },
+  {
+   "key": "url:https://eventbrite.co.uk/e/hxg-expo-2027-tickets-1976718613585",
+   "title": "HXG Expo 2027",
+   "link": "https://www.eventbrite.co.uk/e/hxg-expo-2027-tickets-1976718613585",
+   "kind": "events",
+   "category": "Eventbrite",
+   "source": "Eventbrite — Greece business (tech-filtered)",
+   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
+   "starts": "2027-06-19T00:00:00+03:00",
+   "location": "Mediterranean Exhibition Centre, Lavriou 301, Athina",
+   "summary": "HXG Expo 2027 is the ultimate in-person hangout for tech lovers and innovators to connect and explore new ideas!",
+   "first_seen": "2026-10-08T10:58:00.575311+00:00"
   },
   {
    "key": "url:https://dev.events/conferences/principal-developer-online-5-2022",
