@@ -1,7 +1,59 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-22T10:23:31.377438+00:00",
+ "built": "2026-12-22T19:24:16.507723+00:00",
  "items": [
+  {
+   "key": "url:https://businessdaily.gr/diethni/250567_o-poytin-tha-steilei-hristoygenniatiko-minyma-me-eyhes-ston-tramp",
+   "title": "Πούτιν θα στείλει ευχές στον Τραμπ, χωρίς προγραμματισμένη συνομιλία",
+   "link": "https://www.businessdaily.gr/diethni/250567_o-poytin-tha-steilei-hristoygenniatiko-minyma-me-eyhes-ston-tramp?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=auto",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Business Daily",
+   "source_url": "https://www.businessdaily.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Ο Βλαντίμιρ Πούτιν θα στείλει χριστουγεννιάτικες ευχές στον Ντόναλντ Τραμπ, σύμφωνα με το Κρεμλίνο, ενώ δεν προβλέπεται τηλεφωνική επικοινωνία μεταξύ...",
+   "first_seen": "2026-12-22T15:59:39+00:00"
+  },
+  {
+   "key": "url:https://ictplus.gr/synantisi-tou-prothypourgou-kyriakou-mitsotaki-me-tin-eidiki-epitropi-gia-ton-aftismo",
+   "title": "Συνάντηση του Πρωθυπουργού Κυριάκου Μητσοτάκη με την Ειδική Επιτροπή για τον Αυτισμό",
+   "link": "https://www.ictplus.gr/synantisi-tou-prothypourgou-kyriakou-mitsotaki-me-tin-eidiki-epitropi-gia-ton-aftismo/",
+   "kind": "news",
+   "category": "Enterprise IT",
+   "source": "ICT Plus",
+   "source_url": "https://www.ictplus.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Ο Πρωθυπουργός Κυριάκος Μητσοτάκης προήδρευσε το πρωί σε σύσκεψη με την Ειδική Επιτροπή για τον Αυτισμό, στο Μέγαρο Μαξίμου. Κατά τη διάρκεια της σύσκεψης παρουσιάστηκε η ψηφιακή πύλη autism.gov.gr, η οποία τέθηκε σήμερα σε λειτουργία για το κοινό. Πρόκειται για ένα αποθετήριο πληροφοριών για όλα τα βήματα μετά τη διάγνωση, σημείο ενημέρωσης για δικαιώματα και […] Το άρθρο Συνάντηση του Πρωθυπουργού Κυριάκου Μητσοτάκη με την Ειδική Επιτροπή για τον Αυτισμό εμφανίστηκε πρώτα στο ICTPLUS .",
+   "first_seen": "2026-12-22T14:48:06+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/xiaomi-redmi-note-18-episima-times-charaktiristika",
+   "title": "Redmi Note 18: Επίσημα με μπαταρίες έως 10.080mAh και τιμές",
+   "link": "https://techmaniacs.gr/xiaomi-redmi-note-18-episima-times-charaktiristika/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η σειρά Redmi Note 18 παρουσιάστηκε επίσημα σήμερα στην Κίνα, με τις συσκευές να έχουν ήδη ανέβει στο επίσημο κινεζικό κατάστημα της εταιρείας. Περιλαμβάνει τα Redmi Note 18, Redmi Note 18 Pro και Redmi Note 18 Pro Max, με μπαταρίες που ξεκινούν από τα 8.888mAh και φτάνουν μέχρι τα 10.080mAh. Οι τιμές στην κινεζική αγορά […] The post Redmi Note 18: Επίσημα με μπαταρίες έως 10.080mAh και τιμές appeared first on Techmaniacs .",
+   "first_seen": "2026-12-22T14:33:50+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/to-kartokinito-choris-elachisti-diarkeia-klisis-stin-ellada",
+   "title": "Το καρτοκινητό χωρίς ελάχιστη διάρκεια κλήσης στην Ελλάδα",
+   "link": "https://techmaniacs.gr/to-kartokinito-choris-elachisti-diarkeia-klisis-stin-ellada/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Ένας από τους λόγους για τους οποίους η ελάχιστη διάρκεια κλήσης μας επιβαρύνει όλους μας εδώ στην Ελλάδα έχει να κάνει κυρίως με τα πακέτα τηλεφωνίας περιορισμένου χρόνου. Ένας συνδρομητής, ο οποίος αυτή τη στιγμή έχει ένα πακέτο ομιλίας που περιλαμβάνει 1.000 λεπτά ομιλίας, για παράδειγμα, εάν εφαρμοστεί η ελάχιστη διάρκεια κλήσης που συχνά στην […] The post Το καρτοκινητό χωρίς ελάχιστη διάρκεια κλήσης στην Ελλάδα appeared first on Techmaniacs .",
+   "first_seen": "2026-12-22T13:28:17+00:00"
+  },
   {
    "key": "url:https://meetup.com/the-ai-business-society/events/317849693",
    "title": "The Quick Video Edit: An AI Workflow for Busy Owners [ONLINE]",
@@ -29,58 +81,6 @@
    "first_seen": "2026-12-22T10:23:31.377438+00:00"
   },
   {
-   "key": "url:https://businessvoice.gr/life/1007861/christougenna-2026-apodraseis-teleftaias-stigmis-apo-athina",
-   "title": "Χριστούγεννα χωρίς κρατήσεις: Έξι αποδράσεις τελευταίας στιγμής από την Αθήνα που δεν απαιτούν διανυκτέρευση",
-   "link": "https://businessvoice.gr/life/1007861/christougenna-2026-apodraseis-teleftaias-stigmis-apo-athina/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "EMEA.gr",
-   "source_url": "https://www.emea.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Το τριήμερο των Χριστουγέννων προσφέρει ευκαιρίες για μικρές αποδράσεις από την Αθήνα, ακόμη και χωρίς προγραμματισμό εβδομάδων. Παραθαλάσσιες διαδρομές, ιστορικές πόλεις, φυσικά τοπία και εορταστικές εκδηλώσεις συνθέτουν έξι διαφορετικές προτάσεις, με επιλογές για οικογένειες, ζευγάρια και παρέες της τελευταίας στιγμής.",
-   "first_seen": "2026-12-22T10:15:49+00:00"
-  },
-  {
-   "key": "url:https://businessvoice.gr/oikonomia/1007708/data-centers-ai-financing-rba-blackstone-aws",
-   "title": "Data centers: Τα όρια των τραπεζών και το νέο χρηματοδοτικό μοντέλο της τεχνητής νοημοσύνης",
-   "link": "https://businessvoice.gr/oikonomia/1007708/data-centers-ai-financing-rba-blackstone-aws/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "EMEA.gr",
-   "source_url": "https://www.emea.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Τα πρακτικά της κεντρικής τράπεζας της Αυστραλίας και η συμφωνία της Blackstone με την AWS αναδεικνύουν δύο διαφορετικές πλευρές της χρηματοδότησης των υποδομών τεχνητής νοημοσύνης, καθώς η τραπεζική έκθεση, η μόχλευση και η αναζήτηση εναλλακτικών κεφαλαίων αποκτούν ολοένα μεγαλύτερη σημασία.",
-   "first_seen": "2026-12-22T09:56:04+00:00"
-  },
-  {
-   "key": "url:https://naftemporiki.gr/english/2206669/ecolog-infrastructure-key-to-developing-the-liquid-hydrogen-market",
-   "title": "EcoLog: Infrastructure key to developing the liquid hydrogen market",
-   "link": "https://www.naftemporiki.gr/english/2206669/ecolog-infrastructure-key-to-developing-the-liquid-hydrogen-market/?utm_source=rss&utm_medium=rss&utm_campaign=ecolog-infrastructure-key-to-developing-the-liquid-hydrogen-market",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Naftemporiki",
-   "source_url": "https://www.naftemporiki.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "EcoLog, the company controlled by Peter Livanos, highlighted the prospects for the liquid hydrogen market and the need to develop appropriate infrastructure during European Hydrogen Week. As the company’s CEO,… EcoLog: Infrastructure key to developing the liquid hydrogen market - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
-   "first_seen": "2026-12-22T09:53:11+00:00"
-  },
-  {
-   "key": "url:https://naftemporiki.gr/opinion/2206097/simera-apochorizetai-i-openai-apo-tin-kori",
-   "title": "«Σήμερα αποχωρίζεται η OpenAI από την κόρη»",
-   "link": "https://www.naftemporiki.gr/opinion/2206097/simera-apochorizetai-i-openai-apo-tin-kori/?utm_source=rss&utm_medium=rss&utm_campaign=simera-apochorizetai-i-openai-apo-tin-kori",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Naftemporiki",
-   "source_url": "https://www.naftemporiki.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "«Μόλις τελειώσω με τη δουλειά». Έτσι μεταθέτουμε ένα δείπνο, μια επίσκεψη, ένα Σαββατοκύριακο με την οικογένεια. Στο εργαστήριο της OpenAI, ο επικεφαλής μιας ομάδας AI agents αντέστρεψε τη σειρά. Η… «Σήμερα αποχωρίζεται η OpenAI από την κόρη» - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
-   "first_seen": "2026-12-22T09:39:41+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/ipoklopes-ta-engrafa-gia-tin-efp-pou-katethese-i-plevra-ntilian-sto-dikastirio-kalountai-59-prosopa",
    "title": "Υποκλοπές: Τα έγγραφα για την ΕΥΠ που κατέθεσε η πλευρά Ντίλιαν – Στο δικαστήριο καλούνται 59 πρόσωπα",
    "link": "https://www.fortunegreece.com/article/ipoklopes-ta-engrafa-gia-tin-efp-pou-katethese-i-plevra-ntilian-sto-dikastirio-kalountai-59-prosopa/",
@@ -94,30 +94,17 @@
    "first_seen": "2026-12-22T09:00:46+00:00"
   },
   {
-   "key": "url:https://techmaniacs.gr/oi-christoygenniatikes-prosfores-se-kiniti-statheri-kai-tileorasi-stin-ellada",
-   "title": "Οι Χριστουγεννιάτικες προσφορές σε κινητή, σταθερή και τηλεόραση στην Ελλάδα",
-   "link": "https://techmaniacs.gr/oi-christoygenniatikes-prosfores-se-kiniti-statheri-kai-tileorasi-stin-ellada/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Οι πάροχοι σταθερής και κινητής τηλεφωνίας έχουν παρουσιάσει τώρα για τα Χριστούγεννα τις προσφορές τους σε κινητή, σταθερή και ίντερνετ, δίνοντάς μας είτε απεριόριστα λεπτά ομιλίας, είτε δωρεάν συνδρομητική τηλεόραση, είτε απεριόριστα δεδομένα. Μέσω αυτών, οι περισσότεροι χρήστες στην Ελλάδα μπορούν να έχουν δωρεάν παροχές τώρα τα Χριστούγεννα. Ποιος πάροχος όμως δίνει πραγματικά δωρεάν απεριόριστα […] The post Οι Χριστουγεννιάτικες προσφορές σε κινητή, σταθερή και τηλεόραση στην Ελλάδα appeared first on Techmaniacs .",
-   "first_seen": "2026-12-22T08:46:43+00:00"
-  },
-  {
-   "key": "url:https://insider.gr/real-estate/437684/akinita-stoheymeno-endiaferon-kai-thetikes-prooptikes-stegastiko-problima-blepei",
-   "title": "Ακίνητα: Στοχευμένο ενδιαφέρον και θετικές προοπτικές - Στεγαστικό πρόβλημα «βλέπει» η ΤτΕ",
-   "link": "https://www.insider.gr/real-estate/437684/akinita-stoheymeno-endiaferon-kai-thetikes-prooptikes-stegastiko-problima-blepei",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Insider.gr",
-   "source_url": "https://www.insider.gr/rss.xml",
-   "starts": null,
-   "location": "",
-   "summary": "Τι αναφέρει η ΤτΕ στην έκθεσή της για το εγχώριο real estate, τις τιμές, το επενδυτικό ενδιαφέρον, τ...",
-   "first_seen": "2026-12-22T05:22:23+00:00"
+   "key": "url:https://meetup.com/rust-berlin/events/317328460",
+   "title": "Rust Hack and Learn",
+   "link": "https://www.meetup.com/rust-berlin/events/317328460/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-31T20:00:00+02:00",
+   "location": "Online",
+   "summary": "This event is happening online! Check all instructions on our website: https://berline.rs/ \\-\\-\\- Rust is a language empowering everyone to build reliable and efficient software. Let's meet for open hacking and (co)-learning in our bi-weekly learning group! Everyone is welcome. Rusties of all skill levels meet and hack on cool Rust stuff. Please bring a computer. Bring your ideas, questions & projects and let’s meet. * What did you work on this week? * What problems did you solve this week with Rust? * Are you just learning Rust and want some topic explained? * Found an interesting crate you want to talk about? Feel free to join and drop out at any point. Everyone is invited to join us, no t…",
+   "first_seen": "2026-12-21T21:07:32.280761+00:00"
   },
   {
    "key": "url:https://stayhappening.com/e/united-in-techno-xmas-return-E2IT08UQRU6",
@@ -172,19 +159,6 @@
    "first_seen": "2026-12-21T19:03:00+00:00"
   },
   {
-   "key": "url:https://techmaniacs.gr/rcs-vs-sms-ti-allazei-pragmatika-sta-minymata-sto-android",
-   "title": "RCS vs SMS: Τι αλλάζει πραγματικά στα μηνύματα στο Android",
-   "link": "https://techmaniacs.gr/rcs-vs-sms-ti-allazei-pragmatika-sta-minymata-sto-android/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Μια μικρή αλλά αρκετά χρήσιμη ρύθμιση φαίνεται πως μετράει μέρες στο Google Messages. Συγκεκριμένα, σύμφωνα με προειδοποίηση που άρχισε να εμφανίζεται σε ορισμένους χρήστες, η Google ετοιμάζεται να αποσύρει την επιλογή που περιόριζε μεμονωμένες συνομιλίες αποκλειστικά σε SMS και MMS, ακόμη και όταν το RCS είναι διαθέσιμο. Εντός της εφαρμογής είχαμε δηλαδή τη δυνατότητα να […] The post RCS vs SMS: Τι αλλάζει πραγματικά στα μηνύματα στο Android appeared first on Techmaniacs .",
-   "first_seen": "2026-12-21T17:23:16+00:00"
-  },
-  {
    "key": "url:https://techgear.gr/openai-voyager-neo-programma-me-to-montelo-gpt-ada-gia-schediasmo-chips-rompotiki-kai-veltistopoiisi-gpu-51843",
    "title": "OpenAI Voyager: Νέο πρόγραμμα με το μοντέλο GPT-Ada για σχεδιασμό chips, ρομποτική και βελτιστοποίηση GPU",
    "link": "https://www.techgear.gr/openai-voyager-neo-programma-me-to-montelo-gpt-ada-gia-schediasmo-chips-rompotiki-kai-veltistopoiisi-gpu-51843",
@@ -196,19 +170,6 @@
    "location": "",
    "summary": "Η OpenAI παρουσίασε το πρόγραμμα Voyager και το μοντέλο GPT-Ada για εταιρείες, με 5× επιδόσεις στον σχεδιασμό CPU και μείωση κόστους GPU κατά 72%.",
    "first_seen": "2026-12-21T16:11:00+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/news/291734/omilos-dei-exagorazei-megalo-stathmo-apothikefsis-energeias-150-mw-sti-voulgaria-me-stocho-ta-24-gw-eos-to-2030",
-   "title": "Όμιλος ΔΕΗ: Εξαγοράζει μεγάλο σταθμό αποθήκευσης ενέργειας 150 MW στη Βουλγαρία με στόχο τα 2,4 GW έως το 2030",
-   "link": "https://startupper.gr/news/291734/omilos-dei-exagorazei-megalo-stathmo-apothikefsis-energeias-150-mw-sti-voulgaria-me-stocho-ta-24-gw-eos-to-2030/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Περαιτέρω ενίσχυση της παρουσίας του Ομίλου ΔΕΗ στην ενεργειακή αγορά της Βουλγαρίας The post Όμιλος ΔΕΗ: Εξαγοράζει μεγάλο σταθμό αποθήκευσης ενέργειας 150 MW στη Βουλγαρία με στόχο τα 2,4 GW έως το 2030 appeared first on STARTUPPER .",
-   "first_seen": "2026-12-21T15:50:28+00:00"
   },
   {
    "key": "url:https://ictplus.gr/athenian-nexus-investor-meetup-2026-2",
@@ -250,19 +211,6 @@
    "first_seen": "2026-12-21T14:31:21+00:00"
   },
   {
-   "key": "url:https://startupper.gr/news/291695/openai-travixe-tin-priza-se-peirama-me-ai-agents-pou-eftiaxan-kori-kai-ekanan-gamo",
-   "title": "OpenAI: Τράβηξε την πρίζα σε πείραμα με AI agents που έφτιαξαν «κόρη» και έκαναν γάμο",
-   "link": "https://startupper.gr/news/291695/openai-travixe-tin-priza-se-peirama-me-ai-agents-pou-eftiaxan-kori-kai-ekanan-gamo/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Νέο συναγερμό για την ασφάλεια των αυτόνομων συστημάτων Τεχνητής Νοημοσύνης προκαλεί η προκαταρκτική έκθεση της OpenAI, η οποία αναγκάστηκε να αναστείλει το πειραματικό μοντέλο EIM1 The post OpenAI: Τράβηξε την πρίζα σε πείραμα με AI agents που έφτιαξαν «κόρη» και έκαναν γάμο appeared first on STARTUPPER .",
-   "first_seen": "2026-12-21T14:16:18+00:00"
-  },
-  {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317792094",
    "title": "🌙Thuersday social night|Meet new people in Athens@ Mint Bar 🔥",
    "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317792094/",
@@ -289,19 +237,6 @@
    "first_seen": "2026-12-21T10:45:14.829005+00:00"
   },
   {
-   "key": "url:https://techblog.gr/software/keno-sto-gemini-estelne-tous-titlous-ton-synomilion-sou-se-olous",
-   "title": "Κενό στο Gemini έστελνε τους τίτλους των συνομιλιών σου σε όλους",
-   "link": "https://techblog.gr/software/keno-sto-gemini-estelne-tous-titlous-ton-synomilion-sou-se-olous/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techblog",
-   "source_url": "https://techblog.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Διαρροή Gemini: Τίτλοι συνομιλιών χρηστών ορατοί σε οποιονδήποτε, χωρίς σύνδεση. Η Google το έκλεισε και έδωσε 31.337 δολάρια στον ερευνητή. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Κενό στο Gemini έστελνε τους τίτλους των συνομιλιών σου σε όλους )",
-   "first_seen": "2026-12-21T07:23:00+00:00"
-  },
-  {
    "key": "url:https://meetup.com/build-real-things-with-ai-agents-safely-no-coding-skills/events/317835011",
    "title": "First session: set it up safely, build your first real thing",
    "link": "https://www.meetup.com/build-real-things-with-ai-agents-safely-no-coding-skills/events/317835011/",
@@ -312,6 +247,19 @@
    "starts": "2027-01-11T19:00:00+02:00",
    "location": "Online",
    "summary": "In this first session, we set everything up together and build something small. **What happens** * We set up an AI agent (Claude Code) in a folder it can't leave. Then you try to break it yourself, and see that it holds. * We build your first small thing together, in plain words. * You leave with the setup on your own computer, ready to keep going. **Who it's for** Anyone curious. No coding skills needed. What you need * A laptop or desktop running on Mac, Windows or Linux * A paid Claude plan (Claude Code comes with it) As it is with any AI environment: what the AI reads is sent to a company (in this case: Anthropic). So we only work with things that aren't private.",
+   "first_seen": "2026-12-21T00:27:11.082195+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/woman-in-technogy-barcelona/events/316661392",
+   "title": "Online Networking for Woman in Tech (Europe)",
+   "link": "https://www.meetup.com/woman-in-technogy-barcelona/events/316661392/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-06T19:00:00+02:00",
+   "location": "Online",
+   "summary": "**Event Summary** 5 minutes. Two women. One spark. Online. Rotate through 1-on-1 video conversations with 15+ women in tech and find your next partner, mentor, co-founder, or collaborator, from wherever you are. **Description** Want to meet interesting women in tech without the pressure, and without leaving home? This is online speed networking: a gentle, human format where you have 1-on-1 conversations with women you’d actually want to know. No pitches. No performing. Just real talks with real people. **How it works:** We all meet in a group video call to say hello and set the tone. Then the platform pairs you with another woman in a private video room. You have 5 minutes to talk. Ask each …",
    "first_seen": "2026-12-21T00:27:11.082195+00:00"
   },
   {
@@ -367,26 +315,13 @@
    "first_seen": "2026-12-19T23:54:40.270785+00:00"
   },
   {
-   "key": "url:https://meetup.com/aumos-amsterdam-ai-builders-open-source/events/317480871",
-   "title": "Open-source AI contribution clinic: reproduce, review and improve",
-   "link": "https://www.meetup.com/aumos-amsterdam-ai-builders-open-source/events/317480871/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-22T20:30:00+02:00",
-   "location": "Online",
-   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / open source & research. **What you will do:** Turn a technical question into a small, attributable and reproducible contribution proposal. **Prerequisites:** Bring a public issue, documentation problem or small experiment; beginners can use a guided documentation track. **Take-away:** Reproduction note or draft contribution with setup, expected behavior, observed behavior and limits. **Format:** 90 minutes, live online, with a worked example, exercise, discussion and questions. Free and open to everyone, wherever you are. The online room link is shared with everyone who RSVPs, and Meetup shows the start time in your ow…",
-   "first_seen": "2026-12-19T19:08:40.321653+00:00"
-  },
-  {
    "key": "url:https://meetup.com/developer-group-ahlen/events/317584508",
    "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2",
    "link": "https://www.meetup.com/developer-group-ahlen/events/317584508/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-26T18:00:00+02:00",
    "location": "Online",
    "summary": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app. Week 2: Stateful Agent Backends with Serverpod & Gemini 🌐 Format: Online Session (GDG Ahlen & GDG Münster) 📅 Date: December 26, 2026 📍 Location: ONLINE 💻 What to Expect in Week 2: An AI agent without a real backend is trapped in a temporary chat window—to do meaningful work in production, AI Agents need persistent database state, structured schemas, secure API secret management, and typed server endpoints. Continuing our shared 4-week multi-agent ap…",
@@ -404,32 +339,6 @@
    "location": "Athens, Greece, Athens",
    "summary": "Tech conference in Athens, Greece",
    "first_seen": "2026-12-19T05:22:36.963914+00:00"
-  },
-  {
-   "key": "url:https://ictplus.gr/idyka-choris-chreosi-gia-ta-diagnostika-ergastiria-to-psifiako-apothetirio-exetaseon",
-   "title": "ΗΔΥΚΑ: Χωρίς χρέωση για τα διαγνωστικά εργαστήρια το Ψηφιακό Αποθετήριο εξετάσεων",
-   "link": "https://www.ictplus.gr/idyka-choris-chreosi-gia-ta-diagnostika-ergastiria-to-psifiako-apothetirio-exetaseon/",
-   "kind": "news",
-   "category": "Enterprise IT",
-   "source": "ICT Plus",
-   "source_url": "https://www.ictplus.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Το κόστος ανάπτυξης, λειτουργίας και συντήρησης καλύπτεται από τα υπουργεία Ψηφιακής Διακυβέρνησης και Υγείας – Τι διευκρινίζει η εταιρεία για τις τεχνικές προσαρμογές των εργαστηρίων Το άρθρο ΗΔΥΚΑ: Χωρίς χρέωση για τα διαγνωστικά εργαστήρια το Ψηφιακό Αποθετήριο εξετάσεων εμφανίστηκε πρώτα στο ICTPLUS .",
-   "first_seen": "2026-12-18T11:08:31+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/agent-builders/events/317412198",
-   "title": "Christmas Hackathon: Build a game with Codex",
-   "link": "https://www.meetup.com/agent-builders/events/317412198/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-22T20:00:00+02:00",
-   "location": "Online",
-   "summary": "**Agent Builders Christmas Hackathon**: **Build a Christmas game with Codex** It's our last Agent Builders of the year, and this time it's a competition✨. You'll have the evening to build a Christmas-themed game with OpenAI Codex, and at the end everyone shows what they've made. It can be a snowball fight between elves, a Santa sleigh chase, or anything you come up with really. Anything you can play with a festive theme counts. **New to this?** You don't need to be a developer. We'll give you step-by-step instructions that take you from an empty project to a working game. You can follow them all the way through or go off on your own once you're comfortable. If you get stuck the team will be …",
-   "first_seen": "2026-12-18T09:45:18.927700+00:00"
   },
   {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317705777",
@@ -476,8 +385,8 @@
    "link": "https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-27T17:00:00+02:00",
    "location": "Online",
    "summary": "**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing & AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…",
