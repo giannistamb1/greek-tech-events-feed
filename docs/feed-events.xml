@@ -6,7 +6,7 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 10:16:56 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:04:16 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>[23 Dec] The Quick Video Edit: An AI Workflow for Busy Owners [ONLINE]</title>
@@ -23,8 +23,8 @@
 <guid isPermaLink="false">url:https://meetup.com/hack-the-box-meetup-amman-jo/events/317910031</guid>
 <pubDate>Tue, 22 Dec 2026 10:23:31 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 12:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Join us in the meetup for HackTheBox Jordan community! This meetup will be online in the HTB Jordan Discord Server. We will be solving some labs, have a deep-dive about HTB Academy and do some giveways. See you there!&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 12:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join us in the meetup for HackTheBox Jordan community! This meetup will be online in the HTB Jordan Discord Server. We will be solving some labs, have a deep-dive about HTB Academy and do some giveways. See you there!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[25 Dec] United in Techno - XMAS Return</title>
@@ -142,15 +142,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 07 January 2027, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Join our Microsoft Fabric - UK User Group for our latest webinar. This session we are excited to announce our host Microsoft MVP Leon Gordon and co-host Microsoft MVP Pragati Jain will be introducing Microsoft Principal GPM at Power BI Sujata Narayana. Join the Microsoft Fabric UK - User Group on - Microsoft Community - https://community.powerbi.com/t5/Power-BI-UK-User-Group/gh-p/pbi_UK_usergroup LinkedIn - https://www.linkedin.com/groups/8909321/ MeetUp - https://www.meetup.com/microsoft-power-bi-uk/ **Session Abstract -** Power BI development has entered a new phase that is shaped by agentic experiences. Join the product team to see how these capabilities are changing the way data solution…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[27 Dec] AWS Student Builder Group Kickoff | University of Jordan</title>
-<link>https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/</link>
-<guid isPermaLink="false">url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804</guid>
-<pubDate>Fri, 11 Dec 2026 23:39:32 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 17:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing &amp;amp; AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[29 Dec] First event: Humanoids</title>

@@ -1,7 +1,72 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-23T10:16:56.669249+00:00",
+ "built": "2026-12-23T19:04:16.979567+00:00",
  "items": [
+  {
+   "key": "url:https://businessvoice.gr/oikonomia/1008432/eba-protaseis-trapezikes-xrimatodotiseis-leasing",
+   "title": "EBA: Οι προτάσεις για τις χρηματοδοτήσεις έργων και επιχειρήσεων",
+   "link": "https://businessvoice.gr/oikonomia/1008432/eba-protaseis-trapezikes-xrimatodotiseis-leasing/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Πέντε εκθέσεις προς την Ευρωπαϊκή Επιτροπή καταθέτει η EBA, προτείνοντας αλλαγές στις κεφαλαιακές απαιτήσεις των τραπεζών. Στο επίκεντρο βρίσκονται οι χρηματοδοτήσεις επενδυτικών έργων, το leasing και οι συναλλαγές τίτλων, με στόχο την απλούστευση των κανόνων χωρίς υποχώρηση της χρηματοπιστωτικής σταθερότητας.",
+   "first_seen": "2026-12-23T18:50:26+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/tinazei-ta-panta-o-alafoyzos-pire-kai-ti-euroleague",
+   "title": "Πήρε και τη Euroleague ο Αλαφούζος με 230 εκατ. ευρώ: Αλλάζουν όλα στη συνδρομητική τηλεόραση",
+   "link": "https://techmaniacs.gr/tinazei-ta-panta-o-alafoyzos-pire-kai-ti-euroleague/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Στον Γιάννη Αλαφούζο και στο Sport FM TV μεταφέρονται τα δικαιώματα της Euroleague για πέντε χρόνια, καλύπτοντας την περίοδο από το 2028 έως το 2033. Μετά τις τρεις διοργανώσεις της UEFA (Champions League, Europa League και Conference League), τις οποίες πήρε μέσα από τα χέρια της Telekom, η πλατφόρμα του ομίλου ΣΚΑΪ διαμορφώνει ένα ακόμη […] The post Πήρε και τη Euroleague ο Αλαφούζος με 230 εκατ. ευρώ: Αλλάζουν όλα στη συνδρομητική τηλεόραση appeared first on Techmaniacs .",
+   "first_seen": "2026-12-23T18:40:42+00:00"
+  },
+  {
+   "key": "url:https://businessvoice.gr/digital/1008391/ee-ai-agents-dimosies-ypiresies-dialeitourgikotita",
+   "title": "Πώς η Ευρώπη προετοιμάζει τις δημόσιες υπηρεσίες της για την εποχή των AI agents",
+   "link": "https://businessvoice.gr/digital/1008391/ee-ai-agents-dimosies-ypiresies-dialeitourgikotita/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η αυξανόμενη χρήση ψηφιακών βοηθών από πολίτες και επιχειρήσεις δημιουργεί νέες απαιτήσεις για τις ευρωπαϊκές δημόσιες διοικήσεις. Κοινά πρότυπα, ασφαλής αυθεντικοποίηση, αξιόπιστα δεδομένα και συντονισμένες δημόσιες προμήθειες βρίσκονται στο επίκεντρο του σχεδιασμού για την επόμενη ημέρα της ευρωπαϊκής ψηφιακής διακυβέρνησης.",
+   "first_seen": "2026-12-23T17:20:59+00:00"
+  },
+  {
+   "key": "url:https://businessvoice.gr/digital/1008364/piraeus-startup-accelerator-tritos-kyklos-2027",
+   "title": "Piraeus Startup Accelerator: Τρίτος κύκλος με τέσσερις πόλεις στο επίκεντρο της νεοφυούς επιχειρηματικότητας",
+   "link": "https://businessvoice.gr/digital/1008364/piraeus-startup-accelerator-tritos-kyklos-2027/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Το POS4work Innovation Hub και η Τράπεζα Πειραιώς ανοίγουν τις προεγγραφές για τον τρίτο κύκλο του Piraeus Startup Accelerator, με εκπαιδευτικά σεμινάρια, τέσσερις διήμερους διαγωνισμούς και δυνατότητες υποστήριξης νέων επιχειρηματιών, startups και ερευνητικών ομάδων για την ανάπτυξη καινοτόμων επιχειρηματικών εγχειρημάτων.",
+   "first_seen": "2026-12-23T16:40:49+00:00"
+  },
+  {
+   "key": "url:https://ictplus.gr/health-iq-parousiasi-tis-ethnikis-psifiakis-platformas-parakolouthisis-tis-poiotitas-ton-ypiresion-ygeias-quality-for-all",
+   "title": "HEALTH-IQ: Παρουσίαση της Εθνικής Ψηφιακής Πλατφόρμας Παρακολούθησης της Ποιότητας των Υπηρεσιών Υγείας (Quality-for-All)",
+   "link": "https://www.ictplus.gr/health-iq-parousiasi-tis-ethnikis-psifiakis-platformas-parakolouthisis-tis-poiotitas-ton-ypiresion-ygeias-quality-for-all/",
+   "kind": "news",
+   "category": "Enterprise IT",
+   "source": "ICT Plus",
+   "source_url": "https://www.ictplus.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Η πολιτική ηγεσία του Υπουργείου Υγείας παραχώρησε σήμερα, Τετάρτη 23 Δεκεμβρίου 2026, Συνέντευξη Τύπου, κατά την οποία παρουσιάστηκε η εθνική ψηφιακή πλατφόρμα «Quality-for-All». Η πλατφόρμα αναπτύχθηκε στο πλαίσιο του έργου HEALTH-IQ από το Υπουργείο Υγείας σε συνεργασία με τον Παγκόσμιο Οργανισμό Υγείας (ΠΟΥ). Στη Συνέντευξη Τύπου συμμετείχαν ο Υπουργός Υγείας Άδωνις Γεωργιάδης, η Αναπληρώτρια Υπουργός […] Το άρθρο HEALTH-IQ: Παρουσίαση της Εθνικής Ψηφιακής Πλατφόρμας Παρακολούθησης της Ποιότητας των Υπηρεσιών Υγείας (Quality-for-All) εμφανίστηκε πρώτα στο ICTPLUS .",
+   "first_seen": "2026-12-23T12:28:39+00:00"
+  },
   {
    "key": "url:https://ictplus.gr/eett-ekthesi-pepragmenon-2025",
    "title": "ΕΕΤΤ: Έκθεση Πεπραγμένων 2025",
@@ -29,45 +94,6 @@
    "first_seen": "2026-12-23T08:15:54+00:00"
   },
   {
-   "key": "url:https://ictplus.gr/synantisi-tou-prothypourgou-kyriakou-mitsotaki-me-tin-eidiki-epitropi-gia-ton-aftismo",
-   "title": "Συνάντηση του Πρωθυπουργού Κυριάκου Μητσοτάκη με την Ειδική Επιτροπή για τον Αυτισμό",
-   "link": "https://www.ictplus.gr/synantisi-tou-prothypourgou-kyriakou-mitsotaki-me-tin-eidiki-epitropi-gia-ton-aftismo/",
-   "kind": "news",
-   "category": "Enterprise IT",
-   "source": "ICT Plus",
-   "source_url": "https://www.ictplus.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Ο Πρωθυπουργός Κυριάκος Μητσοτάκης προήδρευσε το πρωί σε σύσκεψη με την Ειδική Επιτροπή για τον Αυτισμό, στο Μέγαρο Μαξίμου. Κατά τη διάρκεια της σύσκεψης παρουσιάστηκε η ψηφιακή πύλη autism.gov.gr, η οποία τέθηκε σήμερα σε λειτουργία για το κοινό. Πρόκειται για ένα αποθετήριο πληροφοριών για όλα τα βήματα μετά τη διάγνωση, σημείο ενημέρωσης για δικαιώματα και […] Το άρθρο Συνάντηση του Πρωθυπουργού Κυριάκου Μητσοτάκη με την Ειδική Επιτροπή για τον Αυτισμό εμφανίστηκε πρώτα στο ICTPLUS .",
-   "first_seen": "2026-12-22T14:48:06+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/xiaomi-redmi-note-18-episima-times-charaktiristika",
-   "title": "Redmi Note 18: Επίσημα με μπαταρίες έως 10.080mAh και τιμές",
-   "link": "https://techmaniacs.gr/xiaomi-redmi-note-18-episima-times-charaktiristika/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η σειρά Redmi Note 18 παρουσιάστηκε επίσημα σήμερα στην Κίνα, με τις συσκευές να έχουν ήδη ανέβει στο επίσημο κινεζικό κατάστημα της εταιρείας. Περιλαμβάνει τα Redmi Note 18, Redmi Note 18 Pro και Redmi Note 18 Pro Max, με μπαταρίες που ξεκινούν από τα 8.888mAh και φτάνουν μέχρι τα 10.080mAh. Οι τιμές στην κινεζική αγορά […] The post Redmi Note 18: Επίσημα με μπαταρίες έως 10.080mAh και τιμές appeared first on Techmaniacs .",
-   "first_seen": "2026-12-22T14:33:50+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/to-kartokinito-choris-elachisti-diarkeia-klisis-stin-ellada",
-   "title": "Το καρτοκινητό χωρίς ελάχιστη διάρκεια κλήσης στην Ελλάδα",
-   "link": "https://techmaniacs.gr/to-kartokinito-choris-elachisti-diarkeia-klisis-stin-ellada/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Ένας από τους λόγους για τους οποίους η ελάχιστη διάρκεια κλήσης μας επιβαρύνει όλους μας εδώ στην Ελλάδα έχει να κάνει κυρίως με τα πακέτα τηλεφωνίας περιορισμένου χρόνου. Ένας συνδρομητής, ο οποίος αυτή τη στιγμή έχει ένα πακέτο ομιλίας που περιλαμβάνει 1.000 λεπτά ομιλίας, για παράδειγμα, εάν εφαρμοστεί η ελάχιστη διάρκεια κλήσης που συχνά στην […] The post Το καρτοκινητό χωρίς ελάχιστη διάρκεια κλήσης στην Ελλάδα appeared first on Techmaniacs .",
-   "first_seen": "2026-12-22T13:28:17+00:00"
-  },
-  {
    "key": "url:https://meetup.com/the-ai-business-society/events/317849693",
    "title": "The Quick Video Edit: An AI Workflow for Busy Owners [ONLINE]",
    "link": "https://www.meetup.com/the-ai-business-society/events/317849693/",
@@ -86,8 +112,8 @@
    "link": "https://www.meetup.com/hack-the-box-meetup-amman-jo/events/317910031/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
    "starts": "2026-12-26T12:00:00+02:00",
    "location": "Online",
    "summary": "Join us in the meetup for HackTheBox Jordan community! This meetup will be online in the HTB Jordan Discord Server. We will be solving some labs, have a deep-dive about HTB Academy and do some giveways. See you there!",
@@ -170,19 +196,6 @@
    "location": "",
    "summary": "Η OpenAI παρουσίασε το πρόγραμμα Voyager και το μοντέλο GPT-Ada για εταιρείες, με 5× επιδόσεις στον σχεδιασμό CPU και μείωση κόστους GPU κατά 72%.",
    "first_seen": "2026-12-21T16:11:00+00:00"
-  },
-  {
-   "key": "url:https://ictplus.gr/athenian-nexus-investor-meetup-2026-2",
-   "title": "Athenian Nexus Investor MeetUp 2026",
-   "link": "https://www.ictplus.gr/athenian-nexus-investor-meetup-2026-2/",
-   "kind": "news",
-   "category": "Enterprise IT",
-   "source": "ICT Plus",
-   "source_url": "https://www.ictplus.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "15 νεοφυείς επιχειρήσεις και ερευνητικές ομάδες από όλη την Ελλάδα παρουσίασαν σε επενδυτές και στελέχη της αγοράς Το άρθρο Athenian Nexus Investor MeetUp 2026 εμφανίστηκε πρώτα στο ICTPLUS .",
-   "first_seen": "2026-12-21T14:57:09+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/vraveio-startup-manager-of-the-year-2026-sti-vanta-giannara",
@@ -352,19 +365,6 @@
    "location": "Online",
    "summary": "Join our Microsoft Fabric - UK User Group for our latest webinar. This session we are excited to announce our host Microsoft MVP Leon Gordon and co-host Microsoft MVP Pragati Jain will be introducing Microsoft Principal GPM at Power BI Sujata Narayana. Join the Microsoft Fabric UK - User Group on - Microsoft Community - https://community.powerbi.com/t5/Power-BI-UK-User-Group/gh-p/pbi_UK_usergroup LinkedIn - https://www.linkedin.com/groups/8909321/ MeetUp - https://www.meetup.com/microsoft-power-bi-uk/ **Session Abstract -** Power BI development has entered a new phase that is shaped by agentic experiences. Join the product team to see how these capabilities are changing the way data solution…",
    "first_seen": "2026-12-14T14:21:20.161465+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804",
-   "title": "AWS Student Builder Group Kickoff | University of Jordan",
-   "link": "https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2026-12-27T17:00:00+02:00",
-   "location": "Online",
-   "summary": "**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing & AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…",
-   "first_seen": "2026-12-11T23:39:32.167345+00:00"
   },
   {
    "key": "url:https://meetup.com/club-futuristico-thessaloniki/events/317159503",
