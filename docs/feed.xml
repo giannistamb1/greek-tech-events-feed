@@ -6,8 +6,80 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 10:33:01 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 18:50:56 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>[14 Jan] Jan 14 - MCP, Agents and Skills Meetup</title>
+<link>https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317403925/</link>
+<guid isPermaLink="false">url:https://meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317403925</guid>
+<pubDate>Thu, 24 Dec 2026 18:50:56 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 14 January 2027, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join our virtual meetup to hear talks from experts on cutting-edge topics across AI, ML, and computer vision. **Date, Time and Location** Jan 14, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/mcp-agents-skills-meetup-january-14-2027)** **From Demo to Production: Testing, Scaling and Securing AI Agents with Spring AI** Your agent works perfectly in the demo. Then in production it gives a wrong answer and nobody can tell why, token costs spike, it slows to a crawl under load, and it calls a tool the user was never allowed to use. Building an agent is the easy part; the real work is running it like any other production service: tested, observable, sca…&lt;/p&gt;</description>
+</item>
+<item>
+<title>Be.Brokers και AllSafe: Νέα κλίμακα στην ασφαλιστική διαμεσολάβηση με 2.000 συνεργάτες και στρατηγικό επενδυτή</title>
+<link>https://businessvoice.gr/epicheiriseis/1008791/be-brokers-allsafe-synenosi-southbridge-asfalistiki-diamesolavisi/</link>
+<guid isPermaLink="false">url:https://businessvoice.gr/epicheiriseis/1008791/be-brokers-allsafe-synenosi-southbridge-asfalistiki-diamesolavisi</guid>
+<pubDate>Thu, 24 Dec 2026 17:30:31 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.emea.gr/feed/">EMEA.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Με 2.000 συνεργάτες ασφαλιστικούς διαμεσολαβητές και 21 σημεία παρουσίας, ο διευρυμένος όμιλος Be.Brokers και AllSafe αποκτά μεγαλύτερη επιχειρηματική κλίμακα, ενώ η συμμετοχή της SouthBridge ως στρατηγικού επενδυτή ενισχύει τις δυνατότητες χρηματοδότησης της περαιτέρω ανάπτυξης του δικτύου και πραγματοποίησης νέων εξαγορών.&lt;/p&gt;</description>
+</item>
+<item>
+<title>ChatGPT: Να τι επηρεάζει σε μεγάλο βαθμό τις απαντήσεις που λαμβάνουμε</title>
+<link>https://techmaniacs.gr/chatgpt-na-ti-epireazei-se-megalo-vathmo-tis-apantiseis-poy-lamvanoyme/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/chatgpt-na-ti-epireazei-se-megalo-vathmo-tis-apantiseis-poy-lamvanoyme</guid>
+<pubDate>Thu, 24 Dec 2026 17:22:02 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Ιδιαίτερο ενδιαφέρον παρουσιάζει ένα επίσημο έγγραφο που έδωσε στη δημοσιότητα η OpenAI και το οποίο εξηγεί τον τρόπο με τον οποίο το ChatGPT ρανκάρει αποτελέσματα αναζήτησης, πώς την ίδια στιγμή το memory μπορεί να επηρεάσει την αναζήτηση, αλλά και το πώς εσύ ο ίδιος μπορείς να εξατομικεύσεις την εμπειρία σου. Αυτό που θεωρούμε ότι έχει […] The post ChatGPT: Να τι επηρεάζει σε μεγάλο βαθμό τις απαντήσεις που λαμβάνουμε appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>ΕΛΣΤΑΤ: Οι πολυεθνικοί όμιλοι συγκεντρώνουν το 37,8% του τζίρου αλλά μόλις το 12,8% της απασχόλησης</title>
+<link>https://businessvoice.gr/oikonomia/1008886/elstat-2024-polyethnikoi-omiloi-tziros-apascholisi/</link>
+<guid isPermaLink="false">url:https://businessvoice.gr/oikonomia/1008886/elstat-2024-polyethnikoi-omiloi-tziros-apascholisi</guid>
+<pubDate>Thu, 24 Dec 2026 17:15:53 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.emea.gr/feed/">EMEA.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η νέα έκθεση της ΕΛΣΤΑΤ για το 2024 αποτυπώνει τις μεταβολές στη διάρθρωση της ελληνικής επιχειρηματικότητας, με τις ανεξάρτητες επιχειρήσεις να ενισχύουν τη συμμετοχή τους στον κύκλο εργασιών, στην προστιθέμενη αξία και στην απασχόληση, έναντι των αντίστοιχων μεριδίων του 2023.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Καταγγελίες στην ΕΕΤΤ: Άλμα 22,1% στα παράπονα και 73 ώρες αναμονή για βλάβη στη Vodafone</title>
+<link>https://techmaniacs.gr/kataggelies-stin-eett-alma-22-1-sta-parapona-kai-73-ores-anamoni-gia-vlavi-sti-vodafone/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/kataggelies-stin-eett-alma-22-1-sta-parapona-kai-73-ores-anamoni-gia-vlavi-sti-vodafone</guid>
+<pubDate>Thu, 24 Dec 2026 17:00:28 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Μεγάλη αύξηση σημείωσαν οι καταγγελίες στην ΕΕΤΤ για τις τηλεπικοινωνιακές υπηρεσίες μέσα στο 2025, όπως δείχνει η ετήσια έκθεση πεπραγμένων της Αρχής. Τα παράπονα των χρηστών έφτασαν τα 8.984 από 7.361 το 2024 (+22,1%), ενώ στις βλάβες της σταθερής τηλεφωνίας οι τρεις μεγάλοι πάροχοι εμφανίζουν μεγάλες αποκλίσεις μεταξύ τους, με τη Vodafone να καταγράφει τις […] The post Καταγγελίες στην ΕΕΤΤ: Άλμα 22,1% στα παράπονα και 73 ώρες αναμονή για βλάβη στη Vodafone appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Τέλος στις χρεώσεις μεταβίβασης σύνδεσης, διπλάσια αποζημίωση για βλάβες</title>
+<link>https://techmaniacs.gr/telos-stis-chreoseis-metavivaseis-syndesis-diplasia-apozimiosi-gia-vlaves/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/telos-stis-chreoseis-metavivaseis-syndesis-diplasia-apozimiosi-gia-vlaves</guid>
+<pubDate>Thu, 24 Dec 2026 16:30:32 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Μέσω του νέου Κανονισμού Γενικών Αδειών, ο οποίος βρίσκεται ήδη σε ισχύ, έχουμε αλλαγές στον τρόπο με τον οποίο οι πάροχοι αντιμετωπίζουν την εξυπηρέτηση πελατών αλλά και τις χρεώσεις για τους συνδρομητές τους. Με αφορμή την Έκθεση Πεπραγμένων που δημοσιεύτηκε μόλις πριν από λίγες ημέρες από την ΕΕΤΤ, παρακάτω αναφέρονται τα βασικά σημεία του νέου […] The post Τέλος στις χρεώσεις μεταβίβασης σύνδεσης, διπλάσια αποζημίωση για βλάβες appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Πάνω από 23.000 εκτεθειμένα LiteLLM και κλοπή cloud για AI: Οι μεγάλες εταιρικές απειλές του 2027</title>
+<link>https://startupper.gr/international/292372/pano-apo-23-000-ektetheimena-litellm-kai-klopi-cloud-gia-ai-oi-megales-etairikes-apeiles-tou-2027/</link>
+<guid isPermaLink="false">url:https://startupper.gr/international/292372/pano-apo-23-000-ektetheimena-litellm-kai-klopi-cloud-gia-ai-oi-megales-etairikes-apeiles-tou-2027</guid>
+<pubDate>Thu, 24 Dec 2026 12:04:01 +0000</pubDate>
+<category>Startups</category>
+<source url="https://startupper.gr/">Startupper</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Ριζική αναδιάταξη στον χάρτη του κυβερνοεγκλήματος φέρνει το 2027 η αυτοματοποίηση μέσω Τεχνητής Νοημοσύνης, σύμφωνα με την έκθεση TrendAI™ 2027 Security Forecast: AI Everywhere, All at Once The post Πάνω από 23.000 εκτεθειμένα LiteLLM και κλοπή cloud για AI: Οι μεγάλες εταιρικές απειλές του 2027 appeared first on STARTUPPER .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Η Google έφτιαξε σύστημα εποπτείας των AI agents σε πραγματικό χρόνο για μείωση των επιθέσεων</title>
+<link>https://www.techgear.gr/i-google-eftiaxe-systima-epopteias-ton-ai-agents-se-pragmatiko-chrono-gia-meiosi-ton-epitheseon-51892</link>
+<guid isPermaLink="false">url:https://techgear.gr/i-google-eftiaxe-systima-epopteias-ton-ai-agents-se-pragmatiko-chrono-gia-meiosi-ton-epitheseon-51892</guid>
+<pubDate>Thu, 24 Dec 2026 10:45:00 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://www.techgear.gr/">Techgear</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Google DeepMind παρουσίασε υβριδικό σύστημα εποπτείας για AI agents που μειώνει 3 φορές τις επιθέσεις prompt injection σε Antigravity και Gemini.&lt;/p&gt;</description>
+</item>
 <item>
 <title>[27 Dec] Build Night: Aspire Edition</title>
 <link>https://www.meetup.com/aws-sbg-at-sabanci-university/events/317919785/</link>
@@ -27,42 +99,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 30 December 2026, 22:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Everything you need to start with video is already in your pocket. In this 45-minute online class, business owners in London see how to edit videos with AI, using Claude, so 2027 starts with a routine that sticks. **What we'll cover:** • Choosing the right length and format for each platform • Keeping your videos on brand without a designer • Writing a hook for the first three seconds • A simple weekly routine for filming and editing • Quick fixes for sound and light before you edit • When it makes sense to hand the editing off **Format:** About 45 minutes online. Each step is shown on screen with real examples, so you can repeat it on your own. **Who it's for:** small business owners in Lon…&lt;/p&gt;</description>
 </item>
 <item>
-<title>Επίδομα θέρμανσης: 149 εκατ. ευρώ σε 1,23 εκατ. δικαιούχους</title>
-<link>https://www.businessdaily.gr/oikonomia/250880_epidoma-thermansis-katablithikan-pano-apo-149-ekat-eyro-se-123-ekat-dikaioyhoys?utm_source=Feedelio&amp;utm_medium=news&amp;utm_campaign=ape&amp;utm_content=auto</link>
-<guid isPermaLink="false">url:https://businessdaily.gr/oikonomia/250880_epidoma-thermansis-katablithikan-pano-apo-149-ekat-eyro-se-123-ekat-dikaioyhoys</guid>
-<pubDate>Thu, 24 Dec 2026 10:30:11 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;ΔΙΟΡΘΩΣΗ: Στην ανακοίνωση του ΑΠΕ-ΜΠΕ για το επίδομα θέρμανσης διευκρινίζεται ότι οι αιτήσεις γίνονται ψηφιακά στο my1521 (24/7) επιλέγοντας Θέματα...&lt;/p&gt;</description>
-</item>
-<item>
-<title>Πειραιώς: Διπλή διάκριση για τον Χάρη Μαργαρίτη στα βραβεία Manager of the Year 2026</title>
-<link>https://www.businessdaily.gr/epiheirimatika-nea/250863_peiraios-dipli-diakrisi-gia-ton-h-margariti-sta-brabeia-manager-year-2026</link>
-<guid isPermaLink="false">url:https://businessdaily.gr/epiheirimatika-nea/250863_peiraios-dipli-diakrisi-gia-ton-h-margariti-sta-brabeia-manager-year-2026</guid>
-<pubDate>Thu, 24 Dec 2026 09:37:00 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Οι διακρίσεις επιβεβαιώνουν τον καθοριστικό ρόλο της αξιοποίησης της τεχνολογίας και των εφαρμογών Τεχνητής Νοημοσύνης στον ψηφιακό και λειτουργικό...&lt;/p&gt;</description>
-</item>
-<item>
-<title>Πειραιώς: Διπλή διάκριση για τον Χάρη Μαργαρίτη στα Manager of the Year</title>
-<link>https://www.businessdaily.gr/epiheirimatika-nea/250861_haris-margaritis-dyo-brabeia-sta-manager-year-2026</link>
-<guid isPermaLink="false">url:https://businessdaily.gr/epiheirimatika-nea/250861_haris-margaritis-dyo-brabeia-sta-manager-year-2026</guid>
-<pubDate>Thu, 24 Dec 2026 09:20:08 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Διπλή κορυφαία διάκριση για τον Χάρη Μαργαρίτη Group COO της Τράπεζας Πειραιώς στα βραβεία Manager of the Year 2026 με αιχμή τον ψηφιακό...&lt;/p&gt;</description>
-</item>
-<item>
-<title>Στεγαστική αρωγή: Ο νέος ψηφιακός δρόμος, ποιοι πληγέντες μπαίνουν και ποιοι μένουν εκτός</title>
-<link>https://businessvoice.gr/koinonia/1008587/stegastiki-arogi-e-adeies-dikaiouchoi-exaireseis/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/koinonia/1008587/stegastiki-arogi-e-adeies-dikaiouchoi-exaireseis</guid>
-<pubDate>Thu, 24 Dec 2026 08:47:37 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η στεγαστική αρωγή περνά στην ψηφιακή εποχή, χωρίς όμως να αλλάζουν αυτομάτως οι προϋποθέσεις χρηματοδότησης των πληγέντων. Τι προβλέπει το νέο πλαίσιο για τις αιτήσεις, τον ρόλο των μηχανικών, τις επισκευές, την ανακατασκευή κτιρίων και τις εκκρεμότητες παλαιότερων φυσικών καταστροφών.&lt;/p&gt;</description>
-</item>
-<item>
 <title>Διαγωνισμός 5,17 εκατ. ευρώ για το Ψηφιακό Φροντιστήριο του ΙΕΠ</title>
 <link>https://netweek.gr/diagonismos-517-ekat-evro-gia-to-psifiako-frontistirio-tou-iep/</link>
 <guid isPermaLink="false">url:https://netweek.gr/diagonismos-517-ekat-evro-gia-to-psifiako-frontistirio-tou-iep</guid>
@@ -70,33 +106,6 @@
 <category>Enterprise IT</category>
 <source url="https://www.netweek.gr/feed/">Netweek</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Netweek · Enterprise IT&lt;/p&gt;</description>
-</item>
-<item>
-<title>Από τις νέες ιδέες στην πράξη: Η Θεσσαλονίκη επενδύει στην καινοτομία</title>
-<link>https://www.businessdaily.gr/epiheirimatika-nea/250689_apo-tis-nees-idees-stin-praxi-i-thessaloniki-ependyei-stin-kainotomia</link>
-<guid isPermaLink="false">url:https://businessdaily.gr/epiheirimatika-nea/250689_apo-tis-nees-idees-stin-praxi-i-thessaloniki-ependyei-stin-kainotomia</guid>
-<pubDate>Thu, 24 Dec 2026 07:36:14 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η Θεσσαλονίκη βρέθηκε στο επίκεντρο της καινοτομίας, φιλοξενώντας για πρώτη φορά το Thessaloniki Innovation Festival.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Google Gemini: Αναφορές χρηστών για ακατανόητους ήχους και μπερδεμένες φωνές στο Gemini Live</title>
-<link>https://techmaniacs.gr/provlima-sto-google-gemini-akatanoitoi-ichoi-live/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/provlima-sto-google-gemini-akatanoitoi-ichoi-live</guid>
-<pubDate>Wed, 23 Dec 2026 19:26:20 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Ένα αρκετά παράξενο πρόβλημα στο Google Gemini αναφέρουν ορισμένοι χρήστες της υπηρεσίας. Εκεί που περιμένουν μια κανονική απάντηση στη φωνητική λειτουργία, ο ψηφιακός βοηθός αρχίζει ξαφνικά να βγάζει ακατανόητους ήχους. Το φαινόμενο έχει προκαλέσει συζητήσεις, γιατί τα παραδείγματα που δημοσιεύτηκαν δεν μοιάζουν με μια συνηθισμένη αποτυχία αναγνώρισης ομιλίας, αλλά θυμίζουν περισσότερο ανακάτεμα από διαφορετικές φωνές […] The post Google Gemini: Αναφορές χρηστών για ακατανόητους ήχους και μπερδεμένες φωνές στο Gemini Live appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Πήρε και τη Euroleague ο Αλαφούζος με 230 εκατ. ευρώ: Αλλάζουν όλα στη συνδρομητική τηλεόραση</title>
-<link>https://techmaniacs.gr/tinazei-ta-panta-o-alafoyzos-pire-kai-ti-euroleague/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/tinazei-ta-panta-o-alafoyzos-pire-kai-ti-euroleague</guid>
-<pubDate>Wed, 23 Dec 2026 18:40:42 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Στον Γιάννη Αλαφούζο και στο Sport FM TV μεταφέρονται τα δικαιώματα της Euroleague για πέντε χρόνια, καλύπτοντας την περίοδο από το 2028 έως το 2033. Μετά τις τρεις διοργανώσεις της UEFA (Champions League, Europa League και Conference League), τις οποίες πήρε μέσα από τα χέρια της Telekom, η πλατφόρμα του ομίλου ΣΚΑΪ διαμορφώνει ένα ακόμη […] The post Πήρε και τη Euroleague ο Αλαφούζος με 230 εκατ. ευρώ: Αλλάζουν όλα στη συνδρομητική τηλεόραση appeared first on Techmaniacs .&lt;/p&gt;</description>
 </item>
 <item>
 <title>HEALTH-IQ: Παρουσίαση της Εθνικής Ψηφιακής Πλατφόρμας Παρακολούθησης της Ποιότητας των Υπηρεσιών Υγείας (Quality-for-All)</title>
@@ -162,24 +171,6 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Proton λανσάρει το Proton Translate με Lumo AI σε 75 γλώσσες. Δωρεάν ιδιωτική μετάφραση εγγράφων και κειμένων χωρίς logs, εκπαίδευση AI ή λογαριασμό.&lt;/p&gt;</description>
 </item>
 <item>
-<title>Cloudflare Radar 2026: Τα bots ξεπέρασαν τους ανθρώπους με 60% της κίνησης και το Claude ηγείται στους AI agents</title>
-<link>https://www.techgear.gr/cloudflare-radar-2026-ta-bots-xeperasan-toys-anthropoys-me-60-tis-kinisis-kai-to-claude-igeitai-stoys-ai-agents-51845</link>
-<guid isPermaLink="false">url:https://techgear.gr/cloudflare-radar-2026-ta-bots-xeperasan-toys-anthropoys-me-60-tis-kinisis-kai-to-claude-igeitai-stoys-ai-agents-51845</guid>
-<pubDate>Mon, 21 Dec 2026 19:03:00 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://www.techgear.gr/">Techgear</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η έκθεση Cloudflare Radar 2026 δείχνει τα bots στο 60% της κίνησης Web, το Claude πρώτο στους AI agents, άνοδο του Starlink και 73% μετα-κβαντική προστασία.&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI Voyager: Νέο πρόγραμμα με το μοντέλο GPT-Ada για σχεδιασμό chips, ρομποτική και βελτιστοποίηση GPU</title>
-<link>https://www.techgear.gr/openai-voyager-neo-programma-me-to-montelo-gpt-ada-gia-schediasmo-chips-rompotiki-kai-veltistopoiisi-gpu-51843</link>
-<guid isPermaLink="false">url:https://techgear.gr/openai-voyager-neo-programma-me-to-montelo-gpt-ada-gia-schediasmo-chips-rompotiki-kai-veltistopoiisi-gpu-51843</guid>
-<pubDate>Mon, 21 Dec 2026 16:11:00 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://www.techgear.gr/">Techgear</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η OpenAI παρουσίασε το πρόγραμμα Voyager και το μοντέλο GPT-Ada για εταιρείες, με 5× επιδόσεις στον σχεδιασμό CPU και μείωση κόστους GPU κατά 72%.&lt;/p&gt;</description>
-</item>
-<item>
 <title>[31 Dec] 🌙Thuersday social night|Meet new people in Athens@ Mint Bar 🔥</title>
 <link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317792094/</link>
 <guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317792094</guid>
@@ -187,15 +178,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 31 December 2026, 20:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint Music bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🤍 A new season of meeting people starts here. Coming alone? New in Athens? Shy or a little introverted? You’re exactly who we want to welcome. ✨ Every Thursday, we meet at Mint Bar for a relaxed social night where you can come alone, meet new people, and feel comfortable from the moment you arrive. No need to bring friends. No need to be super outgoing. Just come as you are. 🫶 🌍 Locals • Travellers • Expats • Couples • Friends • Solo people Everyone is welcome. Come for good conversati…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[04 Jan] A Calmer Monday: Plan Your Week with AI, Live [ONLINE]</title>
-<link>https://www.meetup.com/the-ai-business-society/events/317789695/</link>
-<guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317789695</guid>
-<pubDate>Mon, 21 Dec 2026 10:45:14 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 04 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Admin has a way of filling every gap in the day. Monisha shows London owners, live on screen, how to pass drafts, summaries and planning to Claude. **What we'll cover:** • Spot the tasks that eat your week and which ones AI can take • Turn meeting notes, emails and to-dos into a plan in minutes • Create reusable prompts for the jobs you repeat every week • Walk away with a weekly routine you can start tomorrow **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, founders and managers who feel buried in admin and want hours back each week. **Bring:** a laptop, a f…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[11 Jan] First session: set it up safely, build your first real thing</title>
@@ -268,15 +250,6 @@
 <category>Conferences &amp; expos</category>
 <source url="https://dev.events/EU/GR/tech">dev.events — Greece</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 16 June 2027, 03:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Athens, Greece, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; dev.events — Greece · Conferences &amp;amp; expos&lt;/p&gt;&lt;p&gt;Tech conference in Athens, Greece&lt;/p&gt;</description>
-</item>
-<item>
-<title>[24 Dec] ❤️🎅 RED CHRISTMAS NIGHT – Christmas Eve at Mint Bar! 🎄🥂</title>
-<link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317705777/</link>
-<guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317705777</guid>
-<pubDate>Fri, 18 Dec 2026 00:42:28 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 24 December 2026, 20:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;❤️🎅 CHRISTMAS EVE – RED CHRISTMAS NIGHT! 🎄 🤍 A Christmas night to meet new people, share a drink and celebrate together! Coming alone? New in Athens? Shy or a little introverted? You're exactly who we want to welcome. ✨ This Thursday, we're bringing people from different countries and backgrounds together at Mint Bar for a special Christmas Eve social night! 🔴 Christmas dress code: Wear something RED if you have it! A red dress, shirt, scarf or even a little red accessory. ❤️ 🎅 FREE SANTA SHOT for everyone! 🍷 Special drink offer for our community: Sangria €3.50. We'll have our big long table outside, bringing together locals, travellers, expats and new faces from all around the world. 🌍 Come…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[28 Dec] Launch Your Business Site with AI: Live, No Code, One Hour [ONLINE]</title>
