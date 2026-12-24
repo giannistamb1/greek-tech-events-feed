@@ -6,8 +6,17 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 19:04:16 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 01:31:28 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>Google Gemini: Αναφορές χρηστών για ακατανόητους ήχους και μπερδεμένες φωνές στο Gemini Live</title>
+<link>https://techmaniacs.gr/provlima-sto-google-gemini-akatanoitoi-ichoi-live/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/provlima-sto-google-gemini-akatanoitoi-ichoi-live</guid>
+<pubDate>Wed, 23 Dec 2026 19:26:20 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Ένα αρκετά παράξενο πρόβλημα στο Google Gemini αναφέρουν ορισμένοι χρήστες της υπηρεσίας. Εκεί που περιμένουν μια κανονική απάντηση στη φωνητική λειτουργία, ο ψηφιακός βοηθός αρχίζει ξαφνικά να βγάζει ακατανόητους ήχους. Το φαινόμενο έχει προκαλέσει συζητήσεις, γιατί τα παραδείγματα που δημοσιεύτηκαν δεν μοιάζουν με μια συνηθισμένη αποτυχία αναγνώρισης ομιλίας, αλλά θυμίζουν περισσότερο ανακάτεμα από διαφορετικές φωνές […] The post Google Gemini: Αναφορές χρηστών για ακατανόητους ήχους και μπερδεμένες φωνές στο Gemini Live appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
 <item>
 <title>EBA: Οι προτάσεις για τις χρηματοδοτήσεις έργων και επιχειρήσεων</title>
 <link>https://businessvoice.gr/oikonomia/1008432/eba-protaseis-trapezikes-xrimatodotiseis-leasing/</link>
@@ -34,15 +43,6 @@
 <category>Business &amp; tech media</category>
 <source url="https://www.emea.gr/feed/">EMEA.gr</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η αυξανόμενη χρήση ψηφιακών βοηθών από πολίτες και επιχειρήσεις δημιουργεί νέες απαιτήσεις για τις ευρωπαϊκές δημόσιες διοικήσεις. Κοινά πρότυπα, ασφαλής αυθεντικοποίηση, αξιόπιστα δεδομένα και συντονισμένες δημόσιες προμήθειες βρίσκονται στο επίκεντρο του σχεδιασμού για την επόμενη ημέρα της ευρωπαϊκής ψηφιακής διακυβέρνησης.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Piraeus Startup Accelerator: Τρίτος κύκλος με τέσσερις πόλεις στο επίκεντρο της νεοφυούς επιχειρηματικότητας</title>
-<link>https://businessvoice.gr/digital/1008364/piraeus-startup-accelerator-tritos-kyklos-2027/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/digital/1008364/piraeus-startup-accelerator-tritos-kyklos-2027</guid>
-<pubDate>Wed, 23 Dec 2026 16:40:49 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Το POS4work Innovation Hub και η Τράπεζα Πειραιώς ανοίγουν τις προεγγραφές για τον τρίτο κύκλο του Piraeus Startup Accelerator, με εκπαιδευτικά σεμινάρια, τέσσερις διήμερους διαγωνισμούς και δυνατότητες υποστήριξης νέων επιχειρηματιών, startups και ερευνητικών ομάδων για την ανάπτυξη καινοτόμων επιχειρηματικών εγχειρημάτων.&lt;/p&gt;</description>
 </item>
 <item>
 <title>HEALTH-IQ: Παρουσίαση της Εθνικής Ψηφιακής Πλατφόρμας Παρακολούθησης της Ποιότητας των Υπηρεσιών Υγείας (Quality-for-All)</title>
