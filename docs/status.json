@@ -1,11 +1,11 @@
 {
-  "built": "2026-12-24T18:50:56.319388+00:00",
-  "items": 34,
+  "built": "2026-12-25T01:24:12.919537+00:00",
+  "items": 36,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 11,
-      "kept": 11,
+      "fetched": 12,
+      "kept": 12,
       "error": ""
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Stayhappening — Athens",
       "fetched": 100,
-      "kept": 1,
+      "kept": 3,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
     {
       "name": "EMEA.gr",
       "fetched": 15,
-      "kept": 2,
+      "kept": 0,
       "error": ""
     },
     {
@@ -88,14 +88,14 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 198,
+      "fetched": 203,
       "kept": 1,
       "error": ""
     },
     {
       "name": "Business Daily",
       "fetched": 40,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
