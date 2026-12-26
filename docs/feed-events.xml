@@ -6,7 +6,7 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 10:11:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 17:42:47 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>[31 Dec] 🌙 Thursday Social Night | Meet New People in Athens@Mint bar</title>
@@ -52,15 +52,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AWS gives university students 12 months of cloud and AI training for free, worth $449. Most students we meet have never heard of it. On 27 December, we claim it together, live and step by step. **Sunday, 27 December 2026 · 7pm to 8.30pm (Türkiye time) · Online** Our first Build Night brought 150+ people together at Sabancı University in October. Now we're taking it online with the Aspire Türkiye Alumni Entrepreneurship Hub, so students anywhere in Türkiye can join. **What you'll do** * Learn what the cloud is, what AWS runs and why AWS skills keep coming up in internships and jobs * Verify your student status on AWS Builder Center and unlock 12 months of AWS Skill Builder premium with us on …&lt;/p&gt;</description>
-</item>
-<item>
-<title>[26 Dec] Hack The Box Meetup: Jordan #09</title>
-<link>https://www.meetup.com/hack-the-box-meetup-amman-jo/events/317910031/</link>
-<guid isPermaLink="false">url:https://meetup.com/hack-the-box-meetup-amman-jo/events/317910031</guid>
-<pubDate>Tue, 22 Dec 2026 10:23:31 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 12:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Join us in the meetup for HackTheBox Jordan community! This meetup will be online in the HTB Jordan Discord Server. We will be solving some labs, have a deep-dive about HTB Academy and do some giveways. See you there!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[11 Jan] Women On the RISE Speed Networking</title>
@@ -144,15 +135,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[26 Dec] AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2</title>
-<link>https://www.meetup.com/developer-group-ahlen/events/317584508/</link>
-<guid isPermaLink="false">url:https://meetup.com/developer-group-ahlen/events/317584508</guid>
-<pubDate>Sat, 19 Dec 2026 05:22:36 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app. Week 2: Stateful Agent Backends with Serverpod &amp;amp; Gemini 🌐 Format: Online Session (GDG Ahlen &amp;amp; GDG Münster) 📅 Date: December 26, 2026 📍 Location: ONLINE 💻 What to Expect in Week 2: An AI agent without a real backend is trapped in a temporary chat window—to do meaningful work in production, AI Agents need persistent database state, structured schemas, secure API secret management, and typed server endpoints. Continuing our shared 4-week multi-agent ap…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[16 Jun] ISA OT Cybersecurity Summit</title>
 <link>https://dev.events/conferences/isa-ot-cybersecurity-summit-nqdmvtly</link>
 <guid isPermaLink="false">url:https://dev.events/conferences/isa-ot-cybersecurity-summit-nqdmvtly</guid>
@@ -167,8 +149,8 @@
 <guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317707395</guid>
 <pubDate>Wed, 16 Dec 2026 05:59:00 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 28 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 28 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[07 Jan] Power BI Development in the Agentic Era</title>

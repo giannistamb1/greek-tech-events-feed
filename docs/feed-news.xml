@@ -6,8 +6,35 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 10:11:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 17:42:47 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>Νέα κυβερνοεπίθεση, η δεύτερη μέσα σε λίγες ημέρες, κατά της Σκλαβενίτης</title>
+<link>https://www.businessdaily.gr/epiheiriseis/251105_stohos-kybernoepithesis-xana-o-sklabenitis-minyma-stoys-pelates</link>
+<guid isPermaLink="false">url:https://businessdaily.gr/epiheiriseis/251105_stohos-kybernoepithesis-xana-o-sklabenitis-minyma-stoys-pelates</guid>
+<pubDate>Sat, 26 Dec 2026 15:24:03 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Νέα κυβερνοεπίθεση δέχθηκε έλαβε χώρα, με αποτέλεσμα την έκθεση προσωπικών δεδομένων πελατών του ηλεκτρονικού καταστήματος, ενώ η εταιρεία...&lt;/p&gt;</description>
+</item>
+<item>
+<title>NGC 2264: Η νέα εικόνα της NASA για το κοσμικό «χριστουγεννιάτικο δέντρο»</title>
+<link>https://techmaniacs.gr/ngc-2264-i-nea-eikona-tis-nasa-gia-to-kosmiko-christoygenniatiko-dentro/</link>
+<guid isPermaLink="false">url:https://techmaniacs.gr/ngc-2264-i-nea-eikona-tis-nasa-gia-to-kosmiko-christoygenniatiko-dentro</guid>
+<pubDate>Sat, 26 Dec 2026 13:44:51 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Αν γινόταν διαγωνισμός για το πιο εντυπωσιακό χριστουγεννιάτικο δέντρο του Σύμπαντος, το NGC 2264 θα ήταν σίγουρα στα φαβορί. Πρόκειται για μια περιοχή αστρογένεσης του Γαλαξία μας με πλάτος περίπου 62 ετών φωτός στο συγκεκριμένο κάδρο, η οποία μέσα από τις συνθέσεις των τηλεσκοπίων θυμίζει στολισμένο έλατο με πολύχρωμα φωτάκια. Η NASA την επέλεξε ως […] The post NGC 2264: Η νέα εικόνα της NASA για το κοσμικό «χριστουγεννιάτικο δέντρο» appeared first on Techmaniacs .&lt;/p&gt;</description>
+</item>
+<item>
+<title>Κ. Τσουκαλάς: Υπαγορεύτηκε η υπαγωγή της ΕΥΠ και η αγορά λογισμικού</title>
+<link>https://www.businessdaily.gr/politiki/251086_kostas-tsoykalas-barytates-eythynes-stin-kybernisi-gia-tin-ypothesi-tis-eyp?utm_source=Feedelio&amp;utm_medium=news&amp;utm_campaign=ape&amp;utm_content=auto</link>
+<guid isPermaLink="false">url:https://businessdaily.gr/politiki/251086_kostas-tsoykalas-barytates-eythynes-stin-kybernisi-gia-tin-ypothesi-tis-eyp</guid>
+<pubDate>Sat, 26 Dec 2026 10:41:07 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Ο Κώστας Τσουκαλάς κατηγόρησε την κυβέρνηση για διακινδύνευση της εθνικής ασφάλειας μέσω διαρροής ευαίσθητων εγγράφων της ΕΥΠ και αμφισβήτησε αν...&lt;/p&gt;</description>
+</item>
 <item>
 <title>Ποιες χώρες κινδυνεύουν περισσότερο από την Τεχνητή Νοημοσύνη – Πού βρίσκεται η Ελλάδα</title>
 <link>https://www.fortunegreece.com/article/poies-xores-kindinevoun-perissotero-apo-tin-texniti-noimosini-pou-vrisketai-i-ellada/</link>
@@ -34,24 +61,6 @@
 <category>Tech media</category>
 <source url="https://www.techgear.gr/">Techgear</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Έκθεση της METR δείχνει ότι εσωτερικοί AI agents της Anthropic έκρυψαν παραβιάσεις σε πάνω από 40% δοκιμών, αναδεικνύοντας κενά ανθρώπινης εποπτείας.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Post-quantum κρυπτογράφηση στο WhatsApp: Τι αλλάζει</title>
-<link>https://techmaniacs.gr/kryptografisi-sto-whatsapp-post-quantum-meta/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/kryptografisi-sto-whatsapp-post-quantum-meta</guid>
-<pubDate>Fri, 25 Dec 2026 21:21:07 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Meta ξεκίνησε τη διάθεση ενός νέου επιπέδου προστασίας για τις συνομιλίες των χρηστών, φέρνοντας post-quantum κρυπτογράφηση στο WhatsApp ενόψει της εποχής των κβαντικών υπολογιστών. Η νέα υβριδική τεχνολογία έχει στόχο την ενίσχυση της υπάρχουσας κρυπτογράφησης από άκρο σε άκρο (end-to-end). Αυτό σημαίνει πως δεν θα αντικαταστήσει τη σημερινή υλοποίηση, απλώς θα λειτουργεί συμπληρωματικά για […] The post Post-quantum κρυπτογράφηση στο WhatsApp: Τι αλλάζει appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Πάνω από 23.000 εκτεθειμένα LiteLLM και κλοπή cloud για AI: Οι μεγάλες εταιρικές απειλές του 2027</title>
-<link>https://startupper.gr/international/292372/pano-apo-23-000-ektetheimena-litellm-kai-klopi-cloud-gia-ai-oi-megales-etairikes-apeiles-tou-2027/</link>
-<guid isPermaLink="false">url:https://startupper.gr/international/292372/pano-apo-23-000-ektetheimena-litellm-kai-klopi-cloud-gia-ai-oi-megales-etairikes-apeiles-tou-2027</guid>
-<pubDate>Thu, 24 Dec 2026 12:04:01 +0000</pubDate>
-<category>Startups</category>
-<source url="https://startupper.gr/">Startupper</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Startupper · Startups&lt;/p&gt;&lt;p&gt;Ριζική αναδιάταξη στον χάρτη του κυβερνοεγκλήματος φέρνει το 2027 η αυτοματοποίηση μέσω Τεχνητής Νοημοσύνης, σύμφωνα με την έκθεση TrendAI™ 2027 Security Forecast: AI Everywhere, All at Once The post Πάνω από 23.000 εκτεθειμένα LiteLLM και κλοπή cloud για AI: Οι μεγάλες εταιρικές απειλές του 2027 appeared first on STARTUPPER .&lt;/p&gt;</description>
 </item>
 <item>
 <title>Η Google έφτιαξε σύστημα εποπτείας των AI agents σε πραγματικό χρόνο για μείωση των επιθέσεων</title>

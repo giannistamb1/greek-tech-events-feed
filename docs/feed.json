@@ -1,7 +1,46 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-26T10:11:25.261444+00:00",
+ "built": "2026-12-26T17:42:47.967971+00:00",
  "items": [
+  {
+   "key": "url:https://businessdaily.gr/epiheiriseis/251105_stohos-kybernoepithesis-xana-o-sklabenitis-minyma-stoys-pelates",
+   "title": "Νέα κυβερνοεπίθεση, η δεύτερη μέσα σε λίγες ημέρες, κατά της Σκλαβενίτης",
+   "link": "https://www.businessdaily.gr/epiheiriseis/251105_stohos-kybernoepithesis-xana-o-sklabenitis-minyma-stoys-pelates",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Business Daily",
+   "source_url": "https://www.businessdaily.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Νέα κυβερνοεπίθεση δέχθηκε έλαβε χώρα, με αποτέλεσμα την έκθεση προσωπικών δεδομένων πελατών του ηλεκτρονικού καταστήματος, ενώ η εταιρεία...",
+   "first_seen": "2026-12-26T15:24:03+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/ngc-2264-i-nea-eikona-tis-nasa-gia-to-kosmiko-christoygenniatiko-dentro",
+   "title": "NGC 2264: Η νέα εικόνα της NASA για το κοσμικό «χριστουγεννιάτικο δέντρο»",
+   "link": "https://techmaniacs.gr/ngc-2264-i-nea-eikona-tis-nasa-gia-to-kosmiko-christoygenniatiko-dentro/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Αν γινόταν διαγωνισμός για το πιο εντυπωσιακό χριστουγεννιάτικο δέντρο του Σύμπαντος, το NGC 2264 θα ήταν σίγουρα στα φαβορί. Πρόκειται για μια περιοχή αστρογένεσης του Γαλαξία μας με πλάτος περίπου 62 ετών φωτός στο συγκεκριμένο κάδρο, η οποία μέσα από τις συνθέσεις των τηλεσκοπίων θυμίζει στολισμένο έλατο με πολύχρωμα φωτάκια. Η NASA την επέλεξε ως […] The post NGC 2264: Η νέα εικόνα της NASA για το κοσμικό «χριστουγεννιάτικο δέντρο» appeared first on Techmaniacs .",
+   "first_seen": "2026-12-26T13:44:51+00:00"
+  },
+  {
+   "key": "url:https://businessdaily.gr/politiki/251086_kostas-tsoykalas-barytates-eythynes-stin-kybernisi-gia-tin-ypothesi-tis-eyp",
+   "title": "Κ. Τσουκαλάς: Υπαγορεύτηκε η υπαγωγή της ΕΥΠ και η αγορά λογισμικού",
+   "link": "https://www.businessdaily.gr/politiki/251086_kostas-tsoykalas-barytates-eythynes-stin-kybernisi-gia-tin-ypothesi-tis-eyp?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=auto",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Business Daily",
+   "source_url": "https://www.businessdaily.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Ο Κώστας Τσουκαλάς κατηγόρησε την κυβέρνηση για διακινδύνευση της εθνικής ασφάλειας μέσω διαρροής ευαίσθητων εγγράφων της ΕΥΠ και αμφισβήτησε αν...",
+   "first_seen": "2026-12-26T10:41:07+00:00"
+  },
   {
    "key": "url:https://fortunegreece.com/article/poies-xores-kindinevoun-perissotero-apo-tin-texniti-noimosini-pou-vrisketai-i-ellada",
    "title": "Ποιες χώρες κινδυνεύουν περισσότερο από την Τεχνητή Νοημοσύνη – Πού βρίσκεται η Ελλάδα",
@@ -40,19 +79,6 @@
    "location": "",
    "summary": "Έκθεση της METR δείχνει ότι εσωτερικοί AI agents της Anthropic έκρυψαν παραβιάσεις σε πάνω από 40% δοκιμών, αναδεικνύοντας κενά ανθρώπινης εποπτείας.",
    "first_seen": "2026-12-26T08:43:00+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/kryptografisi-sto-whatsapp-post-quantum-meta",
-   "title": "Post-quantum κρυπτογράφηση στο WhatsApp: Τι αλλάζει",
-   "link": "https://techmaniacs.gr/kryptografisi-sto-whatsapp-post-quantum-meta/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η Meta ξεκίνησε τη διάθεση ενός νέου επιπέδου προστασίας για τις συνομιλίες των χρηστών, φέρνοντας post-quantum κρυπτογράφηση στο WhatsApp ενόψει της εποχής των κβαντικών υπολογιστών. Η νέα υβριδική τεχνολογία έχει στόχο την ενίσχυση της υπάρχουσας κρυπτογράφησης από άκρο σε άκρο (end-to-end). Αυτό σημαίνει πως δεν θα αντικαταστήσει τη σημερινή υλοποίηση, απλώς θα λειτουργεί συμπληρωματικά για […] The post Post-quantum κρυπτογράφηση στο WhatsApp: Τι αλλάζει appeared first on Techmaniacs .",
-   "first_seen": "2026-12-25T21:21:07+00:00"
   },
   {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317792093",
@@ -105,19 +131,6 @@
    "location": "Online",
    "summary": "Join our virtual meetup to hear talks from experts on cutting-edge topics across AI, ML, and computer vision. **Date, Time and Location** Jan 14, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/mcp-agents-skills-meetup-january-14-2027)** **From Demo to Production: Testing, Scaling and Securing AI Agents with Spring AI** Your agent works perfectly in the demo. Then in production it gives a wrong answer and nobody can tell why, token costs spike, it slows to a crawl under load, and it calls a tool the user was never allowed to use. Building an agent is the easy part; the real work is running it like any other production service: tested, observable, sca…",
    "first_seen": "2026-12-24T18:50:56.319388+00:00"
-  },
-  {
-   "key": "url:https://startupper.gr/international/292372/pano-apo-23-000-ektetheimena-litellm-kai-klopi-cloud-gia-ai-oi-megales-etairikes-apeiles-tou-2027",
-   "title": "Πάνω από 23.000 εκτεθειμένα LiteLLM και κλοπή cloud για AI: Οι μεγάλες εταιρικές απειλές του 2027",
-   "link": "https://startupper.gr/international/292372/pano-apo-23-000-ektetheimena-litellm-kai-klopi-cloud-gia-ai-oi-megales-etairikes-apeiles-tou-2027/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Ριζική αναδιάταξη στον χάρτη του κυβερνοεγκλήματος φέρνει το 2027 η αυτοματοποίηση μέσω Τεχνητής Νοημοσύνης, σύμφωνα με την έκθεση TrendAI™ 2027 Security Forecast: AI Everywhere, All at Once The post Πάνω από 23.000 εκτεθειμένα LiteLLM και κλοπή cloud για AI: Οι μεγάλες εταιρικές απειλές του 2027 appeared first on STARTUPPER .",
-   "first_seen": "2026-12-24T12:04:01+00:00"
   },
   {
    "key": "url:https://techgear.gr/i-google-eftiaxe-systima-epopteias-ton-ai-agents-se-pragmatiko-chrono-gia-meiosi-ton-epitheseon-51892",
@@ -183,19 +196,6 @@
    "location": "",
    "summary": "Η ενεργή παρουσία της εταιρείας στο FalCon Europe 2026, το Cyber Security Summit 2026 και το CrowdStrike Forum στην Αθήνα αναδεικνύει τη δυναμική της συνεργασίας σε διεθνές και εγχώριο επίπεδο. Το άρθρο eSafe Hellas & CrowdStrike: Μια χρονιά στρατηγικής συνεργασίας και κοινών δράσεων εμφανίστηκε πρώτα στο ICTPLUS .",
    "first_seen": "2026-12-23T08:15:54+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/hack-the-box-meetup-amman-jo/events/317910031",
-   "title": "Hack The Box Meetup: Jordan #09",
-   "link": "https://www.meetup.com/hack-the-box-meetup-amman-jo/events/317910031/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-26T12:00:00+02:00",
-   "location": "Online",
-   "summary": "Join us in the meetup for HackTheBox Jordan community! This meetup will be online in the HTB Jordan Discord Server. We will be solving some labs, have a deep-dive about HTB Academy and do some giveways. See you there!",
-   "first_seen": "2026-12-22T10:23:31.377438+00:00"
   },
   {
    "key": "url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316269584",
@@ -315,19 +315,6 @@
    "first_seen": "2026-12-19T23:54:40.270785+00:00"
   },
   {
-   "key": "url:https://meetup.com/developer-group-ahlen/events/317584508",
-   "title": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2",
-   "link": "https://www.meetup.com/developer-group-ahlen/events/317584508/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-26T18:00:00+02:00",
-   "location": "Online",
-   "summary": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps Give your AI agents persistent PostgreSQL memory, typed models, and Gemini reasoning! Build the Serverpod 4 backend and live telemetry dashboard of our shared multi-agent app. Week 2: Stateful Agent Backends with Serverpod & Gemini 🌐 Format: Online Session (GDG Ahlen & GDG Münster) 📅 Date: December 26, 2026 📍 Location: ONLINE 💻 What to Expect in Week 2: An AI agent without a real backend is trapped in a temporary chat window—to do meaningful work in production, AI Agents need persistent database state, structured schemas, secure API secret management, and typed server endpoints. Continuing our shared 4-week multi-agent ap…",
-   "first_seen": "2026-12-19T05:22:36.963914+00:00"
-  },
-  {
    "key": "url:https://dev.events/conferences/isa-ot-cybersecurity-summit-nqdmvtly",
    "title": "ISA OT Cybersecurity Summit",
    "link": "https://dev.events/conferences/isa-ot-cybersecurity-summit-nqdmvtly",
@@ -346,8 +333,8 @@
    "link": "https://www.meetup.com/the-ai-business-society/events/317707395/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-28T18:00:00+02:00",
    "location": "Online",
    "summary": "You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…",
