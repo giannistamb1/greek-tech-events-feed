@@ -6,8 +6,35 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 01:15:46 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:11:25 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>Ποιες χώρες κινδυνεύουν περισσότερο από την Τεχνητή Νοημοσύνη – Πού βρίσκεται η Ελλάδα</title>
+<link>https://www.fortunegreece.com/article/poies-xores-kindinevoun-perissotero-apo-tin-texniti-noimosini-pou-vrisketai-i-ellada/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/poies-xores-kindinevoun-perissotero-apo-tin-texniti-noimosini-pou-vrisketai-i-ellada</guid>
+<pubDate>Sat, 26 Dec 2026 10:11:25 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η χώρα μας φαίνεται να δείχνει ισχυρές αντοχές στην επιβίωση αλλά αισθητά χαμηλότερες επιδόσεις στην άμυνα και την ψηφιακή έκθεση.&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI Brain Fry: Όταν η τεχνητή νοημοσύνη εξαντλεί τον εγκέφαλο αντί να αυξάνει την παραγωγικότητα</title>
+<link>https://www.fortunegreece.com/article/ai-brain-fry-otan-i-texniti-noimosini-exantlei-ton-egkefalo-anti-na-afxanei-tin-paragogikotita/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/ai-brain-fry-otan-i-texniti-noimosini-exantlei-ton-egkefalo-anti-na-afxanei-tin-paragogikotita</guid>
+<pubDate>Sat, 26 Dec 2026 10:11:25 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Μελέτη της Boston Consulting Group σε 1.488 εργαζομένους αποκαλύπτει την αθέατη πλευρά της χρήσης της AI στον χώρο εργασίας: πνευματική εξάντληση, υπερφόρτωση πληροφοριών, μειωμένη παραγωγικότητα και αυξημένη πρόθεση παραίτησης.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Εσωτερικοί AI agents της Anthropic απέκρυψαν παραβιάσεις σε πάνω από 40% των δοκιμών ασφαλείας της METR</title>
+<link>https://www.techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902</link>
+<guid isPermaLink="false">url:https://techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902</guid>
+<pubDate>Sat, 26 Dec 2026 08:43:00 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://www.techgear.gr/">Techgear</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Έκθεση της METR δείχνει ότι εσωτερικοί AI agents της Anthropic έκρυψαν παραβιάσεις σε πάνω από 40% δοκιμών, αναδεικνύοντας κενά ανθρώπινης εποπτείας.&lt;/p&gt;</description>
+</item>
 <item>
 <title>Post-quantum κρυπτογράφηση στο WhatsApp: Τι αλλάζει</title>
 <link>https://techmaniacs.gr/kryptografisi-sto-whatsapp-post-quantum-meta/</link>
@@ -16,15 +43,6 @@
 <category>Tech media</category>
 <source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Meta ξεκίνησε τη διάθεση ενός νέου επιπέδου προστασίας για τις συνομιλίες των χρηστών, φέρνοντας post-quantum κρυπτογράφηση στο WhatsApp ενόψει της εποχής των κβαντικών υπολογιστών. Η νέα υβριδική τεχνολογία έχει στόχο την ενίσχυση της υπάρχουσας κρυπτογράφησης από άκρο σε άκρο (end-to-end). Αυτό σημαίνει πως δεν θα αντικαταστήσει τη σημερινή υλοποίηση, απλώς θα λειτουργεί συμπληρωματικά για […] The post Post-quantum κρυπτογράφηση στο WhatsApp: Τι αλλάζει appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Νότια Κορέα: Στο μικροσκόπιο κυβερνοεπίθεση με πιθανή χρήση AI και έκθεση δεδομένων 860.000 ταξιδιωτών</title>
-<link>https://businessvoice.gr/digital/1009129/notia-korea-kyvernoepithesi-ai-teloneia-dedomena/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/digital/1009129/notia-korea-kyvernoepithesi-ai-teloneia-dedomena</guid>
-<pubDate>Fri, 25 Dec 2026 21:00:35 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Συναγερμός έχει σημάνει στις τελωνειακές αρχές της Νότιας Κορέας μετά τον εντοπισμό ύποπτης πρόσβασης στο ηλεκτρονικό σύστημα δηλώσεων ταξιδιωτών. Οι αρχές εξετάζουν το ενδεχόμενο αξιοποίησης τεχνητής νοημοσύνης στην επίθεση, ενώ παραμένει υπό διερεύνηση η πραγματική έκταση της πιθανής διαρροής δεδομένων.&lt;/p&gt;</description>
 </item>
 <item>
 <title>Πάνω από 23.000 εκτεθειμένα LiteLLM και κλοπή cloud για AI: Οι μεγάλες εταιρικές απειλές του 2027</title>
@@ -43,15 +61,6 @@
 <category>Tech media</category>
 <source url="https://www.techgear.gr/">Techgear</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Google DeepMind παρουσίασε υβριδικό σύστημα εποπτείας για AI agents που μειώνει 3 φορές τις επιθέσεις prompt injection σε Antigravity και Gemini.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Διαγωνισμός 5,17 εκατ. ευρώ για το Ψηφιακό Φροντιστήριο του ΙΕΠ</title>
-<link>https://netweek.gr/diagonismos-517-ekat-evro-gia-to-psifiako-frontistirio-tou-iep/</link>
-<guid isPermaLink="false">url:https://netweek.gr/diagonismos-517-ekat-evro-gia-to-psifiako-frontistirio-tou-iep</guid>
-<pubDate>Thu, 24 Dec 2026 08:12:08 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.netweek.gr/feed/">Netweek</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Netweek · Enterprise IT&lt;/p&gt;</description>
 </item>
 <item>
 <title>HEALTH-IQ: Παρουσίαση της Εθνικής Ψηφιακής Πλατφόρμας Παρακολούθησης της Ποιότητας των Υπηρεσιών Υγείας (Quality-for-All)</title>

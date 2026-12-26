@@ -6,7 +6,7 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 01:15:46 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:11:25 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>[31 Dec] 🌙 Thursday Social Night | Meet New People in Athens@Mint bar</title>
@@ -45,22 +45,13 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 14 January 2027, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Join our virtual meetup to hear talks from experts on cutting-edge topics across AI, ML, and computer vision. **Date, Time and Location** Jan 14, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/mcp-agents-skills-meetup-january-14-2027)** **From Demo to Production: Testing, Scaling and Securing AI Agents with Spring AI** Your agent works perfectly in the demo. Then in production it gives a wrong answer and nobody can tell why, token costs spike, it slows to a crawl under load, and it calls a tool the user was never allowed to use. Building an agent is the easy part; the real work is running it like any other production service: tested, observable, sca…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[30 Dec] Record on Your Phone, Edit with AI: A 2027 Starter Class [ONLINE]</title>
-<link>https://www.meetup.com/the-ai-business-society/events/317849773/</link>
-<guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317849773</guid>
-<pubDate>Thu, 24 Dec 2026 10:33:01 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 30 December 2026, 22:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Everything you need to start with video is already in your pocket. In this 45-minute online class, business owners in London see how to edit videos with AI, using Claude, so 2027 starts with a routine that sticks. **What we'll cover:** • Choosing the right length and format for each platform • Keeping your videos on brand without a designer • Writing a hook for the first three seconds • A simple weekly routine for filming and editing • Quick fixes for sound and light before you edit • When it makes sense to hand the editing off **Format:** About 45 minutes online. Each step is shown on screen with real examples, so you can repeat it on your own. **Who it's for:** small business owners in Lon…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[27 Dec] Build Night: Aspire Edition</title>
 <link>https://www.meetup.com/aws-sbg-at-sabanci-university/events/317919785/</link>
 <guid isPermaLink="false">url:https://meetup.com/aws-sbg-at-sabanci-university/events/317919785</guid>
 <pubDate>Thu, 24 Dec 2026 10:33:01 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AWS gives university students 12 months of cloud and AI training for free, worth $449. Most students we meet have never heard of it. On 27 December, we claim it together, live and step by step. **Sunday, 27 December 2026 · 7pm to 8.30pm (Türkiye time) · Online** Our first Build Night brought 150+ people together at Sabancı University in October. Now we're taking it online with the Aspire Türkiye Alumni Entrepreneurship Hub, so students anywhere in Türkiye can join. **What you'll do** * Learn what the cloud is, what AWS runs and why AWS skills keep coming up in internships and jobs * Verify your student status on AWS Builder Center and unlock 12 months of AWS Skill Builder premium with us on …&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AWS gives university students 12 months of cloud and AI training for free, worth $449. Most students we meet have never heard of it. On 27 December, we claim it together, live and step by step. **Sunday, 27 December 2026 · 7pm to 8.30pm (Türkiye time) · Online** Our first Build Night brought 150+ people together at Sabancı University in October. Now we're taking it online with the Aspire Türkiye Alumni Entrepreneurship Hub, so students anywhere in Türkiye can join. **What you'll do** * Learn what the cloud is, what AWS runs and why AWS skills keep coming up in internships and jobs * Verify your student status on AWS Builder Center and unlock 12 months of AWS Skill Builder premium with us on …&lt;/p&gt;</description>
 </item>
 <item>
 <title>[26 Dec] Hack The Box Meetup: Jordan #09</title>
@@ -68,8 +59,17 @@
 <guid isPermaLink="false">url:https://meetup.com/hack-the-box-meetup-amman-jo/events/317910031</guid>
 <pubDate>Tue, 22 Dec 2026 10:23:31 +0000</pubDate>
 <category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 12:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Join us in the meetup for HackTheBox Jordan community! This meetup will be online in the HTB Jordan Discord Server. We will be solving some labs, have a deep-dive about HTB Academy and do some giveways. See you there!&lt;/p&gt;</description>
+</item>
+<item>
+<title>[11 Jan] Women On the RISE Speed Networking</title>
+<link>https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316269584/</link>
+<guid isPermaLink="false">url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316269584</guid>
+<pubDate>Mon, 21 Dec 2026 21:07:32 +0000</pubDate>
+<category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 12:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join us in the meetup for HackTheBox Jordan community! This meetup will be online in the HTB Jordan Discord Server. We will be solving some labs, have a deep-dive about HTB Academy and do some giveways. See you there!&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 11 January 2027, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[31 Dec] 🌙Thuersday social night|Meet new people in Athens@ Mint Bar 🔥</title>
@@ -86,8 +86,8 @@
 <guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317789695</guid>
 <pubDate>Mon, 21 Dec 2026 10:45:14 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 04 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Admin has a way of filling every gap in the day. Monisha shows London owners, live on screen, how to pass drafts, summaries and planning to Claude. **What we'll cover:** • Spot the tasks that eat your week and which ones AI can take • Turn meeting notes, emails and to-dos into a plan in minutes • Create reusable prompts for the jobs you repeat every week • Walk away with a weekly routine you can start tomorrow **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, founders and managers who feel buried in admin and want hours back each week. **Bring:** a laptop, a f…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 04 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Admin has a way of filling every gap in the day. Monisha shows London owners, live on screen, how to pass drafts, summaries and planning to Claude. **What we'll cover:** • Spot the tasks that eat your week and which ones AI can take • Turn meeting notes, emails and to-dos into a plan in minutes • Create reusable prompts for the jobs you repeat every week • Walk away with a weekly routine you can start tomorrow **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, founders and managers who feel buried in admin and want hours back each week. **Bring:** a laptop, a f…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[11 Jan] First session: set it up safely, build your first real thing</title>
@@ -167,8 +167,8 @@
 <guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317707395</guid>
 <pubDate>Wed, 16 Dec 2026 05:59:00 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 28 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 28 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[07 Jan] Power BI Development in the Agentic Era</title>

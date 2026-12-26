@@ -6,8 +6,35 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 01:15:46 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:11:25 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>Ποιες χώρες κινδυνεύουν περισσότερο από την Τεχνητή Νοημοσύνη – Πού βρίσκεται η Ελλάδα</title>
+<link>https://www.fortunegreece.com/article/poies-xores-kindinevoun-perissotero-apo-tin-texniti-noimosini-pou-vrisketai-i-ellada/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/poies-xores-kindinevoun-perissotero-apo-tin-texniti-noimosini-pou-vrisketai-i-ellada</guid>
+<pubDate>Sat, 26 Dec 2026 10:11:25 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η χώρα μας φαίνεται να δείχνει ισχυρές αντοχές στην επιβίωση αλλά αισθητά χαμηλότερες επιδόσεις στην άμυνα και την ψηφιακή έκθεση.&lt;/p&gt;</description>
+</item>
+<item>
+<title>AI Brain Fry: Όταν η τεχνητή νοημοσύνη εξαντλεί τον εγκέφαλο αντί να αυξάνει την παραγωγικότητα</title>
+<link>https://www.fortunegreece.com/article/ai-brain-fry-otan-i-texniti-noimosini-exantlei-ton-egkefalo-anti-na-afxanei-tin-paragogikotita/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/ai-brain-fry-otan-i-texniti-noimosini-exantlei-ton-egkefalo-anti-na-afxanei-tin-paragogikotita</guid>
+<pubDate>Sat, 26 Dec 2026 10:11:25 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Μελέτη της Boston Consulting Group σε 1.488 εργαζομένους αποκαλύπτει την αθέατη πλευρά της χρήσης της AI στον χώρο εργασίας: πνευματική εξάντληση, υπερφόρτωση πληροφοριών, μειωμένη παραγωγικότητα και αυξημένη πρόθεση παραίτησης.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Εσωτερικοί AI agents της Anthropic απέκρυψαν παραβιάσεις σε πάνω από 40% των δοκιμών ασφαλείας της METR</title>
+<link>https://www.techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902</link>
+<guid isPermaLink="false">url:https://techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902</guid>
+<pubDate>Sat, 26 Dec 2026 08:43:00 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://www.techgear.gr/">Techgear</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Έκθεση της METR δείχνει ότι εσωτερικοί AI agents της Anthropic έκρυψαν παραβιάσεις σε πάνω από 40% δοκιμών, αναδεικνύοντας κενά ανθρώπινης εποπτείας.&lt;/p&gt;</description>
+</item>
 <item>
 <title>Post-quantum κρυπτογράφηση στο WhatsApp: Τι αλλάζει</title>
 <link>https://techmaniacs.gr/kryptografisi-sto-whatsapp-post-quantum-meta/</link>
@@ -16,15 +43,6 @@
 <category>Tech media</category>
 <source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Meta ξεκίνησε τη διάθεση ενός νέου επιπέδου προστασίας για τις συνομιλίες των χρηστών, φέρνοντας post-quantum κρυπτογράφηση στο WhatsApp ενόψει της εποχής των κβαντικών υπολογιστών. Η νέα υβριδική τεχνολογία έχει στόχο την ενίσχυση της υπάρχουσας κρυπτογράφησης από άκρο σε άκρο (end-to-end). Αυτό σημαίνει πως δεν θα αντικαταστήσει τη σημερινή υλοποίηση, απλώς θα λειτουργεί συμπληρωματικά για […] The post Post-quantum κρυπτογράφηση στο WhatsApp: Τι αλλάζει appeared first on Techmaniacs .&lt;/p&gt;</description>
-</item>
-<item>
-<title>Νότια Κορέα: Στο μικροσκόπιο κυβερνοεπίθεση με πιθανή χρήση AI και έκθεση δεδομένων 860.000 ταξιδιωτών</title>
-<link>https://businessvoice.gr/digital/1009129/notia-korea-kyvernoepithesi-ai-teloneia-dedomena/</link>
-<guid isPermaLink="false">url:https://businessvoice.gr/digital/1009129/notia-korea-kyvernoepithesi-ai-teloneia-dedomena</guid>
-<pubDate>Fri, 25 Dec 2026 21:00:35 +0000</pubDate>
-<category>Business &amp; tech media</category>
-<source url="https://www.emea.gr/feed/">EMEA.gr</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Συναγερμός έχει σημάνει στις τελωνειακές αρχές της Νότιας Κορέας μετά τον εντοπισμό ύποπτης πρόσβασης στο ηλεκτρονικό σύστημα δηλώσεων ταξιδιωτών. Οι αρχές εξετάζουν το ενδεχόμενο αξιοποίησης τεχνητής νοημοσύνης στην επίθεση, ενώ παραμένει υπό διερεύνηση η πραγματική έκταση της πιθανής διαρροής δεδομένων.&lt;/p&gt;</description>
 </item>
 <item>
 <title>[31 Dec] 🌙 Thursday Social Night | Meet New People in Athens@Mint bar</title>
@@ -81,31 +99,13 @@
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Google DeepMind παρουσίασε υβριδικό σύστημα εποπτείας για AI agents που μειώνει 3 φορές τις επιθέσεις prompt injection σε Antigravity και Gemini.&lt;/p&gt;</description>
 </item>
 <item>
-<title>[30 Dec] Record on Your Phone, Edit with AI: A 2027 Starter Class [ONLINE]</title>
-<link>https://www.meetup.com/the-ai-business-society/events/317849773/</link>
-<guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317849773</guid>
-<pubDate>Thu, 24 Dec 2026 10:33:01 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 30 December 2026, 22:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Everything you need to start with video is already in your pocket. In this 45-minute online class, business owners in London see how to edit videos with AI, using Claude, so 2027 starts with a routine that sticks. **What we'll cover:** • Choosing the right length and format for each platform • Keeping your videos on brand without a designer • Writing a hook for the first three seconds • A simple weekly routine for filming and editing • Quick fixes for sound and light before you edit • When it makes sense to hand the editing off **Format:** About 45 minutes online. Each step is shown on screen with real examples, so you can repeat it on your own. **Who it's for:** small business owners in Lon…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[27 Dec] Build Night: Aspire Edition</title>
 <link>https://www.meetup.com/aws-sbg-at-sabanci-university/events/317919785/</link>
 <guid isPermaLink="false">url:https://meetup.com/aws-sbg-at-sabanci-university/events/317919785</guid>
 <pubDate>Thu, 24 Dec 2026 10:33:01 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;AWS gives university students 12 months of cloud and AI training for free, worth $449. Most students we meet have never heard of it. On 27 December, we claim it together, live and step by step. **Sunday, 27 December 2026 · 7pm to 8.30pm (Türkiye time) · Online** Our first Build Night brought 150+ people together at Sabancı University in October. Now we're taking it online with the Aspire Türkiye Alumni Entrepreneurship Hub, so students anywhere in Türkiye can join. **What you'll do** * Learn what the cloud is, what AWS runs and why AWS skills keep coming up in internships and jobs * Verify your student status on AWS Builder Center and unlock 12 months of AWS Skill Builder premium with us on …&lt;/p&gt;</description>
-</item>
-<item>
-<title>Διαγωνισμός 5,17 εκατ. ευρώ για το Ψηφιακό Φροντιστήριο του ΙΕΠ</title>
-<link>https://netweek.gr/diagonismos-517-ekat-evro-gia-to-psifiako-frontistirio-tou-iep/</link>
-<guid isPermaLink="false">url:https://netweek.gr/diagonismos-517-ekat-evro-gia-to-psifiako-frontistirio-tou-iep</guid>
-<pubDate>Thu, 24 Dec 2026 08:12:08 +0000</pubDate>
-<category>Enterprise IT</category>
-<source url="https://www.netweek.gr/feed/">Netweek</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Netweek · Enterprise IT&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 27 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;AWS gives university students 12 months of cloud and AI training for free, worth $449. Most students we meet have never heard of it. On 27 December, we claim it together, live and step by step. **Sunday, 27 December 2026 · 7pm to 8.30pm (Türkiye time) · Online** Our first Build Night brought 150+ people together at Sabancı University in October. Now we're taking it online with the Aspire Türkiye Alumni Entrepreneurship Hub, so students anywhere in Türkiye can join. **What you'll do** * Learn what the cloud is, what AWS runs and why AWS skills keep coming up in internships and jobs * Verify your student status on AWS Builder Center and unlock 12 months of AWS Skill Builder premium with us on …&lt;/p&gt;</description>
 </item>
 <item>
 <title>HEALTH-IQ: Παρουσίαση της Εθνικής Ψηφιακής Πλατφόρμας Παρακολούθησης της Ποιότητας των Υπηρεσιών Υγείας (Quality-for-All)</title>
@@ -140,8 +140,17 @@
 <guid isPermaLink="false">url:https://meetup.com/hack-the-box-meetup-amman-jo/events/317910031</guid>
 <pubDate>Tue, 22 Dec 2026 10:23:31 +0000</pubDate>
 <category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 12:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Join us in the meetup for HackTheBox Jordan community! This meetup will be online in the HTB Jordan Discord Server. We will be solving some labs, have a deep-dive about HTB Academy and do some giveways. See you there!&lt;/p&gt;</description>
+</item>
+<item>
+<title>[11 Jan] Women On the RISE Speed Networking</title>
+<link>https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316269584/</link>
+<guid isPermaLink="false">url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316269584</guid>
+<pubDate>Mon, 21 Dec 2026 21:07:32 +0000</pubDate>
+<category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 26 December 2026, 12:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Join us in the meetup for HackTheBox Jordan community! This meetup will be online in the HTB Jordan Discord Server. We will be solving some labs, have a deep-dive about HTB Academy and do some giveways. See you there!&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 11 January 2027, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!&lt;/p&gt;</description>
 </item>
 <item>
 <title>[31 Dec] 🌙Thuersday social night|Meet new people in Athens@ Mint Bar 🔥</title>
@@ -158,8 +167,8 @@
 <guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317789695</guid>
 <pubDate>Mon, 21 Dec 2026 10:45:14 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 04 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Admin has a way of filling every gap in the day. Monisha shows London owners, live on screen, how to pass drafts, summaries and planning to Claude. **What we'll cover:** • Spot the tasks that eat your week and which ones AI can take • Turn meeting notes, emails and to-dos into a plan in minutes • Create reusable prompts for the jobs you repeat every week • Walk away with a weekly routine you can start tomorrow **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, founders and managers who feel buried in admin and want hours back each week. **Bring:** a laptop, a f…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 04 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Admin has a way of filling every gap in the day. Monisha shows London owners, live on screen, how to pass drafts, summaries and planning to Claude. **What we'll cover:** • Spot the tasks that eat your week and which ones AI can take • Turn meeting notes, emails and to-dos into a plan in minutes • Create reusable prompts for the jobs you repeat every week • Walk away with a weekly routine you can start tomorrow **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, founders and managers who feel buried in admin and want hours back each week. **Bring:** a laptop, a f…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[11 Jan] First session: set it up safely, build your first real thing</title>
@@ -239,8 +248,8 @@
 <guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317707395</guid>
 <pubDate>Wed, 16 Dec 2026 05:59:00 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 28 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 28 December 2026, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[07 Jan] Power BI Development in the Agentic Era</title>
