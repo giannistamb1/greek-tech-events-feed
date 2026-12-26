@@ -1,7 +1,72 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-26T17:42:47.967971+00:00",
+ "built": "2026-12-26T21:57:31.597449+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317814231",
+   "title": "🔥 Don't Spend Saturday Alone! Meet People & Make Friends in Athens",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317814231/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2027-01-02T21:30:00+02:00",
+   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
+   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🌍 ATHENS INTERNATIONAL SATURDAY – MEET PEOPLE, MAKE FRIENDS! ✨ No plans for Saturday? New in Athens? Travelling solo? Don't spend another Saturday at home! Get out, meet new people and enjoy an international night in the heart of Athens. Join locals, expats and travellers from different parts of the world for a relaxed evening of conversations, drinks, music and new connections. Come alone, bring friends or come as a couple. Whether you're outgoing, shy or introverted, you'll find frie…",
+   "first_seen": "2026-12-26T21:57:31.597449+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/excel-greek-hubs/events/317923274",
+   "title": "From Excel to Interactive Reports | Report Studio",
+   "link": "https://www.meetup.com/excel-greek-hubs/events/317923274/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-10T18:00:00+02:00",
+   "location": "Online",
+   "summary": "Μπορεί ένα αρχείο **Excel** να μετατραπεί σε μια **διαδραστική, επαγγελματική αναφορά,** την οποία ο παραλήπτης μπορεί να εξερευνήσει χωρίς να χρειάζεται **Excel**; Στη συνάντηση του Excel Greeks Hub, **ο συνδιοργανωτής της κοινότητάς μας, Γιώργος Μπλιάτσος**, θα μας παρουσιάσει το **Report Studio,** ένα **Excel add-in** που έχει αναπτύξει ο ίδιος για τη δημιουργία διαδραστικών αναφορών HTML απευθείας από το Excel. Θα ανακαλύψουμε πώς μπορούμε να αξιοποιήσουμε τα δεδομένα, τους πίνακες, τα γραφήματα και τις αναλύσεις μας, μετατρέποντάς τα σε επαγγελματικές αναφορές με λιγότερη χειροκίνητη εργασία. Τι θα δούμε: 🔹 Από το παραδοσιακό reporting στο interactive reporting 🔹 Δημιουργία διαδραστικών…",
+   "first_seen": "2026-12-26T21:57:31.597449+00:00"
+  },
+  {
+   "key": "url:https://businessvoice.gr/koinonia/1009352/asep-apotelesmata-prokiryxeis-ianouarios-2027",
+   "title": "ΑΣΕΠ: Ποια αποτελέσματα και ποιες προσκλήσεις δικαιολογητικών περιμένουν οι υποψήφιοι τον Ιανουάριο",
+   "link": "https://businessvoice.gr/koinonia/1009352/asep-apotelesmata-prokiryxeis-ianouarios-2027/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Σημαντικές εξελίξεις σε εκκρεμείς διαγωνισμούς του Δημοσίου αναμένονται έως τα τέλη Ιανουαρίου, σύμφωνα με τον ενδεικτικό προγραμματισμό του ΑΣΕΠ. Στο επίκεντρο βρίσκονται οι υποψήφιοι του πανελλήνιου γραπτού διαγωνισμού, των προκηρύξεων για την Υγεία, καθώς και της διαδικασίας στελέχωσης δημοτικής αστυνομίας.",
+   "first_seen": "2026-12-26T20:30:03+00:00"
+  },
+  {
+   "key": "url:https://businessvoice.gr/digital/1009344/mwc-barcelona-2027-elliniki-symmetochi-prothesmia-kostos",
+   "title": "MWC Barcelona 2027: Αντίστροφη μέτρηση για τις ελληνικές επιχειρήσεις που διεκδικούν θέση στη διοργάνωση",
+   "link": "https://businessvoice.gr/digital/1009344/mwc-barcelona-2027-elliniki-symmetochi-prothesmia-kostos/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η Enterprise Greece, ο ΣΕΚΕΕ και το Υπουργείο Ψηφιακής Διακυβέρνησης οργανώνουν τη 14η συνεχόμενη ελληνική συμμετοχή στο MWC Barcelona. Οι ενδιαφερόμενες επιχειρήσεις καλούνται να κινηθούν άμεσα, καθώς εκπνέει η προθεσμία υποβολής αιτήσεων, ενώ υπάρχουν πακέτα συμμετοχής ανάλογα με τις ανάγκες.",
+   "first_seen": "2026-12-26T19:50:18+00:00"
+  },
+  {
+   "key": "url:https://businessvoice.gr/epicheiriseis/1009342/fysika-ergastiriaka-diamantia-times-agora-kosmimaton",
+   "title": "Φυσικά ή εργαστηριακά διαμάντια: Πώς αλλάζει η οικονομία της πολυτέλειας στις αγορές των γιορτών",
+   "link": "https://businessvoice.gr/epicheiriseis/1009342/fysika-ergastiriaka-diamantia-times-agora-kosmimaton/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η υποχώρηση των τιμών των φυσικών διαμαντιών και η παρουσία των εργαστηριακών στη λιανική διαμορφώνουν νέα δεδομένα στην αγορά κοσμημάτων. Τα στοιχεία της De Beers αναδεικνύουν τις πιέσεις στον κλάδο και τις διαφορετικές μέσες δαπάνες των καταναλωτών για κάθε κατηγορία.",
+   "first_seen": "2026-12-26T19:40:59+00:00"
+  },
   {
    "key": "url:https://businessdaily.gr/epiheiriseis/251105_stohos-kybernoepithesis-xana-o-sklabenitis-minyma-stoys-pelates",
    "title": "Νέα κυβερνοεπίθεση, η δεύτερη μέσα σε λίγες ημέρες, κατά της Σκλαβενίτης",
@@ -14,19 +79,6 @@
    "location": "",
    "summary": "Νέα κυβερνοεπίθεση δέχθηκε έλαβε χώρα, με αποτέλεσμα την έκθεση προσωπικών δεδομένων πελατών του ηλεκτρονικού καταστήματος, ενώ η εταιρεία...",
    "first_seen": "2026-12-26T15:24:03+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/ngc-2264-i-nea-eikona-tis-nasa-gia-to-kosmiko-christoygenniatiko-dentro",
-   "title": "NGC 2264: Η νέα εικόνα της NASA για το κοσμικό «χριστουγεννιάτικο δέντρο»",
-   "link": "https://techmaniacs.gr/ngc-2264-i-nea-eikona-tis-nasa-gia-to-kosmiko-christoygenniatiko-dentro/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Αν γινόταν διαγωνισμός για το πιο εντυπωσιακό χριστουγεννιάτικο δέντρο του Σύμπαντος, το NGC 2264 θα ήταν σίγουρα στα φαβορί. Πρόκειται για μια περιοχή αστρογένεσης του Γαλαξία μας με πλάτος περίπου 62 ετών φωτός στο συγκεκριμένο κάδρο, η οποία μέσα από τις συνθέσεις των τηλεσκοπίων θυμίζει στολισμένο έλατο με πολύχρωμα φωτάκια. Η NASA την επέλεξε ως […] The post NGC 2264: Η νέα εικόνα της NASA για το κοσμικό «χριστουγεννιάτικο δέντρο» appeared first on Techmaniacs .",
-   "first_seen": "2026-12-26T13:44:51+00:00"
   },
   {
    "key": "url:https://businessdaily.gr/politiki/251086_kostas-tsoykalas-barytates-eythynes-stin-kybernisi-gia-tin-ypothesi-tis-eyp",
@@ -255,8 +307,8 @@
    "link": "https://www.meetup.com/woman-in-technogy-barcelona/events/316661392/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2027-01-06T19:00:00+02:00",
    "location": "Online",
    "summary": "**Event Summary** 5 minutes. Two women. One spark. Online. Rotate through 1-on-1 video conversations with 15+ women in tech and find your next partner, mentor, co-founder, or collaborator, from wherever you are. **Description** Want to meet interesting women in tech without the pressure, and without leaving home? This is online speed networking: a gentle, human format where you have 1-on-1 conversations with women you’d actually want to know. No pitches. No performing. Just real talks with real people. **How it works:** We all meet in a group video call to say hello and set the tone. Then the platform pairs you with another woman in a private video room. You have 5 minutes to talk. Ask each …",
@@ -287,32 +339,6 @@
    "location": "Online",
    "summary": "**Beginner course · Online · 5 × 90 min · No coding needed** This five-part course goes beyond prompting: you learn to give AI the context, tools and a clearly defined task so it can carry out real work, not just answer questions. Over five monthly sessions, you move from using AI as a chatbot to directing AI agents as practical collaborators, with Claude Code as the main tool throughout. Each session adds one building block to your own AI setup and leaves you with something you can use straight away. Your teachers demo their own real setups, and you build your version alongside them. Each session ends with an optional 30-minute open space for setup help and questions. **Sessions** * **13 Ja…",
    "first_seen": "2026-12-20T12:29:18.500691+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317727650",
-   "title": "Saturday Social at Mint Bar – International Mingle event",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317727650/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-26T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
-   "first_seen": "2026-12-19T23:54:40.270785+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317727644",
-   "title": "Saturday Social at Mint Bar – Meet, Talk & See Where the Night Goes",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317727644/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-26T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…",
-   "first_seen": "2026-12-19T23:54:40.270785+00:00"
   },
   {
    "key": "url:https://dev.events/conferences/isa-ot-cybersecurity-summit-nqdmvtly",
@@ -352,6 +378,19 @@
    "location": "Online",
    "summary": "Join our Microsoft Fabric - UK User Group for our latest webinar. This session we are excited to announce our host Microsoft MVP Leon Gordon and co-host Microsoft MVP Pragati Jain will be introducing Microsoft Principal GPM at Power BI Sujata Narayana. Join the Microsoft Fabric UK - User Group on - Microsoft Community - https://community.powerbi.com/t5/Power-BI-UK-User-Group/gh-p/pbi_UK_usergroup LinkedIn - https://www.linkedin.com/groups/8909321/ MeetUp - https://www.meetup.com/microsoft-power-bi-uk/ **Session Abstract -** Power BI development has entered a new phase that is shaped by agentic experiences. Join the product team to see how these capabilities are changing the way data solution…",
    "first_seen": "2026-12-14T14:21:20.161465+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804",
+   "title": "AWS Student Builder Group Kickoff | University of Jordan",
+   "link": "https://www.meetup.com/aws-sbg-at-university-of-jordan-amman-campus/events/317593804/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-27T17:00:00+02:00",
+   "location": "Online",
+   "summary": "**AWS Student Builder Group Kickoff** Join us for the first session of the AWS Student Builder Group at the University of Jordan! 🌟 **WHAT TO EXPECT** ☁️ Cloud Computing & AWS An introduction to cloud computing and core AWS concepts through practical examples. 💻 **AWS in Action** Explore how a student idea can turn into a cloud-powered solution through an interactive campus app example. 📚 **AWS Learning Resources** Discover AWS Builder Center and learning resources for beginners. 🤝 **Meet the Community** Learn about the AWS Student Builder Group, its activities, and ways to get involved. 💡 **Your Ideas Matter** Share your interests and vote on topics for upcoming sessions. 📅 **EVENT AGENDA**…",
+   "first_seen": "2026-12-11T23:39:32.167345+00:00"
   },
   {
    "key": "url:https://meetup.com/club-futuristico-thessaloniki/events/317159503",
