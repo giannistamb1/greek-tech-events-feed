@@ -1,17 +1,17 @@
 {
-  "built": "2026-12-27T05:54:14.655198+00:00",
-  "items": 33,
+  "built": "2026-12-27T13:29:07.802051+00:00",
+  "items": 29,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 12,
-      "kept": 12,
+      "fetched": 11,
+      "kept": 11,
       "error": ""
     },
     {
       "name": "Meetup — Thessaloniki tech",
-      "fetched": 12,
-      "kept": 12,
+      "fetched": 11,
+      "kept": 11,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
     {
       "name": "EMEA.gr",
       "fetched": 15,
-      "kept": 3,
+      "kept": 0,
       "error": ""
     },
     {
@@ -88,20 +88,20 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 132,
+      "fetched": 82,
       "kept": 2,
       "error": ""
     },
     {
       "name": "Business Daily",
       "fetched": 40,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
       "name": "Techblog",
       "fetched": 20,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
