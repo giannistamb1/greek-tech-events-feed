@@ -1,17 +1,17 @@
 {
-  "built": "2026-12-27T13:29:07.802051+00:00",
-  "items": 29,
+  "built": "2026-12-27T19:50:51.749935+00:00",
+  "items": 28,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 11,
-      "kept": 11,
+      "fetched": 9,
+      "kept": 9,
       "error": ""
     },
     {
       "name": "Meetup — Thessaloniki tech",
-      "fetched": 11,
-      "kept": 11,
+      "fetched": 7,
+      "kept": 7,
       "error": ""
     },
     {
@@ -88,7 +88,7 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 82,
+      "fetched": 88,
       "kept": 2,
       "error": ""
     },
@@ -107,7 +107,7 @@
     {
       "name": "Techmaniacs",
       "fetched": 12,
-      "kept": 0,
+      "kept": 3,
       "error": ""
     },
     {
