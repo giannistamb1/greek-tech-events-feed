@@ -1,17 +1,17 @@
 {
-  "built": "2026-12-27T19:50:51.749935+00:00",
-  "items": 28,
+  "built": "2026-12-28T01:16:09.827060+00:00",
+  "items": 30,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 9,
-      "kept": 9,
+      "fetched": 12,
+      "kept": 12,
       "error": ""
     },
     {
       "name": "Meetup — Thessaloniki tech",
-      "fetched": 7,
-      "kept": 7,
+      "fetched": 11,
+      "kept": 11,
       "error": ""
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Stayhappening — Athens",
       "fetched": 100,
-      "kept": 2,
+      "kept": 0,
       "error": ""
     },
     {

@@ -1,6 +1,6 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-27T19:50:51.749935+00:00",
+ "built": "2026-12-28T01:16:09.827060+00:00",
  "items": [
   {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317901125",
@@ -81,6 +81,19 @@
    "first_seen": "2026-12-27T10:33:49+00:00"
   },
   {
+   "key": "url:https://meetup.com/excel-greek-hubs/events/317923274",
+   "title": "From Excel to Interactive Reports | Report Studio",
+   "link": "https://www.meetup.com/excel-greek-hubs/events/317923274/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-10T18:00:00+02:00",
+   "location": "Online",
+   "summary": "Μπορεί ένα αρχείο **Excel** να μετατραπεί σε μια **διαδραστική, επαγγελματική αναφορά,** την οποία ο παραλήπτης μπορεί να εξερευνήσει χωρίς να χρειάζεται **Excel**; Στη συνάντηση του Excel Greeks Hub, **ο συνδιοργανωτής της κοινότητάς μας, Γιώργος Μπλιάτσος**, θα μας παρουσιάσει το **Report Studio,** ένα **Excel add-in** που έχει αναπτύξει ο ίδιος για τη δημιουργία διαδραστικών αναφορών HTML απευθείας από το Excel. Θα ανακαλύψουμε πώς μπορούμε να αξιοποιήσουμε τα δεδομένα, τους πίνακες, τα γραφήματα και τις αναλύσεις μας, μετατρέποντάς τα σε επαγγελματικές αναφορές με λιγότερη χειροκίνητη εργασία. Τι θα δούμε: 🔹 Από το παραδοσιακό reporting στο interactive reporting 🔹 Δημιουργία διαδραστικών…",
+   "first_seen": "2026-12-26T21:57:31.597449+00:00"
+  },
+  {
    "key": "url:https://fortunegreece.com/article/poies-xores-kindinevoun-perissotero-apo-tin-texniti-noimosini-pou-vrisketai-i-ellada",
    "title": "Ποιες χώρες κινδυνεύουν περισσότερο από την Τεχνητή Νοημοσύνη – Πού βρίσκεται η Ελλάδα",
    "link": "https://www.fortunegreece.com/article/poies-xores-kindinevoun-perissotero-apo-tin-texniti-noimosini-pou-vrisketai-i-ellada/",
@@ -133,32 +146,6 @@
    "first_seen": "2026-12-25T01:24:12.919537+00:00"
   },
   {
-   "key": "url:https://stayhappening.com/e/Αρχαία-Αγορά-των-Αθηνών-Εισιτήριο-εισόδου-Ψηφιακός-Οδηγός-Ελληνικής-Κληρονομιάς-Αθήνα-tickets-E2IT09EJH7J",
-   "title": "Αρχαία Αγορά των Αθηνών: Εισιτήριο εισόδου + Ψηφιακός Οδηγός Ελληνικής Κληρονομιάς (Αθήνα) Tickets",
-   "link": "https://stayhappening.com/e/Αρχαία-Αγορά-των-Αθηνών-Εισιτήριο-εισόδου-Ψηφιακός-Οδηγός-Ελληνικής-Κληρονομιάς-Αθήνα-tickets-E2IT09EJH7J",
-   "kind": "events",
-   "category": "Aggregator",
-   "source": "Stayhappening — Athens",
-   "source_url": "https://www.stayhappening.com/athens",
-   "starts": "2026-12-27T00:00:00+02:00",
-   "location": "Αρχαία Αγορά των Αθηνών, Αθήνα, 105 55, Athens, GR, Αρχαία Αγορά Αθηνών, 105 55 Αθήνα, Ελλάδα, Athens",
-   "summary": "",
-   "first_seen": "2026-12-25T01:24:12.919537+00:00"
-  },
-  {
-   "key": "url:https://stayhappening.com/e/Ναός-του-Ολυμπίου-Διός-Εισιτήριο-εισόδου-Ψηφιακός-Οδηγός-Ελληνικής-Κληρονομιάς-Αθήνα-tickets-E2IT09EJVI4",
-   "title": "Ναός του Ολυμπίου Διός: Εισιτήριο εισόδου + Ψηφιακός Οδηγός Ελληνικής Κληρονομιάς (Αθήνα) Tickets",
-   "link": "https://stayhappening.com/e/Ναός-του-Ολυμπίου-Διός-Εισιτήριο-εισόδου-Ψηφιακός-Οδηγός-Ελληνικής-Κληρονομιάς-Αθήνα-tickets-E2IT09EJVI4",
-   "kind": "events",
-   "category": "Aggregator",
-   "source": "Stayhappening — Athens",
-   "source_url": "https://www.stayhappening.com/athens",
-   "starts": "2026-12-27T00:00:00+02:00",
-   "location": "Ναός του Ολυμπίου Διός, Αθήνα, 105 57, Athens, GR, Στύλοι Ολυμπίου Διός, Λεωφόρος Συγγρού, 105 57 Αθήνα, Ελλάδα, Athens",
-   "summary": "",
-   "first_seen": "2026-12-25T01:24:12.919537+00:00"
-  },
-  {
    "key": "url:https://meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317403925",
    "title": "Jan 14 - MCP, Agents and Skills Meetup",
    "link": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317403925/",
@@ -183,6 +170,32 @@
    "location": "",
    "summary": "Η Google DeepMind παρουσίασε υβριδικό σύστημα εποπτείας για AI agents που μειώνει 3 φορές τις επιθέσεις prompt injection σε Antigravity και Gemini.",
    "first_seen": "2026-12-24T10:45:00+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/the-ai-business-society/events/317849773",
+   "title": "Record on Your Phone, Edit with AI: A 2027 Starter Class [ONLINE]",
+   "link": "https://www.meetup.com/the-ai-business-society/events/317849773/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2026-12-30T22:00:00+02:00",
+   "location": "Online",
+   "summary": "Everything you need to start with video is already in your pocket. In this 45-minute online class, business owners in London see how to edit videos with AI, using Claude, so 2027 starts with a routine that sticks. **What we'll cover:** • Choosing the right length and format for each platform • Keeping your videos on brand without a designer • Writing a hook for the first three seconds • A simple weekly routine for filming and editing • Quick fixes for sound and light before you edit • When it makes sense to hand the editing off **Format:** About 45 minutes online. Each step is shown on screen with real examples, so you can repeat it on your own. **Who it's for:** small business owners in Lon…",
+   "first_seen": "2026-12-24T10:33:01.749444+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/european-software-crafters/events/317801217",
+   "title": "Human Skills for the Agentic Era",
+   "link": "https://www.meetup.com/european-software-crafters/events/317801217/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2027-01-21T18:00:00+02:00",
+   "location": "Online",
+   "summary": "Software Engineers worldwide go through an identity crisis. What used to define us, what built egos, what took most of our time – writing code – is rapidly vanishing, leaving us wondering: what is our role now? Once we articulate our expertise in thousands of lines of markdown, and a strong battery of guardrails, we soon witness our \"software factory\" building features that we find increasingly spotless in our reviews. At that point, in what direction do we **shift**: **up** (to architecture), **left** (to producting), or **right** (to testing)? **What abilities to develop** ourselves for the future ahead? What should we **recruit** for? How to fight “**skill erosion**” when we stop typing a…",
+   "first_seen": "2026-12-24T01:31:28.557485+00:00"
   },
   {
    "key": "url:https://ictplus.gr/health-iq-parousiasi-tis-ethnikis-psifiakis-platformas-parakolouthisis-tis-poiotitas-ton-ypiresion-ygeias-quality-for-all",
@@ -229,8 +242,8 @@
    "link": "https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316269584/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2027-01-11T20:00:00+02:00",
    "location": "Online",
    "summary": "Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!",
@@ -260,6 +273,19 @@
    "starts": "2027-01-11T19:00:00+02:00",
    "location": "Online",
    "summary": "In this first session, we set everything up together and build something small. **What happens** * We set up an AI agent (Claude Code) in a folder it can't leave. Then you try to break it yourself, and see that it holds. * We build your first small thing together, in plain words. * You leave with the setup on your own computer, ready to keep going. **Who it's for** Anyone curious. No coding skills needed. What you need * A laptop or desktop running on Mac, Windows or Linux * A paid Claude plan (Claude Code comes with it) As it is with any AI environment: what the AI reads is sent to a company (in this case: Anthropic). So we only work with things that aren't private.",
+   "first_seen": "2026-12-21T00:27:11.082195+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/woman-in-technogy-barcelona/events/316661392",
+   "title": "Online Networking for Woman in Tech (Europe)",
+   "link": "https://www.meetup.com/woman-in-technogy-barcelona/events/316661392/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-06T19:00:00+02:00",
+   "location": "Online",
+   "summary": "**Event Summary** 5 minutes. Two women. One spark. Online. Rotate through 1-on-1 video conversations with 15+ women in tech and find your next partner, mentor, co-founder, or collaborator, from wherever you are. **Description** Want to meet interesting women in tech without the pressure, and without leaving home? This is online speed networking: a gentle, human format where you have 1-on-1 conversations with women you’d actually want to know. No pitches. No performing. Just real talks with real people. **How it works:** We all meet in a group video call to say hello and set the tone. Then the platform pairs you with another woman in a private video room. You have 5 minutes to talk. Ask each …",
    "first_seen": "2026-12-21T00:27:11.082195+00:00"
   },
   {
@@ -307,8 +333,8 @@
    "link": "https://www.meetup.com/the-ai-business-society/events/317707395/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-28T18:00:00+02:00",
    "location": "Online",
    "summary": "You don't need a web designer to get a professional site. Shai builds one live with Claude for London owners, from a short brief to finished pages. **What we'll cover:** • Writing a one-page brief so Claude understands your business • Generating your homepage, about page and contact section live • Making it look professional without a designer • Getting it online with a free or low-cost host, step by step **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, freelancers and side-business builders who need a website and don't code. **Bring:** a laptop, a free Claud…",
