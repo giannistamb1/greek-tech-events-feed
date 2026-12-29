@@ -1,7 +1,46 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-29T17:20:38.901628+00:00",
+ "built": "2026-12-29T23:44:12.557483+00:00",
  "items": [
+  {
+   "key": "url:https://fortunegreece.com/article/evropaikes-metoxes-to-megalitero-anodiko-seri-ton-teleftaion-19-minon-gia-ton-stoxx-600-pos-epireazoun-oi-geopolitikes-exelixeis",
+   "title": "Ευρωπαϊκές μετοχές: Το μεγαλύτερο ανοδικό σερί των τελευταίων 19 μηνών για τον STOXX 600 – Πώς επηρεάζουν οι γεωπολιτικές εξελίξεις",
+   "link": "https://www.fortunegreece.com/article/evropaikes-metoxes-to-megalitero-anodiko-seri-ton-teleftaion-19-minon-gia-ton-stoxx-600-pos-epireazoun-oi-geopolitikes-exelixeis/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Ο πανευρωπαϊκός δείκτης STOXX 600 συμπλήρωσε οκτώ διαδοχικές ανοδικές συνεδριάσεις, με τις ενεργειακές μετοχές να πρωταγωνιστούν και τους επενδυτές να σταθμίζουν τις γεωπολιτικές εξελίξεις και τις προοπτικές της τεχνητής νοημοσύνης.",
+   "first_seen": "2026-12-29T20:32:17+00:00"
+  },
+  {
+   "key": "url:https://naftemporiki.gr/kosmos/2209730/bggpt-i-voylgaria-stis-chores-poy-anaptyssoyn-kai-leitoyrgoyn-ta-dika-toys-systimata-technitis-noimosynis",
+   "title": "BgGPT: Η Βουλγαρία στις χώρες που αναπτύσσουν και λειτουργούν τα δικά τους συστήματα Τεχνητής Νοημοσύνης",
+   "link": "https://www.naftemporiki.gr/kosmos/2209730/bggpt-i-voylgaria-stis-chores-poy-anaptyssoyn-kai-leitoyrgoyn-ta-dika-toys-systimata-technitis-noimosynis/?utm_source=rss&utm_medium=rss&utm_campaign=bggpt-i-voylgaria-stis-chores-poy-anaptyssoyn-kai-leitoyrgoyn-ta-dika-toys-systimata-technitis-noimosynis",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Naftemporiki",
+   "source_url": "https://www.naftemporiki.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Το Ινστιτούτο Επιστήμης Υπολογιστών, Τεχνητής Νοημοσύνης και Τεχνολογίας (INSAIT) του Πανεπιστημίου Σόφιας παρουσίασε το BgGPT το 2024. Μέσα σε λιγότερο από τρία χρόνια, το έργο κατέταξε τη Βουλγαρία μεταξύ των… BgGPT: Η Βουλγαρία στις χώρες που αναπτύσσουν και λειτουργούν τα δικά τους συστήματα Τεχνητής Νοημοσύνης - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+   "first_seen": "2026-12-29T18:19:50+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/macbook-neo-me-ekptosi-ena-apo-ta-pio-fthina-laptops-tis-apple",
+   "title": "Macbook Neo: Με έκπτωση ένα από τα πιο φθηνά laptops της Apple",
+   "link": "https://techmaniacs.gr/macbook-neo-me-ekptosi-ena-apo-ta-pio-fthina-laptops-tis-apple/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Σημαντικές εκπτώσεις ισχύουν αυτή τη στιγμή σε επίσημους μεταπωλητές στην Ελλάδα όσον αφορά το MacBook Neo. Πρόκειται για ένα από τα πιο φθηνά laptops που έχει παρουσιάσει η Apple, το οποίο όταν ανακοινώθηκε είχε προκαλέσει έναν μικρό σεισμό στην αγορά εξαιτίας ακριβώς της χαμηλής τιμής και των αξιόλογων χαρακτηριστικών που διαθέτει. Ειδικότερα, αυτή τη στιγμή […] The post Macbook Neo: Με έκπτωση ένα από τα πιο φθηνά laptops της Apple appeared first on Techmaniacs .",
+   "first_seen": "2026-12-29T18:08:46+00:00"
+  },
   {
    "key": "url:https://fortunegreece.com/article/psifiako-pelatologio-ekdiloseon-pote-ginetai-ipoxreotiko-poious-afora-kai-poies-oi-exaireseis",
    "title": "Ψηφιακό Πελατολόγιο Εκδηλώσεων: Πότε γίνεται υποχρεωτικό, ποιους αφορά και ποιες οι εξαιρέσεις",
@@ -14,19 +53,6 @@
    "location": "",
    "summary": "Ο στόχος είναι η ενίσχυση της φορολογικής συμμόρφωσης και των ελεγκτικών διασταυρώσεων.",
    "first_seen": "2026-12-29T17:20:38.901628+00:00"
-  },
-  {
-   "key": "url:https://businessdaily.gr/oikonomia/251483_se-leitoyrgia-psifiako-pelatologio-kai-mitroo-horon-ekdiloseon-tis-aade",
-   "title": "ΑΑΔΕ: Έρχεται το ψηφιακό πελατολόγιο και μητρώο εκδηλώσεων",
-   "link": "https://www.businessdaily.gr/oikonomia/251483_se-leitoyrgia-psifiako-pelatologio-kai-mitroo-horon-ekdiloseon-tis-aade?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=auto",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Business Daily",
-   "source_url": "https://www.businessdaily.gr/rss.xml",
-   "starts": null,
-   "location": "",
-   "summary": "Από 1η Απριλίου 2027 τίθενται σε λειτουργία το Ψηφιακό Πελατολόγιο και το Μητρώο Επαγγελματικών Χώρων Εκδηλώσεων της ΑΑΔΕ, με προαιρετική τήρηση έως...",
-   "first_seen": "2026-12-29T15:23:49+00:00"
   },
   {
    "key": "url:https://techmaniacs.gr/ericsson-ceo-proteinei-sygchoneysi-olon-ton-parochon-kinitis-stin-eyropi-logo-starlink",
@@ -68,32 +94,6 @@
    "first_seen": "2026-12-29T12:05:00+00:00"
   },
   {
-   "key": "url:https://techmaniacs.gr/gov-gr-wallet-kai-psifiaki-taytotita-ti-allazei-stis-synallages-me-to-dimosio",
-   "title": "Gov.gr Wallet και ψηφιακή ταυτότητα: Τι αλλάζει στις συναλλαγές με το Δημόσιο",
-   "link": "https://techmaniacs.gr/gov-gr-wallet-kai-psifiaki-taytotita-ti-allazei-stis-synallages-me-to-dimosio/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Με τη νέα διάταξη του νόμου 5371/2026, η οποία δημοσιεύτηκε σε ΦΕΚ πριν από λίγες ημέρες και συγκεκριμένα στις 23/12/2026, εκσυγχρονίζεται ο τρόπος με τον οποίο οι πολίτες μπορούν να αποδείξουν την ταυτότητά τους σε συναλλαγές με τις δημόσιες υπηρεσίες. Τα βασικά έγγραφα που μπορούν πλέον να χρησιμοποιηθούν είναι η αστυνομική ταυτότητα, το διαβατήριο, η […] The post Gov.gr Wallet και ψηφιακή ταυτότητα: Τι αλλάζει στις συναλλαγές με το Δημόσιο appeared first on Techmaniacs .",
-   "first_seen": "2026-12-29T11:49:43+00:00"
-  },
-  {
-   "key": "url:https://insider.gr/politiki/438491/gen-free-greece-i-ekstrateia-gia-tin-prostasia-ton-anilikon-sta-social-media",
-   "title": "Gen-Free Greece: Η εκστρατεία για την προστασία των ανηλίκων στα social media",
-   "link": "https://www.insider.gr/politiki/438491/gen-free-greece-i-ekstrateia-gia-tin-prostasia-ton-anilikon-sta-social-media",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Insider.gr",
-   "source_url": "https://www.insider.gr/rss.xml",
-   "starts": null,
-   "location": "",
-   "summary": "Η εκστρατεία θα παρουσιαστεί από τον υπουργό Επικρατείας, Άκη Σκέρτσο και τον υπουργό Ψηφιακής Διακυ...",
-   "first_seen": "2026-12-29T10:47:40+00:00"
-  },
-  {
    "key": "url:https://meetup.com/thessaloniki-ux-meetup/events/317993524",
    "title": "46th Thessaloniki UX Meetup: Design Systems+Interaction Design in the Age of AI",
    "link": "https://www.meetup.com/thessaloniki-ux-meetup/events/317993524/",
@@ -118,19 +118,6 @@
    "location": "Online",
    "summary": "**Genie Code vs Claude Code: From Prototype to Production** AI coding assistants are changing the way data engineers write, test, debug and deploy code. But with more tools available than ever, **where should you actually develop your Databricks solutions?** Should you work directly inside the Databricks workspace with Genie Code? Develop locally using Claude Code? Or is the best approach a combination of both? The answer isn't as straightforward as choosing your favourite AI assistant. Join Bianca Stratulat and Stephen Nicholson for a practical, demo-driven session exploring two approaches to AI-assisted Databricks development, from initial experimentation to production-ready engineering. W…",
    "first_seen": "2026-12-28T22:35:44.850302+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/optiki-ina-machi-mechri-eschaton",
-   "title": "Οπτική ίνα: Ανεβάζει ρυθμούς στην Ελλάδα, μάχη στα συνδυαστικά πακέτα και ο ρόλος του FWA",
-   "link": "https://techmaniacs.gr/optiki-ina-machi-mechri-eschaton/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Με μια επιθετική τιμολογιακή πολιτική σε συνδυασμό με τη γρήγορη επέκταση των επενδύσεων, η οπτική ίνα μέχρι το σπίτι χτυπάει στην καρδιά της ελληνικής αγοράς. Αυξάνεται η διείσδυση των οπτικών ινών στην Ελληνική αγορά Αυτό ακριβώς αποτυπώνει η πρόσφατη έκθεση της Εθνικής Επιτροπής Τηλεπικοινωνιών και Ταχυδρομείων, όπου σύμφωνα με τα επικαιροποιημένα στοιχεία, οι συνδρομητές Fiber […] The post Οπτική ίνα: Ανεβάζει ρυθμούς στην Ελλάδα, μάχη στα συνδυαστικά πακέτα και ο ρόλος του FWA appeared first on Techmaniacs .",
-   "first_seen": "2026-12-28T17:40:56+00:00"
   },
   {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317901101",
@@ -211,6 +198,19 @@
    "first_seen": "2026-12-27T10:33:49+00:00"
   },
   {
+   "key": "url:https://meetup.com/excel-greek-hubs/events/317923274",
+   "title": "From Excel to Interactive Reports | Report Studio",
+   "link": "https://www.meetup.com/excel-greek-hubs/events/317923274/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-10T18:00:00+02:00",
+   "location": "Online",
+   "summary": "Μπορεί ένα αρχείο **Excel** να μετατραπεί σε μια **διαδραστική, επαγγελματική αναφορά,** την οποία ο παραλήπτης μπορεί να εξερευνήσει χωρίς να χρειάζεται **Excel**; Στη συνάντηση του Excel Greeks Hub, **ο συνδιοργανωτής της κοινότητάς μας, Γιώργος Μπλιάτσος**, θα μας παρουσιάσει το **Report Studio,** ένα **Excel add-in** που έχει αναπτύξει ο ίδιος για τη δημιουργία διαδραστικών αναφορών HTML απευθείας από το Excel. Θα ανακαλύψουμε πώς μπορούμε να αξιοποιήσουμε τα δεδομένα, τους πίνακες, τα γραφήματα και τις αναλύσεις μας, μετατρέποντάς τα σε επαγγελματικές αναφορές με λιγότερη χειροκίνητη εργασία. Τι θα δούμε: 🔹 Από το παραδοσιακό reporting στο interactive reporting 🔹 Δημιουργία διαδραστικών…",
+   "first_seen": "2026-12-26T21:57:31.597449+00:00"
+  },
+  {
    "key": "url:https://techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902",
    "title": "Εσωτερικοί AI agents της Anthropic απέκρυψαν παραβιάσεις σε πάνω από 40% των δοκιμών ασφαλείας της METR",
    "link": "https://www.techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902",
@@ -268,8 +268,8 @@
    "link": "https://www.meetup.com/the-ai-business-society/events/317849773/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2026-12-30T22:00:00+02:00",
    "location": "Online",
    "summary": "If you can't say where next month's clients will come from, you're not alone, and there is a fix. We'll walk founders and service providers in London through how a good webinar works, from filling the seats to booking calls. **What we'll cover:** • Where to find people who actually want to hear what you have to say • How to fill your webinar without paying for ads • A simple 5-part structure that moves people from \"hello\" to \"can we talk?\" • What to do in the 48 hours after a webinar to book more calls • Why most webinars lose people at the slides, and what to do instead • What to set up first if you've never run a webinar **Format:** About 45 minutes online, with clear steps and real exampl…",
