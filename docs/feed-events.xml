@@ -6,8 +6,17 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 22:35:44 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:17:17 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>[14 Jan] 46th Thessaloniki UX Meetup: Design Systems+Interaction Design in the Age of AI</title>
+<link>https://www.meetup.com/thessaloniki-ux-meetup/events/317993524/</link>
+<guid isPermaLink="false">url:https://meetup.com/thessaloniki-ux-meetup/events/317993524</guid>
+<pubDate>Tue, 29 Dec 2026 07:17:17 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 14 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; fromScratch Studio, Themistokli Sofouli 70A, Thessaloniki 546 55, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Ώρα για το επόμενο Thessaloniki UX Meetup! Την **Πέμπτη, 14 Ιανουαρίου**, 2027, στον χώρο του **fromScratch Studio** στη Θεσσαλονίκη, συναντιόμαστε ξανά ή γνωριζόμαστε για πρώτη φορά, και υποδεχόμαστε την **Ηρώ Ζαγκότα** και τον **Doru Stefanescu** από την TRG, με δύο ομιλίες για το πώς οι διαδικασίες AI αλλάζουν τα design systems και το interaction design. **From Pushback to Production: How AI Unlocked Our Design System** Σε αυτή την ομιλία, η Ηρώ θα παρουσιάσει την πορεία του design system της TRG, από το αρχικό όραμα και τις δυσκολίες μέσα στον οργανισμό, μέχρι πώς οι διαδικασίες AI βοήθησαν να επιταχυνθούν ο σχεδιασμός και η υλοποίηση. Θα δούμε πρακτικά παραδείγματα για τη δημιουργία com…&lt;/p&gt;</description>
+</item>
 <item>
 <title>[06 Jan] Where Should You Write Your Databricks Code in 2027?</title>
 <link>https://www.meetup.com/databricks-practitioners-uk/events/317605932/</link>
@@ -16,15 +25,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 06 January 2027, 14:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**Genie Code vs Claude Code: From Prototype to Production** AI coding assistants are changing the way data engineers write, test, debug and deploy code. But with more tools available than ever, **where should you actually develop your Databricks solutions?** Should you work directly inside the Databricks workspace with Genie Code? Develop locally using Claude Code? Or is the best approach a combination of both? The answer isn't as straightforward as choosing your favourite AI assistant. Join Bianca Stratulat and Stephen Nicholson for a practical, demo-driven session exploring two approaches to AI-assisted Databricks development, from initial experimentation to production-ready engineering. W…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[05 Jan] App-solutely Fabulous - Exploring the Allure of Fabric Apps | Kevin Chant</title>
-<link>https://www.meetup.com/d-c_powerbi/events/317577622/</link>
-<guid isPermaLink="false">url:https://meetup.com/d-c_powerbi/events/317577622</guid>
-<pubDate>Mon, 28 Dec 2026 22:35:44 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Tuesday 05 January 2027, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;App-solutely Fabulous - Exploring the Allure of Fabric Apps Details to follow&lt;/p&gt;</description>
 </item>
 <item>
 <title>[09 Jan] 🔥 Don't Spend Saturday Alone! Meet People &amp; Make Friends in Athens</title>
@@ -36,15 +36,6 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 09 January 2027, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🌍 ATHENS INTERNATIONAL SATURDAY – MEET PEOPLE, MAKE FRIENDS! ✨ No plans for Saturday? New in Athens? Travelling solo? Don't spend another Saturday at home! Get out, meet new people and enjoy an international night in the heart of Athens. Join locals, expats and travellers from different parts of the world for a relaxed evening of conversations, drinks, music and new connections. Come alone, bring friends or come as a couple. Whether you're outgoing, shy or introverted, you'll find frie…&lt;/p&gt;</description>
 </item>
 <item>
-<title>[16 Jan] 🔥 Don't Spend Saturday Alone! Meet People &amp; Make Friends in Athens</title>
-<link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317981737/</link>
-<guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317981737</guid>
-<pubDate>Mon, 28 Dec 2026 11:43:12 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 16 January 2027, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🌍 ATHENS INTERNATIONAL SATURDAY – MEET PEOPLE, MAKE FRIENDS! ✨ No plans for Saturday? New in Athens? Travelling solo? Don't spend another Saturday at home! Get out, meet new people and enjoy an international night in the heart of Athens. Join locals, expats and travellers from different parts of the world for a relaxed evening of conversations, drinks, music and new connections. Come alone, bring friends or come as a couple. Whether you're outgoing, shy or introverted, you'll find frie…&lt;/p&gt;</description>
-</item>
-<item>
 <title>[02 Jan] 🔥 Don't Spend Saturday Alone! Meet People &amp; Make Friends in Athens</title>
 <link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317814208/</link>
 <guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317814208</guid>
@@ -52,6 +43,15 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 02 January 2027, 21:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) ✨ Saturday Starts With People ✨ Coming to Athens alone? New in town? Not sure where to go or who to meet? Start your Saturday with us. 🤍 Every Saturday, people from different countries, backgrounds, and social circles come together at Mint Bar to meet, chat, laugh, have a drink, and see where the night goes. 🌍 You can come solo, with friends, or as a couple. You don’t need to know anyone before you arrive. I’ll be there to welcome you, introduce people, and help you get into the group.…&lt;/p&gt;</description>
+</item>
+<item>
+<title>[07 Jan] 🤍 New in Athens? Let's Meet &amp; Make Friends!</title>
+<link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317877016/</link>
+<guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317877016</guid>
+<pubDate>Sun, 27 Dec 2026 13:29:07 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 07 January 2027, 20:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🤍 ATHENS, LET'S MEET! – INTERNATIONAL SOCIAL NIGHT 🌍 New in Athens? Travelling alone? Looking to make new friends? Sometimes all you need is a reason to get out, meet new people and make your week a little more interesting. Join us for a relaxed international social night where locals, expats and travellers come together to connect, chat, laugh and enjoy good company. Whether you're outgoing, shy, introverted, coming alone or with friends, you're welcome at our table! What to expect: 🌍…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[10 Jan] From Excel to Interactive Reports | Report Studio</title>

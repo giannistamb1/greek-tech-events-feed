@@ -1,7 +1,33 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-28T22:35:44.850302+00:00",
+ "built": "2026-12-29T07:17:17.174976+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/thessaloniki-ux-meetup/events/317993524",
+   "title": "46th Thessaloniki UX Meetup: Design Systems+Interaction Design in the Age of AI",
+   "link": "https://www.meetup.com/thessaloniki-ux-meetup/events/317993524/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-14T18:00:00+02:00",
+   "location": "fromScratch Studio, Themistokli Sofouli 70A, Thessaloniki 546 55, Greece, Thessaloniki, Thessaloniki",
+   "summary": "Ώρα για το επόμενο Thessaloniki UX Meetup! Την **Πέμπτη, 14 Ιανουαρίου**, 2027, στον χώρο του **fromScratch Studio** στη Θεσσαλονίκη, συναντιόμαστε ξανά ή γνωριζόμαστε για πρώτη φορά, και υποδεχόμαστε την **Ηρώ Ζαγκότα** και τον **Doru Stefanescu** από την TRG, με δύο ομιλίες για το πώς οι διαδικασίες AI αλλάζουν τα design systems και το interaction design. **From Pushback to Production: How AI Unlocked Our Design System** Σε αυτή την ομιλία, η Ηρώ θα παρουσιάσει την πορεία του design system της TRG, από το αρχικό όραμα και τις δυσκολίες μέσα στον οργανισμό, μέχρι πώς οι διαδικασίες AI βοήθησαν να επιταχυνθούν ο σχεδιασμός και η υλοποίηση. Θα δούμε πρακτικά παραδείγματα για τη δημιουργία com…",
+   "first_seen": "2026-12-29T07:17:17.174976+00:00"
+  },
+  {
+   "key": "url:https://businessvoice.gr/epicheiriseis/1009967/vrazilia-apagoreysi-stoiximaton-allwyn-betano-2027",
+   "title": "Βραζιλία: Το «πάγωμα» της αγοράς στοιχημάτων ανατρέπει τις ισορροπίες – Το στοίχημα για Allwyn, Betano και τους διεθνείς ομίλους",
+   "link": "https://businessvoice.gr/epicheiriseis/1009967/vrazilia-apagoreysi-stoiximaton-allwyn-betano-2027/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η Βραζιλία έχει αναστείλει τη νόμιμη αγορά διαδικτυακών στοιχημάτων, δημιουργώντας αβεβαιότητα για τις εταιρείες του κλάδου. Η κοινοβουλευτική διαδικασία, οι δικαστικές προσφυγές και η έκθεση της Allwyn μέσω της Betano καθορίζουν το επενδυτικό διακύβευμα και τα βασικά σενάρια του 2027.",
+   "first_seen": "2026-12-29T06:52:28+00:00"
+  },
   {
    "key": "url:https://meetup.com/databricks-practitioners-uk/events/317605932",
    "title": "Where Should You Write Your Databricks Code in 2027?",
@@ -13,19 +39,6 @@
    "starts": "2027-01-06T14:00:00+02:00",
    "location": "Online",
    "summary": "**Genie Code vs Claude Code: From Prototype to Production** AI coding assistants are changing the way data engineers write, test, debug and deploy code. But with more tools available than ever, **where should you actually develop your Databricks solutions?** Should you work directly inside the Databricks workspace with Genie Code? Develop locally using Claude Code? Or is the best approach a combination of both? The answer isn't as straightforward as choosing your favourite AI assistant. Join Bianca Stratulat and Stephen Nicholson for a practical, demo-driven session exploring two approaches to AI-assisted Databricks development, from initial experimentation to production-ready engineering. W…",
-   "first_seen": "2026-12-28T22:35:44.850302+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/d-c_powerbi/events/317577622",
-   "title": "App-solutely Fabulous - Exploring the Allure of Fabric Apps | Kevin Chant",
-   "link": "https://www.meetup.com/d-c_powerbi/events/317577622/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2027-01-05T20:00:00+02:00",
-   "location": "Online",
-   "summary": "App-solutely Fabulous - Exploring the Allure of Fabric Apps Details to follow",
    "first_seen": "2026-12-28T22:35:44.850302+00:00"
   },
   {
@@ -55,21 +68,8 @@
    "first_seen": "2026-12-28T21:30:23+00:00"
   },
   {
-   "key": "url:https://naftemporiki.gr/kosmos/2209305/apo-afrolex-kai-emveleias-molis-20-milion-to-koyvaniko-yperoplo-poy-paroysiase-o-tramp",
-   "title": "«Από αφρολέξ και εμβέλειας μόλις 20 μιλίων το “κουβανικό υπερόπλο” που παρουσίασε ο Τραμπ»",
-   "link": "https://www.naftemporiki.gr/kosmos/2209305/apo-afrolex-kai-emveleias-molis-20-milion-to-koyvaniko-yperoplo-poy-paroysiase-o-tramp/?utm_source=rss&utm_medium=rss&utm_campaign=apo-afrolex-kai-emveleias-molis-20-milion-to-koyvaniko-yperoplo-poy-paroysiase-o-tramp",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Naftemporiki",
-   "source_url": "https://www.naftemporiki.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Το «πανίσχυρο όπλο» της Κούβας, για το οποίο μίλησε ο Ντόναλντ Τραμπ παρουσιάζοντας τη φωτογραφία ενός drone, δεν είναι, σύμφωνα με τους ειδικούς, παρά ένα φθηνό κινεζικό μοντέλο για χομπίστες,… «Από αφρολέξ και εμβέλειας μόλις 20 μιλίων το “κουβανικό υπερόπλο” που παρουσίασε ο Τραμπ» - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
-   "first_seen": "2026-12-28T19:22:51+00:00"
-  },
-  {
    "key": "url:https://techmaniacs.gr/optiki-ina-machi-mechri-eschaton",
-   "title": "Οπτική ίνα: Ανεβάζει ρυθμούς στην Ελλάδα, μάχη στα συνδυαστικά πακέτα και ο ρόλος του fwa",
+   "title": "Οπτική ίνα: Ανεβάζει ρυθμούς στην Ελλάδα, μάχη στα συνδυαστικά πακέτα και ο ρόλος του FWA",
    "link": "https://techmaniacs.gr/optiki-ina-machi-mechri-eschaton/",
    "kind": "news",
    "category": "Tech media",
@@ -77,7 +77,7 @@
    "source_url": "https://techmaniacs.gr/feed/",
    "starts": null,
    "location": "",
-   "summary": "Με μια επιθετική τιμολογιακή πολιτική σε συνδυασμό με τη γρήγορη επέκταση των επενδύσεων, η οπτική ίνα μέχρι το σπίτι χτυπάει στην καρδιά της ελληνικής αγοράς. Αυξάνεται η διείσδυση των οπτικών ινών στην Ελληνική αγορά Αυτό ακριβώς αποτυπώνει η πρόσφατη έκθεση της Εθνικής Επιτροπής Τηλεπικοινωνιών και Ταχυδρομείων, όπου σύμφωνα με τα επικαιροποιημένα στοιχεία, οι συνδρομητές Fiber […] The post Οπτική ίνα: Ανεβάζει ρυθμούς στην Ελλάδα, μάχη στα συνδυαστικά πακέτα και ο ρόλος του fwa appeared first on Techmaniacs .",
+   "summary": "Με μια επιθετική τιμολογιακή πολιτική σε συνδυασμό με τη γρήγορη επέκταση των επενδύσεων, η οπτική ίνα μέχρι το σπίτι χτυπάει στην καρδιά της ελληνικής αγοράς. Αυξάνεται η διείσδυση των οπτικών ινών στην Ελληνική αγορά Αυτό ακριβώς αποτυπώνει η πρόσφατη έκθεση της Εθνικής Επιτροπής Τηλεπικοινωνιών και Ταχυδρομείων, όπου σύμφωνα με τα επικαιροποιημένα στοιχεία, οι συνδρομητές Fiber […] The post Οπτική ίνα: Ανεβάζει ρυθμούς στην Ελλάδα, μάχη στα συνδυαστικά πακέτα και ο ρόλος του FWA appeared first on Techmaniacs .",
    "first_seen": "2026-12-28T17:40:56+00:00"
   },
   {
@@ -159,19 +159,6 @@
    "first_seen": "2026-12-28T11:43:12.952927+00:00"
   },
   {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317981737",
-   "title": "🔥 Don't Spend Saturday Alone! Meet People & Make Friends in Athens",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317981737/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2027-01-16T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🌍 ATHENS INTERNATIONAL SATURDAY – MEET PEOPLE, MAKE FRIENDS! ✨ No plans for Saturday? New in Athens? Travelling solo? Don't spend another Saturday at home! Get out, meet new people and enjoy an international night in the heart of Athens. Join locals, expats and travellers from different parts of the world for a relaxed evening of conversations, drinks, music and new connections. Come alone, bring friends or come as a couple. Whether you're outgoing, shy or introverted, you'll find frie…",
-   "first_seen": "2026-12-28T11:43:12.952927+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/aade-gamoi-vaftiseis-kai-dexioseis-sto-psifiako-pelatologio-ti-allazei-gia-tis-epixeiriseis",
    "title": "Γάμοι, βαφτίσεις και δεξιώσεις στο ψηφιακό πελατολόγιο – Τι αλλάζει για τις επιχειρήσεις",
    "link": "https://www.fortunegreece.com/article/aade-gamoi-vaftiseis-kai-dexioseis-sto-psifiako-pelatologio-ti-allazei-gia-tis-epixeiriseis/",
@@ -211,6 +198,19 @@
    "first_seen": "2026-12-27T13:29:07.802051+00:00"
   },
   {
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317877016",
+   "title": "🤍 New in Athens? Let's Meet & Make Friends!",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317877016/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2027-01-07T20:30:00+02:00",
+   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
+   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🤍 ATHENS, LET'S MEET! – INTERNATIONAL SOCIAL NIGHT 🌍 New in Athens? Travelling alone? Looking to make new friends? Sometimes all you need is a reason to get out, meet new people and make your week a little more interesting. Join us for a relaxed international social night where locals, expats and travellers come together to connect, chat, laugh and enjoy good company. Whether you're outgoing, shy, introverted, coming alone or with friends, you're welcome at our table! What to expect: 🌍…",
+   "first_seen": "2026-12-27T13:29:07.802051+00:00"
+  },
+  {
    "key": "url:https://techblog.gr/mobile/thes-galaxy-s27-ultra-se-chroma-vatomouro-isos-to-vreis-mono-online",
    "title": "Θες Galaxy S27 Ultra σε χρώμα βατόμουρο; Ίσως το βρεις μόνο online",
    "link": "https://techblog.gr/mobile/thes-galaxy-s27-ultra-se-chroma-vatomouro-isos-to-vreis-mono-online/",
@@ -235,32 +235,6 @@
    "location": "Online",
    "summary": "Μπορεί ένα αρχείο **Excel** να μετατραπεί σε μια **διαδραστική, επαγγελματική αναφορά,** την οποία ο παραλήπτης μπορεί να εξερευνήσει χωρίς να χρειάζεται **Excel**; Στη συνάντηση του Excel Greeks Hub, **ο συνδιοργανωτής της κοινότητάς μας, Γιώργος Μπλιάτσος**, θα μας παρουσιάσει το **Report Studio,** ένα **Excel add-in** που έχει αναπτύξει ο ίδιος για τη δημιουργία διαδραστικών αναφορών HTML απευθείας από το Excel. Θα ανακαλύψουμε πώς μπορούμε να αξιοποιήσουμε τα δεδομένα, τους πίνακες, τα γραφήματα και τις αναλύσεις μας, μετατρέποντάς τα σε επαγγελματικές αναφορές με λιγότερη χειροκίνητη εργασία. Τι θα δούμε: 🔹 Από το παραδοσιακό reporting στο interactive reporting 🔹 Δημιουργία διαδραστικών…",
    "first_seen": "2026-12-26T21:57:31.597449+00:00"
-  },
-  {
-   "key": "url:https://fortunegreece.com/article/poies-xores-kindinevoun-perissotero-apo-tin-texniti-noimosini-pou-vrisketai-i-ellada",
-   "title": "Ποιες χώρες κινδυνεύουν περισσότερο από την Τεχνητή Νοημοσύνη – Πού βρίσκεται η Ελλάδα",
-   "link": "https://www.fortunegreece.com/article/poies-xores-kindinevoun-perissotero-apo-tin-texniti-noimosini-pou-vrisketai-i-ellada/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η χώρα μας φαίνεται να δείχνει ισχυρές αντοχές στην επιβίωση αλλά αισθητά χαμηλότερες επιδόσεις στην άμυνα και την ψηφιακή έκθεση.",
-   "first_seen": "2026-12-26T10:11:25.261444+00:00"
-  },
-  {
-   "key": "url:https://fortunegreece.com/article/ai-brain-fry-otan-i-texniti-noimosini-exantlei-ton-egkefalo-anti-na-afxanei-tin-paragogikotita",
-   "title": "AI Brain Fry: Όταν η τεχνητή νοημοσύνη εξαντλεί τον εγκέφαλο αντί να αυξάνει την παραγωγικότητα",
-   "link": "https://www.fortunegreece.com/article/ai-brain-fry-otan-i-texniti-noimosini-exantlei-ton-egkefalo-anti-na-afxanei-tin-paragogikotita/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Μελέτη της Boston Consulting Group σε 1.488 εργαζομένους αποκαλύπτει την αθέατη πλευρά της χρήσης της AI στον χώρο εργασίας: πνευματική εξάντληση, υπερφόρτωση πληροφοριών, μειωμένη παραγωγικότητα και αυξημένη πρόθεση παραίτησης.",
-   "first_seen": "2026-12-26T10:11:25.261444+00:00"
   },
   {
    "key": "url:https://techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902",
