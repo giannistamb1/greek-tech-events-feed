@@ -1,17 +1,17 @@
 {
-  "built": "2026-12-29T07:17:17.174976+00:00",
-  "items": 38,
+  "built": "2026-12-29T17:20:38.901628+00:00",
+  "items": 36,
   "sources": [
     {
       "name": "Meetup — Athens tech",
-      "fetched": 12,
-      "kept": 12,
+      "fetched": 11,
+      "kept": 11,
       "error": ""
     },
     {
       "name": "Meetup — Thessaloniki tech",
-      "fetched": 12,
-      "kept": 12,
+      "fetched": 11,
+      "kept": 11,
       "error": ""
     },
     {
@@ -47,7 +47,7 @@
     {
       "name": "Startupper",
       "fetched": 10,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
@@ -59,7 +59,7 @@
     {
       "name": "Techgear",
       "fetched": 50,
-      "kept": 2,
+      "kept": 3,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
     {
       "name": "EMEA.gr",
       "fetched": 15,
-      "kept": 3,
+      "kept": 0,
       "error": ""
     },
     {
@@ -83,19 +83,19 @@
     {
       "name": "Insider.gr",
       "fetched": 60,
-      "kept": 0,
+      "kept": 2,
       "error": ""
     },
     {
       "name": "Fortune Greece",
-      "fetched": 91,
-      "kept": 1,
+      "fetched": 143,
+      "kept": 2,
       "error": ""
     },
     {
       "name": "Business Daily",
       "fetched": 40,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
@@ -107,7 +107,7 @@
     {
       "name": "Techmaniacs",
       "fetched": 12,
-      "kept": 5,
+      "kept": 3,
       "error": ""
     },
     {
