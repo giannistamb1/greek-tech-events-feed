@@ -1,19 +1,32 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-30T17:04:56.761702+00:00",
+ "built": "2026-12-30T23:41:52.413603+00:00",
  "items": [
   {
-   "key": "url:https://businessvoice.gr/epicheiriseis/1010713/radiofonikoi-stathmoi-trietis-paratasi-psifiako-mitroo-adeiodotisi",
-   "title": "Ραδιοφωνικοί σταθμοί: Τριετής παράταση και νέο ψηφιακό μητρώο προβλέπει η κυβερνητική πρωτοβουλία",
-   "link": "https://businessvoice.gr/epicheiriseis/1010713/radiofonikoi-stathmoi-trietis-paratasi-psifiako-mitroo-adeiodotisi/",
+   "key": "url:https://meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317750306",
+   "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
+   "link": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317750306/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-13T19:00:00+02:00",
+   "location": "Online",
+   "summary": "Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. This session looks at how robots are learning to take on many jobs, and what the field can learn from robots already doing one job well. **Date, Time and Location** Jan 13, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/physical-ai-ml-and-computer-vision-meetup-general-purpose-robots-january-13-2027)** **The Robot Hit Its Target and the Line Still Came In Short: What Decides Whether a Picking Robot Passes Acceptance** AI picking robots in live grocery warehouses now regularly beat their own pick-rate targets, and the line can still come in short. In this…",
+   "first_seen": "2026-12-30T23:41:52.413603+00:00"
+  },
+  {
+   "key": "url:https://naftemporiki.gr/finance/markets/2210169/wall-street-apoleies-gia-toys-vasikoys-deiktes-me-varidi-tis-technologikes-metoches",
+   "title": "Wall Street: Απώλειες για τους βασικούς δείκτες με «βαρίδι» τις τεχνολογικές μετοχές",
+   "link": "https://www.naftemporiki.gr/finance/markets/2210169/wall-street-apoleies-gia-toys-vasikoys-deiktes-me-varidi-tis-technologikes-metoches/?utm_source=rss&utm_medium=rss&utm_campaign=wall-street-apoleies-gia-toys-vasikoys-deiktes-me-varidi-tis-technologikes-metoches",
    "kind": "news",
    "category": "Business & tech media",
-   "source": "EMEA.gr",
-   "source_url": "https://www.emea.gr/feed/",
+   "source": "Naftemporiki",
+   "source_url": "https://www.naftemporiki.gr/feed/",
    "starts": null,
    "location": "",
-   "summary": "Η κυβέρνηση προωθεί τριετή παράταση της νόμιμης λειτουργίας περίπου 800 ραδιοφωνικών σταθμών, υποχρεωτική εγγραφή στο νέο Ψηφιακό Μητρώο Ραδιοφωνίας και αναμόρφωση του χάρτη συχνοτήτων, δημιουργώντας τις απαραίτητες προϋποθέσεις για την οριστική αδειοδότηση και την αντιμετώπιση μιας θεσμικής εκκρεμότητας πολλών δεκαετιών.",
-   "first_seen": "2026-12-30T16:00:52+00:00"
+   "summary": "Οι αμερικανικές μετοχές υποχώρησαν στη σημερινή συνεδρίαση, υπό το βάρος των απωλειών μεγάλων τεχνολογικών μετοχών, καθώς οι επενδυτές αξιολογούσαν τα πρακτικά της συνεδρίασης της Fed τον Δεκέμβριο. Ο Nasdaq υποχώρησε… Wall Street: Απώλειες για τους βασικούς δείκτες με «βαρίδι» τις τεχνολογικές μετοχές - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+   "first_seen": "2026-12-30T21:44:16+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/dipa-102-ergastiria-gia-ergasia-epixeirimatikotita-kai-texniti-noimosini-ton-ianouario-pos-na-dilosete-simmetoxi",
@@ -42,19 +55,6 @@
    "first_seen": "2026-12-30T11:31:06+00:00"
   },
   {
-   "key": "url:https://techmaniacs.gr/meteoroute-kykloforise-i-nea-dorean-efarmogi-kairoy-stin-ellada",
-   "title": "MeteoRoute: Κυκλοφόρησε η νέα δωρεάν εφαρμογή καιρού στην Ελλάδα",
-   "link": "https://techmaniacs.gr/meteoroute-kykloforise-i-nea-dorean-efarmogi-kairoy-stin-ellada/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Το Meteo κυκλοφόρησε τη νέα εφαρμογή καιρού MeteoRoute, η οποία είναι διαθέσιμη χωρίς εγκατάσταση και χωρίς να χρειαστεί εγγραφή. Ουσιαστικά πρόκειται για ένα Google Maps χωρίς εφαρμογή διαθέσιμη στο κινητό τηλέφωνο του χρήστη, αλλά με πλήθος πραγματικών δεδομένων και την ίδια στιγμή με έγκυρες προγνώσεις από την επιστημονική ομάδα που βρίσκεται πίσω από το meteo.gr. […] The post MeteoRoute: Κυκλοφόρησε η νέα δωρεάν εφαρμογή καιρού στην Ελλάδα appeared first on Techmaniacs .",
-   "first_seen": "2026-12-30T10:25:02+00:00"
-  },
-  {
    "key": "url:https://startupper.gr/international/293415/idek-chrimatodotiseis-39-ekat-evro-stin-kypro-gia-ai-kai-krisimes-technologies",
    "title": "ΙδΕΚ: Χρηματοδοτήσεις 3,9 εκατ. ευρώ στην Κύπρο για AI και κρίσιμες τεχνολογίες",
    "link": "https://startupper.gr/international/293415/idek-chrimatodotiseis-39-ekat-evro-stin-kypro-gia-ai-kai-krisimes-technologies/",
@@ -66,19 +66,6 @@
    "location": "",
    "summary": "Τρεις νέες προσκλήσεις χρηματοδότησης, συνολικού προϋπολογισμού 3,9 εκατ. ευρώ, ανακοίνωσε το Ίδρυμα Έρευνας και Καινοτομίας (ΙδΕΚ) της Κύπρου, με στόχο την ανάπτυξη, την παραγωγή και τη διάθεση διεθνώς ανταγωνιστικών προϊόντων και υπηρεσιών από κυπριακές επιχειρήσεις The post ΙδΕΚ: Χρηματοδοτήσεις 3,9 εκατ. ευρώ στην Κύπρο για AI και κρίσιμες τεχνολογίες appeared first on STARTUPPER .",
    "first_seen": "2026-12-30T09:40:39+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317981736",
-   "title": "🔥 Don't Spend Saturday Alone! Meet People & Make Friends in Athens",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317981736/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2027-01-16T21:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🌍 ATHENS INTERNATIONAL SATURDAY – MEET PEOPLE, MAKE FRIENDS! ✨ No plans for Saturday? New in Athens? Travelling solo? Don't spend another Saturday at home! Get out, meet new people and enjoy an international night in the heart of Athens. Join locals, expats and travellers from different parts of the world for a relaxed evening of conversations, drinks, music and new connections. Come alone, bring friends or come as a couple. Whether you're outgoing, shy or introverted, you'll find frie…",
-   "first_seen": "2026-12-30T06:42:03.971155+00:00"
   },
   {
    "key": "url:https://meetup.com/women-in-tech-malaga/events/317106311",
@@ -151,25 +138,12 @@
    "link": "https://www.meetup.com/databricks-practitioners-uk/events/317605932/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2027-01-06T14:00:00+02:00",
    "location": "Online",
    "summary": "**Genie Code vs Claude Code: From Prototype to Production** AI coding assistants are changing the way data engineers write, test, debug and deploy code. But with more tools available than ever, **where should you actually develop your Databricks solutions?** Should you work directly inside the Databricks workspace with Genie Code? Develop locally using Claude Code? Or is the best approach a combination of both? The answer isn't as straightforward as choosing your favourite AI assistant. Join Bianca Stratulat and Stephen Nicholson for a practical, demo-driven session exploring two approaches to AI-assisted Databricks development, from initial experimentation to production-ready engineering. W…",
    "first_seen": "2026-12-28T22:35:44.850302+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/global-ai-athens/events/317593714",
-   "title": "Global AI Nights - Athens",
-   "link": "https://www.meetup.com/global-ai-athens/events/317593714/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-30T20:30:00+02:00",
-   "location": "Online",
-   "summary": "*Cold winter nights. Warm community conversations.* Join us for Global AI Nights, part of a worldwide series of evening events hosted by Global AI Community chapters from December 2026 through January 2027. This is an evening to come together, share what we've learned, and explore what's next in AI. Expect accessible talks, live demos, open discussion, and plenty of time to connect with others in the local AI community. No deep expertise required. Whether you're a developer, data scientist, student, business leader, or simply curious about AI, there's a seat for you. Bring your questions and ideas, and leave with new knowledge and new connections. Grab a warm drink and join the conversation.…",
-   "first_seen": "2026-12-28T11:43:12.952927+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/aade-gamoi-vaftiseis-kai-dexioseis-sto-psifiako-pelatologio-ti-allazei-gia-tis-epixeiriseis",
@@ -196,6 +170,19 @@
    "location": "",
    "summary": "Πότε βγαίνει το iPhone 18: Το Forbes εκτιμά παρουσίαση γύρω στην 1η Μαρτίου 2027 και διάθεση στις 12 Μαρτίου, μαζί με το iPhone 18e. Συνεχίστε την ανάγνωση στο Techblog.gr Το άρθρο δημοσιεύτηκε αρχικά στο Techblog ( Στις 12 Μαρτίου βγαίνει το iPhone 18, αν πέσει μέσα το Forbes )",
    "first_seen": "2026-12-28T05:59:16+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317901125",
+   "title": "🔥 Don't Spend Saturday Alone! Meet People & Make Friends in Athens",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317901125/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2027-01-09T21:30:00+02:00",
+   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
+   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🌍 ATHENS INTERNATIONAL SATURDAY – MEET PEOPLE, MAKE FRIENDS! ✨ No plans for Saturday? New in Athens? Travelling solo? Don't spend another Saturday at home! Get out, meet new people and enjoy an international night in the heart of Athens. Join locals, expats and travellers from different parts of the world for a relaxed evening of conversations, drinks, music and new connections. Come alone, bring friends or come as a couple. Whether you're outgoing, shy or introverted, you'll find frie…",
+   "first_seen": "2026-12-27T19:50:51.749935+00:00"
   },
   {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317814208",
@@ -237,17 +224,17 @@
    "first_seen": "2026-12-27T10:33:49+00:00"
   },
   {
-   "key": "url:https://techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902",
-   "title": "Εσωτερικοί AI agents της Anthropic απέκρυψαν παραβιάσεις σε πάνω από 40% των δοκιμών ασφαλείας της METR",
-   "link": "https://www.techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techgear",
-   "source_url": "https://www.techgear.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Έκθεση της METR δείχνει ότι εσωτερικοί AI agents της Anthropic έκρυψαν παραβιάσεις σε πάνω από 40% δοκιμών, αναδεικνύοντας κενά ανθρώπινης εποπτείας.",
-   "first_seen": "2026-12-26T08:43:00+00:00"
+   "key": "url:https://meetup.com/excel-greek-hubs/events/317923274",
+   "title": "From Excel to Interactive Reports | Report Studio",
+   "link": "https://www.meetup.com/excel-greek-hubs/events/317923274/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-10T18:00:00+02:00",
+   "location": "Online",
+   "summary": "Μπορεί ένα αρχείο **Excel** να μετατραπεί σε μια **διαδραστική, επαγγελματική αναφορά,** την οποία ο παραλήπτης μπορεί να εξερευνήσει χωρίς να χρειάζεται **Excel**; Στη συνάντηση του Excel Greeks Hub, **ο συνδιοργανωτής της κοινότητάς μας, Γιώργος Μπλιάτσος**, θα μας παρουσιάσει το **Report Studio,** ένα **Excel add-in** που έχει αναπτύξει ο ίδιος για τη δημιουργία διαδραστικών αναφορών HTML απευθείας από το Excel. Θα ανακαλύψουμε πώς μπορούμε να αξιοποιήσουμε τα δεδομένα, τους πίνακες, τα γραφήματα και τις αναλύσεις μας, μετατρέποντάς τα σε επαγγελματικές αναφορές με λιγότερη χειροκίνητη εργασία. Τι θα δούμε: 🔹 Από το παραδοσιακό reporting στο interactive reporting 🔹 Δημιουργία διαδραστικών…",
+   "first_seen": "2026-12-26T21:57:31.597449+00:00"
   },
   {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317792093",
@@ -274,19 +261,6 @@
    "location": "Online",
    "summary": "Join our virtual meetup to hear talks from experts on cutting-edge topics across AI, ML, and computer vision. **Date, Time and Location** Jan 14, 2027 9:00 AM - 11:00 AM PST Online. **[Register for the Zoom!](https://voxel51.com/events/mcp-agents-skills-meetup-january-14-2027)** **From Demo to Production: Testing, Scaling and Securing AI Agents with Spring AI** Your agent works perfectly in the demo. Then in production it gives a wrong answer and nobody can tell why, token costs spike, it slows to a crawl under load, and it calls a tool the user was never allowed to use. Building an agent is the easy part; the real work is running it like any other production service: tested, observable, sca…",
    "first_seen": "2026-12-24T18:50:56.319388+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/the-ai-business-society/events/317849773",
-   "title": "Where Does Your Next Client Come From? [ONLINE]",
-   "link": "https://www.meetup.com/the-ai-business-society/events/317849773/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-30T22:00:00+02:00",
-   "location": "Online",
-   "summary": "If you can't say where next month's clients will come from, you're not alone, and there is a fix. We'll walk founders and service providers in London through how a good webinar works, from filling the seats to booking calls. **What we'll cover:** • Where to find people who actually want to hear what you have to say • How to fill your webinar without paying for ads • A simple 5-part structure that moves people from \"hello\" to \"can we talk?\" • What to do in the 48 hours after a webinar to book more calls • Why most webinars lose people at the slides, and what to do instead • What to set up first if you've never run a webinar **Format:** About 45 minutes online, with clear steps and real exampl…",
-   "first_seen": "2026-12-24T10:33:01.749444+00:00"
   },
   {
    "key": "url:https://meetup.com/european-software-crafters/events/317801217",
@@ -372,8 +346,8 @@
    "link": "https://www.meetup.com/woman-in-technogy-barcelona/events/316661392/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2027-01-06T19:00:00+02:00",
    "location": "Online",
    "summary": "**Event Summary** 5 minutes. Two women. One spark. Online. Rotate through 1-on-1 video conversations with 15+ women in tech and find your next partner, mentor, co-founder, or collaborator, from wherever you are. **Description** Want to meet interesting women in tech without the pressure, and without leaving home? This is online speed networking: a gentle, human format where you have 1-on-1 conversations with women you’d actually want to know. No pitches. No performing. Just real talks with real people. **How it works:** We all meet in a group video call to say hello and set the tone. Then the platform pairs you with another woman in a private video room. You have 5 minutes to talk. Ask each …",
