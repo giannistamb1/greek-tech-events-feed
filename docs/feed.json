@@ -1,7 +1,72 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-30T06:42:03.971155+00:00",
+ "built": "2026-12-30T17:04:56.761702+00:00",
  "items": [
+  {
+   "key": "url:https://businessvoice.gr/epicheiriseis/1010713/radiofonikoi-stathmoi-trietis-paratasi-psifiako-mitroo-adeiodotisi",
+   "title": "Ραδιοφωνικοί σταθμοί: Τριετής παράταση και νέο ψηφιακό μητρώο προβλέπει η κυβερνητική πρωτοβουλία",
+   "link": "https://businessvoice.gr/epicheiriseis/1010713/radiofonikoi-stathmoi-trietis-paratasi-psifiako-mitroo-adeiodotisi/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η κυβέρνηση προωθεί τριετή παράταση της νόμιμης λειτουργίας περίπου 800 ραδιοφωνικών σταθμών, υποχρεωτική εγγραφή στο νέο Ψηφιακό Μητρώο Ραδιοφωνίας και αναμόρφωση του χάρτη συχνοτήτων, δημιουργώντας τις απαραίτητες προϋποθέσεις για την οριστική αδειοδότηση και την αντιμετώπιση μιας θεσμικής εκκρεμότητας πολλών δεκαετιών.",
+   "first_seen": "2026-12-30T16:00:52+00:00"
+  },
+  {
+   "key": "url:https://fortunegreece.com/article/dipa-102-ergastiria-gia-ergasia-epixeirimatikotita-kai-texniti-noimosini-ton-ianouario-pos-na-dilosete-simmetoxi",
+   "title": "ΔΥΠΑ: 102 εργαστήρια για εργασία, επιχειρηματικότητα και τεχνητή νοημοσύνη τον Ιανουάριο – Πώς να δηλώσετε συμμετοχή",
+   "link": "https://www.fortunegreece.com/article/dipa-102-ergastiria-gia-ergasia-epixeirimatikotita-kai-texniti-noimosini-ton-ianouario-pos-na-dilosete-simmetoxi/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Με 82 δια ζώσης και 20 διαδικτυακά εργαστήρια ξεκινά το 2027 η ΔΥΠΑ, προσφέροντας συμβουλευτική υποστήριξη για την αναζήτηση εργασίας, την ανάπτυξη επαγγελματικών δεξιοτήτων και τη δημιουργία επιχειρήσεων.",
+   "first_seen": "2026-12-30T13:42:30+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/oppo-a7-ultra-rekor-guinness-ptosi-29820-metra",
+   "title": "OPPO A7 Ultra: Έπεσε χωρίς θήκη από τα 29.820 μέτρα σε χωράφι της Αγγλίας και πήρε ρεκόρ Guinness",
+   "link": "https://techmaniacs.gr/oppo-a7-ultra-rekor-guinness-ptosi-29820-metra/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Το OPPO A7 Ultra έπεσε από σχεδόν 30 χιλιόμετρα ύψος, χωρίς θήκη, και όταν το βρήκαν έκανε κλήσεις, έμπαινε στο internet και τραβούσε φωτογραφίες και βίντεο σαν να μην έγινε τίποτα. Αυτό τουλάχιστον πιστοποίησε το Guinness World Records για το νέο μοντέλο με την μπαταρία των 12.000mAh που παρουσιάστηκε επίσημα στις 24 Δεκεμβρίου και για […] The post OPPO A7 Ultra: Έπεσε χωρίς θήκη από τα 29.820 μέτρα σε χωράφι της Αγγλίας και πήρε ρεκόρ Guinness appeared first on Techmaniacs .",
+   "first_seen": "2026-12-30T11:31:06+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/meteoroute-kykloforise-i-nea-dorean-efarmogi-kairoy-stin-ellada",
+   "title": "MeteoRoute: Κυκλοφόρησε η νέα δωρεάν εφαρμογή καιρού στην Ελλάδα",
+   "link": "https://techmaniacs.gr/meteoroute-kykloforise-i-nea-dorean-efarmogi-kairoy-stin-ellada/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Το Meteo κυκλοφόρησε τη νέα εφαρμογή καιρού MeteoRoute, η οποία είναι διαθέσιμη χωρίς εγκατάσταση και χωρίς να χρειαστεί εγγραφή. Ουσιαστικά πρόκειται για ένα Google Maps χωρίς εφαρμογή διαθέσιμη στο κινητό τηλέφωνο του χρήστη, αλλά με πλήθος πραγματικών δεδομένων και την ίδια στιγμή με έγκυρες προγνώσεις από την επιστημονική ομάδα που βρίσκεται πίσω από το meteo.gr. […] The post MeteoRoute: Κυκλοφόρησε η νέα δωρεάν εφαρμογή καιρού στην Ελλάδα appeared first on Techmaniacs .",
+   "first_seen": "2026-12-30T10:25:02+00:00"
+  },
+  {
+   "key": "url:https://startupper.gr/international/293415/idek-chrimatodotiseis-39-ekat-evro-stin-kypro-gia-ai-kai-krisimes-technologies",
+   "title": "ΙδΕΚ: Χρηματοδοτήσεις 3,9 εκατ. ευρώ στην Κύπρο για AI και κρίσιμες τεχνολογίες",
+   "link": "https://startupper.gr/international/293415/idek-chrimatodotiseis-39-ekat-evro-stin-kypro-gia-ai-kai-krisimes-technologies/",
+   "kind": "news",
+   "category": "Startups",
+   "source": "Startupper",
+   "source_url": "https://startupper.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Τρεις νέες προσκλήσεις χρηματοδότησης, συνολικού προϋπολογισμού 3,9 εκατ. ευρώ, ανακοίνωσε το Ίδρυμα Έρευνας και Καινοτομίας (ΙδΕΚ) της Κύπρου, με στόχο την ανάπτυξη, την παραγωγή και τη διάθεση διεθνώς ανταγωνιστικών προϊόντων και υπηρεσιών από κυπριακές επιχειρήσεις The post ΙδΕΚ: Χρηματοδοτήσεις 3,9 εκατ. ευρώ στην Κύπρο για AI και κρίσιμες τεχνολογίες appeared first on STARTUPPER .",
+   "first_seen": "2026-12-30T09:40:39+00:00"
+  },
   {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317981736",
    "title": "🔥 Don't Spend Saturday Alone! Meet People & Make Friends in Athens",
@@ -29,45 +94,6 @@
    "first_seen": "2026-12-30T06:42:03.971155+00:00"
   },
   {
-   "key": "url:https://eventbrite.com/e/founders-running-club-athens-tickets-1977914483464",
-   "title": "Founders Running Club :: Athens",
-   "link": "https://www.eventbrite.com/e/founders-running-club-athens-tickets-1977914483464",
-   "kind": "events",
-   "category": "Eventbrite",
-   "source": "Eventbrite — Athens startups",
-   "source_url": "https://www.eventbrite.com/d/greece--athens/startup/",
-   "starts": "2027-01-02T00:00:00+02:00",
-   "location": "SuiHub Athens, 22 Agiou Markou, Athina",
-   "summary": "Global community and weekly runs for founders, investors, operators and creators. SF, Dubai, Cape Town, London, São Paulo and 55+ cities",
-   "first_seen": "2026-12-30T06:42:03.971155+00:00"
-  },
-  {
-   "key": "url:https://eventbrite.com/e/lab-to-market-cohort-2-launch-cohort-1-graduation-ceremony-tickets-2007712860211",
-   "title": "Lab to Market | Cohort 2 Launch & Cohort 1 Graduation Ceremony",
-   "link": "https://www.eventbrite.com/e/lab-to-market-cohort-2-launch-cohort-1-graduation-ceremony-tickets-2007712860211",
-   "kind": "events",
-   "category": "Eventbrite",
-   "source": "Eventbrite — Athens startups",
-   "source_url": "https://www.eventbrite.com/d/greece--athens/startup/",
-   "starts": "2027-01-13T00:00:00+02:00",
-   "location": "Administration Building NTUA, 9 Heroon Polytechniou, Zografou",
-   "summary": "Special evening celebrating the achievements of the inaugural cohort of Lab to Market and marking the official launch of its second cohort.",
-   "first_seen": "2026-12-30T06:42:03.971155+00:00"
-  },
-  {
-   "key": "url:https://naftemporiki.gr/society/2209781/ta-protoselida-ton-efimeridon-simera-tetarti-30-dekemvrioy-2026",
-   "title": "Τα πρωτοσέλιδα των εφημερίδων σήμερα, Τετάρτη 30 Δεκεμβρίου 2026",
-   "link": "https://www.naftemporiki.gr/society/2209781/ta-protoselida-ton-efimeridon-simera-tetarti-30-dekemvrioy-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ta-protoselida-ton-efimeridon-simera-tetarti-30-dekemvrioy-2026",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Naftemporiki",
-   "source_url": "https://www.naftemporiki.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Τα πρωτοσέλιδα των εφημερίδων σήμερα Τετάρτη, 30 Δεκεμβρίου 2026. Δείτε τα αναλυτικά εδώ. Η ΝΑΥΤΕΜΠΟΡΙΚΗ: “Τα data των φορολογικών δηλώσεων” ΔΗΜΟΚΡΑΤΙΑ: “Κύκνειο άσμα…” ΕΛΕΥΘΕΡΟΣ ΤΥΠΟΣ: “Οι αυξήσεις μισθών του 2027″… Τα πρωτοσέλιδα των εφημερίδων σήμερα, Τετάρτη 30 Δεκεμβρίου 2026 - Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
-   "first_seen": "2026-12-30T05:43:11+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/evropaikes-metoxes-to-megalitero-anodiko-seri-ton-teleftaion-19-minon-gia-ton-stoxx-600-pos-epireazoun-oi-geopolitikes-exelixeis",
    "title": "Ευρωπαϊκές μετοχές: Το μεγαλύτερο ανοδικό σερί των τελευταίων 19 μηνών για τον STOXX 600 – Πώς επηρεάζουν οι γεωπολιτικές εξελίξεις",
    "link": "https://www.fortunegreece.com/article/evropaikes-metoxes-to-megalitero-anodiko-seri-ton-teleftaion-19-minon-gia-ton-stoxx-600-pos-epireazoun-oi-geopolitikes-exelixeis/",
@@ -81,19 +107,6 @@
    "first_seen": "2026-12-29T20:32:17+00:00"
   },
   {
-   "key": "url:https://techmaniacs.gr/macbook-neo-me-ekptosi-ena-apo-ta-pio-fthina-laptops-tis-apple",
-   "title": "Macbook Neo: Με έκπτωση ένα από τα πιο φθηνά laptops της Apple",
-   "link": "https://techmaniacs.gr/macbook-neo-me-ekptosi-ena-apo-ta-pio-fthina-laptops-tis-apple/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Σημαντικές εκπτώσεις ισχύουν αυτή τη στιγμή σε επίσημους μεταπωλητές στην Ελλάδα όσον αφορά το MacBook Neo. Πρόκειται για ένα από τα πιο φθηνά laptops που έχει παρουσιάσει η Apple, το οποίο όταν ανακοινώθηκε είχε προκαλέσει έναν μικρό σεισμό στην αγορά εξαιτίας ακριβώς της χαμηλής τιμής και των αξιόλογων χαρακτηριστικών που διαθέτει. Ειδικότερα, αυτή τη στιγμή […] The post Macbook Neo: Με έκπτωση ένα από τα πιο φθηνά laptops της Apple appeared first on Techmaniacs .",
-   "first_seen": "2026-12-29T18:08:46+00:00"
-  },
-  {
    "key": "url:https://fortunegreece.com/article/psifiako-pelatologio-ekdiloseon-pote-ginetai-ipoxreotiko-poious-afora-kai-poies-oi-exaireseis",
    "title": "Ψηφιακό Πελατολόγιο Εκδηλώσεων: Πότε γίνεται υποχρεωτικό, ποιους αφορά και ποιες οι εξαιρέσεις",
    "link": "https://www.fortunegreece.com/article/psifiako-pelatologio-ekdiloseon-pote-ginetai-ipoxreotiko-poious-afora-kai-poies-oi-exaireseis/",
@@ -105,32 +118,6 @@
    "location": "",
    "summary": "Ο στόχος είναι η ενίσχυση της φορολογικής συμμόρφωσης και των ελεγκτικών διασταυρώσεων.",
    "first_seen": "2026-12-29T17:20:38.901628+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/ericsson-ceo-proteinei-sygchoneysi-olon-ton-parochon-kinitis-stin-eyropi-logo-starlink",
-   "title": "Ericsson CEO: Προτείνει συγχώνευση όλων των παρόχων κινητής στην Ευρώπη λόγω Starlink",
-   "link": "https://techmaniacs.gr/ericsson-ceo-proteinei-sygchoneysi-olon-ton-parochon-kinitis-stin-eyropi-logo-starlink/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Ο CEO της Ericsson πιέζει για συγχωνεύσεις στον χώρο των τηλεπικοινωνιών λόγω του έντονου ανταγωνισμού που παρατηρείται το τελευταίο διάστημα από τις δορυφορικές υπηρεσίες χαμηλής τροχιάς. Πιο συγκεκριμένα, ο Περ Νάρβινγκερ έριξε στο τραπέζι των συνομιλιών των Βρυξελλών τη συγχώνευση των παρόχων της Ευρώπης. Μιλώντας στους Financial Times, ο ίδιος περιγράφει την αγορά των τηλεπικοινωνιών […] The post Ericsson CEO: Προτείνει συγχώνευση όλων των παρόχων κινητής στην Ευρώπη λόγω Starlink appeared first on Techmaniacs .",
-   "first_seen": "2026-12-29T14:52:48+00:00"
-  },
-  {
-   "key": "url:https://insider.gr/tax-labour/438521/apo-1i-aprilioy-psifiako-pelatologio-ekdiloseon-ti-epiheiriseis-afora-poioi",
-   "title": "Από 1η Απριλίου το Ψηφιακό Πελατολόγιο Εκδηλώσεων: Τι επιχειρήσεις αφορά - Ποιοι εξαιρούνται",
-   "link": "https://www.insider.gr/tax-labour/438521/apo-1i-aprilioy-psifiako-pelatologio-ekdiloseon-ti-epiheiriseis-afora-poioi",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Insider.gr",
-   "source_url": "https://www.insider.gr/rss.xml",
-   "starts": null,
-   "location": "",
-   "summary": "Η απόφαση καθορίζει τις υπόχρεες επιχειρήσεις, το πεδίο εφαρμογής, τις εξαιρέσεις, καθώς και τον τρό...",
-   "first_seen": "2026-12-29T14:50:45+00:00"
   },
   {
    "key": "url:https://techgear.gr/agibot-nora-to-neo-anthropoeides-ai-idol-poy-choreyei-paizei-piano-kai-stocheyei-se-events-to-2027-51925",
@@ -289,19 +276,6 @@
    "first_seen": "2026-12-24T18:50:56.319388+00:00"
   },
   {
-   "key": "url:https://techgear.gr/i-google-eftiaxe-systima-epopteias-ton-ai-agents-se-pragmatiko-chrono-gia-meiosi-ton-epitheseon-51892",
-   "title": "Η Google έφτιαξε σύστημα εποπτείας των AI agents σε πραγματικό χρόνο για μείωση των επιθέσεων",
-   "link": "https://www.techgear.gr/i-google-eftiaxe-systima-epopteias-ton-ai-agents-se-pragmatiko-chrono-gia-meiosi-ton-epitheseon-51892",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techgear",
-   "source_url": "https://www.techgear.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Η Google DeepMind παρουσίασε υβριδικό σύστημα εποπτείας για AI agents που μειώνει 3 φορές τις επιθέσεις prompt injection σε Antigravity και Gemini.",
-   "first_seen": "2026-12-24T10:45:00+00:00"
-  },
-  {
    "key": "url:https://meetup.com/the-ai-business-society/events/317849773",
    "title": "Where Does Your Next Client Come From? [ONLINE]",
    "link": "https://www.meetup.com/the-ai-business-society/events/317849773/",
@@ -445,19 +419,6 @@
    "first_seen": "2026-12-19T05:22:36.963914+00:00"
   },
   {
-   "key": "url:https://eventbrite.com/e/open-innovation-lab-registration-2006111844530",
-   "title": "Open Innovation Lab: Ανοιχτή Καινοτομία – Παγκόσμια Γνώση – Τοπική Παραγωγή",
-   "link": "https://www.eventbrite.com/e/open-innovation-lab-registration-2006111844530",
-   "kind": "events",
-   "category": "Eventbrite",
-   "source": "Eventbrite — Greece business (tech-filtered)",
-   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
-   "starts": "2027-01-20T00:00:00+02:00",
-   "location": "JOIST Innovation Space Ioannina, 1 Leoforos Konstantinoupoleos, Ioannina",
-   "summary": "Ανακαλύψτε την ανοιχτή καινοτομία και τις εφαρμογές της στην επιχειρηματικότητα και την τοπική παραγωγή.",
-   "first_seen": "2026-12-15T12:02:50.471395+00:00"
-  },
-  {
    "key": "url:https://meetup.com/microsoft-power-bi-uk/events/317628672",
    "title": "Power BI Development in the Agentic Era",
    "link": "https://www.meetup.com/microsoft-power-bi-uk/events/317628672/",
@@ -471,45 +432,6 @@
    "first_seen": "2026-12-14T14:21:20.161465+00:00"
   },
   {
-   "key": "url:https://eventbrite.com/e/1993436281580",
-   "title": "ΑΝΙΧΝΕΥΤΕΣ ΤΗΣ ΤΕΧΝΗΣ ΤΟΥ ΔΙΑΣΤΗΜΑΤΟΣ",
-   "link": "https://www.eventbrite.com/e/1993436281580",
-   "kind": "events",
-   "category": "Eventbrite",
-   "source": "Eventbrite — Greece science & tech",
-   "source_url": "https://www.eventbrite.com/d/greece/science-and-tech--events/",
-   "starts": "2027-01-14T00:00:00+02:00",
-   "location": "NCSR Demokritos, Patriarchou Grigoriou E, Agia Paraskevi",
-   "summary": "90’ ΔΗΜΙΟΥΡΓΙΚΗ ΔΡΑΣΗ ΟΠΟΥ ΕΠΙΣΤΗΜΗ ΚΑΙ ΤΕΧΝΗ ΣΥΝΔΥΑΖΟΝΤΑΙ ΓΙΑ ΝΑ ΑΝΑΚΑΛΥΨΟΥΜΕ ΤΟ ΑΟΡΑΤΟ ΣΥΜΠΑΝ – ΚΑΘΕ ΠΕΜΠΤΗ, ΓΙΑ ΜΑΘΗΤΕΣ Γ’-Ε’ ΔΗΜΟΤΙΚΟΥ.",
-   "first_seen": "2026-12-09T21:13:35.351622+00:00"
-  },
-  {
-   "key": "url:https://eventbrite.co.uk/e/hustle-athens-entrepreneur-networking-event-tickets-1999940532971",
-   "title": "HUSTLE Athens Entrepreneur Networking Event",
-   "link": "https://www.eventbrite.co.uk/e/hustle-athens-entrepreneur-networking-event-tickets-1999940532971",
-   "kind": "events",
-   "category": "Eventbrite",
-   "source": "Eventbrite — Greece business (tech-filtered)",
-   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
-   "starts": "2027-01-06T00:00:00+02:00",
-   "location": "The Lazy Bulldog Pub, Orfeos & Persefonis, Athens",
-   "summary": "HUSTLE London Liverpool St Entrepreneur Networking Event",
-   "first_seen": "2026-11-12T20:00:18.247254+00:00"
-  },
-  {
-   "key": "url:https://eventbrite.co.uk/e/property-deal-network-athens-pdn-property-networking-event-tickets-1999781210433",
-   "title": "Property Deal Network Athens - PDN - Property Networking Event",
-   "link": "https://www.eventbrite.co.uk/e/property-deal-network-athens-pdn-property-networking-event-tickets-1999781210433",
-   "kind": "events",
-   "category": "Eventbrite",
-   "source": "Eventbrite — Greece business (tech-filtered)",
-   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
-   "starts": "2027-01-06T00:00:00+02:00",
-   "location": "The Lazy Bulldog Pub, Orfeos & Persefonis, Athina",
-   "summary": "Free monthly real estate investor networking meetup in Athens. Bring a deal, find capital, JV partners, agents, lenders, developers.",
-   "first_seen": "2026-11-12T20:00:18.247254+00:00"
-  },
-  {
    "key": "url:https://dev.events/conferences/j-crete-uturo1ip",
    "title": "JCrete",
    "link": "https://dev.events/conferences/j-crete-uturo1ip",
@@ -521,19 +443,6 @@
    "location": "Crete, Greece, Crete",
    "summary": "Tech conference in Crete, Greece",
    "first_seen": "2026-11-10T14:58:27.318863+00:00"
-  },
-  {
-   "key": "url:https://eventbrite.co.uk/e/hxg-expo-2027-tickets-1976718613585",
-   "title": "HXG Expo 2027",
-   "link": "https://www.eventbrite.co.uk/e/hxg-expo-2027-tickets-1976718613585",
-   "kind": "events",
-   "category": "Eventbrite",
-   "source": "Eventbrite — Greece business (tech-filtered)",
-   "source_url": "https://www.eventbrite.com/d/greece/business--events/",
-   "starts": "2027-06-19T00:00:00+03:00",
-   "location": "Mediterranean Exhibition Centre, Lavriou 301, Athina",
-   "summary": "HXG Expo 2027 is the ultimate in-person hangout for tech lovers and innovators to connect and explore new ideas!",
-   "first_seen": "2026-10-08T10:58:00.575311+00:00"
   },
   {
    "key": "url:https://dev.events/conferences/principal-developer-online-5-2022",
