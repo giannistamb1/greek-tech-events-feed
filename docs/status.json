@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-29T23:44:12.557483+00:00",
-  "items": 36,
+  "built": "2026-12-30T06:42:03.971155+00:00",
+  "items": 43,
   "sources": [
     {
       "name": "Meetup — Athens tech",
@@ -16,21 +16,21 @@
     },
     {
       "name": "Eventbrite — Greece science & tech",
-      "fetched": 0,
-      "kept": 0,
-      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece/science-and-tech--events/"
+      "fetched": 1,
+      "kept": 1,
+      "error": ""
     },
     {
       "name": "Eventbrite — Greece business (tech-filtered)",
-      "fetched": 0,
-      "kept": 0,
-      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece/business--events/"
+      "fetched": 7,
+      "kept": 4,
+      "error": ""
     },
     {
       "name": "Eventbrite — Athens startups",
-      "fetched": 0,
-      "kept": 0,
-      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/greece--athens/startup/"
+      "fetched": 20,
+      "kept": 5,
+      "error": ""
     },
     {
       "name": "Stayhappening — Athens",
@@ -64,9 +64,9 @@
     },
     {
       "name": "Startup.gr",
-      "fetched": 6,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "ValueError: not a valid feed (<unknown>:94:2: mismatched tag)"
     },
     {
       "name": "EMEA.gr",
@@ -112,9 +112,9 @@
     },
     {
       "name": "Netweek",
-      "fetched": 10,
+      "fetched": 0,
       "kept": 0,
-      "error": ""
+      "error": "ValueError: not a valid feed (<unknown>:94:2: mismatched tag)"
     },
     {
       "name": "EU-Startups",
@@ -124,9 +124,9 @@
     },
     {
       "name": "Tech.eu",
-      "fetched": 0,
+      "fetched": 20,
       "kept": 0,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://tech.eu/feed/"
+      "error": ""
     },
     {
       "name": "Silicon Canals",
