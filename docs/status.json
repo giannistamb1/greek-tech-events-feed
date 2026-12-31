@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-30T23:41:52.413603+00:00",
-  "items": 34,
+  "built": "2026-12-31T06:37:47.617744+00:00",
+  "items": 33,
   "sources": [
     {
       "name": "Meetup — Athens tech",
@@ -71,13 +71,13 @@
     {
       "name": "EMEA.gr",
       "fetched": 15,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
       "name": "Naftemporiki",
       "fetched": 30,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Techblog",
       "fetched": 20,
-      "kept": 2,
+      "kept": 1,
       "error": ""
     },
     {
