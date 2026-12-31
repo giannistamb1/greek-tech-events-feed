@@ -1,7 +1,20 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-31T17:16:51.656116+00:00",
+ "built": "2026-12-31T23:40:38.813369+00:00",
  "items": [
+  {
+   "key": "url:https://businessvoice.gr/epicheiriseis/1011412/xcel-energy-ependysi-8-dis-dolarion-data-center",
+   "title": "Xcel Energy: Ενεργειακή επένδυση 8 δισ. δολαρίων για data center",
+   "link": "https://businessvoice.gr/epicheiriseis/1011412/xcel-energy-ependysi-8-dis-dolarion-data-center/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η Xcel Energy σχεδιάζει πρόσθετες κεφαλαιουχικές επενδύσεις ύψους περίπου 8 δισ. δολαρίων για την κάλυψη των ενεργειακών αναγκών ενός data center, με τον πελάτη να αναλαμβάνει το πρόσθετο κόστος ηλεκτροδότησης και τις αιτήσεις για ρυθμιστική έγκριση να αναμένονται το 2027.",
+   "first_seen": "2026-12-31T20:12:47+00:00"
+  },
   {
    "key": "url:https://techmaniacs.gr/galaxy-s27-unpacked-17-fevrouariou-2027",
    "title": "Galaxy S27 στις 17 Φεβρουαρίου: Επιβεβαιώνεται το αποκλειστικό του Techmaniacs",
@@ -73,8 +86,8 @@
    "link": "https://www.meetup.com/agent-builders/events/317395348/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2027-01-21T20:00:00+02:00",
    "location": "Online",
    "summary": "We've got a really exciting Claude Code session coming in January, the date may change but we'll let everyone know well in advance. If you have anything you want to explore or build please leave it in the comments. Lets the new year with some great builds🎉",
@@ -146,6 +159,19 @@
    "first_seen": "2026-12-29T07:17:17.174976+00:00"
   },
   {
+   "key": "url:https://meetup.com/databricks-practitioners-uk/events/317605932",
+   "title": "Where Should You Write Your Databricks Code in 2027?",
+   "link": "https://www.meetup.com/databricks-practitioners-uk/events/317605932/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-06T14:00:00+02:00",
+   "location": "Online",
+   "summary": "**Genie Code vs Claude Code: From Prototype to Production** AI coding assistants are changing the way data engineers write, test, debug and deploy code. But with more tools available than ever, **where should you actually develop your Databricks solutions?** Should you work directly inside the Databricks workspace with Genie Code? Develop locally using Claude Code? Or is the best approach a combination of both? The answer isn't as straightforward as choosing your favourite AI assistant. Join Bianca Stratulat and Stephen Nicholson for a practical, demo-driven session exploring two approaches to AI-assisted Databricks development, from initial experimentation to production-ready engineering. W…",
+   "first_seen": "2026-12-28T22:35:44.850302+00:00"
+  },
+  {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317901125",
    "title": "🔥 Don't Spend Saturday Alone! Meet People & Make Friends in Athens",
    "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317901125/",
@@ -196,19 +222,6 @@
    "location": "Online",
    "summary": "Μπορεί ένα αρχείο **Excel** να μετατραπεί σε μια **διαδραστική, επαγγελματική αναφορά,** την οποία ο παραλήπτης μπορεί να εξερευνήσει χωρίς να χρειάζεται **Excel**; Στη συνάντηση του Excel Greeks Hub, **ο συνδιοργανωτής της κοινότητάς μας, Γιώργος Μπλιάτσος**, θα μας παρουσιάσει το **Report Studio,** ένα **Excel add-in** που έχει αναπτύξει ο ίδιος για τη δημιουργία διαδραστικών αναφορών HTML απευθείας από το Excel. Θα ανακαλύψουμε πώς μπορούμε να αξιοποιήσουμε τα δεδομένα, τους πίνακες, τα γραφήματα και τις αναλύσεις μας, μετατρέποντάς τα σε επαγγελματικές αναφορές με λιγότερη χειροκίνητη εργασία. Τι θα δούμε: 🔹 Από το παραδοσιακό reporting στο interactive reporting 🔹 Δημιουργία διαδραστικών…",
    "first_seen": "2026-12-26T21:57:31.597449+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317792093",
-   "title": "Last meetup party of 2026, International people with locals together",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317792093/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2026-12-31T20:30:00+02:00",
-   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
-   "summary": "🎆 NEW YEAR'S EVE – LET'S WELCOME 2027 TOGETHER! 🥂❤️ Some nights are better when they're shared with people. And what better night to get together than the last night of the year? On Thursday, December 31st, let's meet at Mint Bar, bring together familiar faces and new people, have some drinks, laugh, make memories and welcome 2027 together! 🌍 🎉 100% FREE ENTRY! No tickets, no entrance fees, no payment to join. Just come and enjoy the night! 🎁 NEW YEAR'S GIFT EXCHANGE Bring a small gift (€5–10, nothing expensive!). We'll collect everyone's gifts in one big bag, mix them up and randomly distribute them later in the evening. We did this last year and it was honestly so much fun! Completely opti…",
-   "first_seen": "2026-12-25T01:24:12.919537+00:00"
   },
   {
    "key": "url:https://meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317403925",
@@ -312,19 +325,6 @@
    "starts": "2027-01-11T19:00:00+02:00",
    "location": "Online",
    "summary": "In this first session, we set everything up together and build something small. **What happens** * We set up an AI agent (Claude Code) in a folder it can't leave. Then you try to break it yourself, and see that it holds. * We build your first small thing together, in plain words. * You leave with the setup on your own computer, ready to keep going. **Who it's for** Anyone curious. No coding skills needed. What you need * A laptop or desktop running on Mac, Windows or Linux * A paid Claude plan (Claude Code comes with it) As it is with any AI environment: what the AI reads is sent to a company (in this case: Anthropic). So we only work with things that aren't private.",
-   "first_seen": "2026-12-21T00:27:11.082195+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/woman-in-technogy-barcelona/events/316661392",
-   "title": "Online Networking for Woman in Tech (Europe)",
-   "link": "https://www.meetup.com/woman-in-technogy-barcelona/events/316661392/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2027-01-06T19:00:00+02:00",
-   "location": "Online",
-   "summary": "**Event Summary** 5 minutes. Two women. One spark. Online. Rotate through 1-on-1 video conversations with 15+ women in tech and find your next partner, mentor, co-founder, or collaborator, from wherever you are. **Description** Want to meet interesting women in tech without the pressure, and without leaving home? This is online speed networking: a gentle, human format where you have 1-on-1 conversations with women you’d actually want to know. No pitches. No performing. Just real talks with real people. **How it works:** We all meet in a group video call to say hello and set the tone. Then the platform pairs you with another woman in a private video room. You have 5 minutes to talk. Ask each …",
    "first_seen": "2026-12-21T00:27:11.082195+00:00"
   },
   {

@@ -6,8 +6,17 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 17:16:51 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 23:40:38 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>Xcel Energy: Ενεργειακή επένδυση 8 δισ. δολαρίων για data center</title>
+<link>https://businessvoice.gr/epicheiriseis/1011412/xcel-energy-ependysi-8-dis-dolarion-data-center/</link>
+<guid isPermaLink="false">url:https://businessvoice.gr/epicheiriseis/1011412/xcel-energy-ependysi-8-dis-dolarion-data-center</guid>
+<pubDate>Thu, 31 Dec 2026 20:12:47 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.emea.gr/feed/">EMEA.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η Xcel Energy σχεδιάζει πρόσθετες κεφαλαιουχικές επενδύσεις ύψους περίπου 8 δισ. δολαρίων για την κάλυψη των ενεργειακών αναγκών ενός data center, με τον πελάτη να αναλαμβάνει το πρόσθετο κόστος ηλεκτροδότησης και τις αιτήσεις για ρυθμιστική έγκριση να αναμένονται το 2027.&lt;/p&gt;</description>
+</item>
 <item>
 <title>Galaxy S27 στις 17 Φεβρουαρίου: Επιβεβαιώνεται το αποκλειστικό του Techmaniacs</title>
 <link>https://techmaniacs.gr/galaxy-s27-unpacked-17-fevrouariou-2027/</link>
@@ -59,8 +68,8 @@
 <guid isPermaLink="false">url:https://meetup.com/agent-builders/events/317395348</guid>
 <pubDate>Thu, 31 Dec 2026 06:37:47 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 21 January 2027, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;We've got a really exciting Claude Code session coming in January, the date may change but we'll let everyone know well in advance. If you have anything you want to explore or build please leave it in the comments. Lets the new year with some great builds🎉&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 21 January 2027, 20:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;We've got a really exciting Claude Code session coming in January, the date may change but we'll let everyone know well in advance. If you have anything you want to explore or build please leave it in the comments. Lets the new year with some great builds🎉&lt;/p&gt;</description>
 </item>
 <item>
 <title>ΔΥΠΑ: 102 εργαστήρια για εργασία, επιχειρηματικότητα και τεχνητή νοημοσύνη τον Ιανουάριο – Πώς να δηλώσετε συμμετοχή</title>
@@ -108,6 +117,15 @@
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 14 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; fromScratch Studio, Themistokli Sofouli 70A, Thessaloniki 546 55, Greece, Thessaloniki, Thessaloniki&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Ώρα για το επόμενο Thessaloniki UX Meetup! Την **Πέμπτη, 14 Ιανουαρίου**, 2027, στον χώρο του **fromScratch Studio** στη Θεσσαλονίκη, συναντιόμαστε ξανά ή γνωριζόμαστε για πρώτη φορά, και υποδεχόμαστε την **Ηρώ Ζαγκότα** και τον **Doru Stefanescu** από την TRG, με δύο ομιλίες για το πώς οι διαδικασίες AI αλλάζουν τα design systems και το interaction design. **From Pushback to Production: How AI Unlocked Our Design System** Σε αυτή την ομιλία, η Ηρώ θα παρουσιάσει την πορεία του design system της TRG, από το αρχικό όραμα και τις δυσκολίες μέσα στον οργανισμό, μέχρι πώς οι διαδικασίες AI βοήθησαν να επιταχυνθούν ο σχεδιασμός και η υλοποίηση. Θα δούμε πρακτικά παραδείγματα για τη δημιουργία com…&lt;/p&gt;</description>
 </item>
 <item>
+<title>[06 Jan] Where Should You Write Your Databricks Code in 2027?</title>
+<link>https://www.meetup.com/databricks-practitioners-uk/events/317605932/</link>
+<guid isPermaLink="false">url:https://meetup.com/databricks-practitioners-uk/events/317605932</guid>
+<pubDate>Mon, 28 Dec 2026 22:35:44 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 06 January 2027, 14:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**Genie Code vs Claude Code: From Prototype to Production** AI coding assistants are changing the way data engineers write, test, debug and deploy code. But with more tools available than ever, **where should you actually develop your Databricks solutions?** Should you work directly inside the Databricks workspace with Genie Code? Develop locally using Claude Code? Or is the best approach a combination of both? The answer isn't as straightforward as choosing your favourite AI assistant. Join Bianca Stratulat and Stephen Nicholson for a practical, demo-driven session exploring two approaches to AI-assisted Databricks development, from initial experimentation to production-ready engineering. W…&lt;/p&gt;</description>
+</item>
+<item>
 <title>[09 Jan] 🔥 Don't Spend Saturday Alone! Meet People &amp; Make Friends in Athens</title>
 <link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317901125/</link>
 <guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317901125</guid>
@@ -142,15 +160,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Sunday 10 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Μπορεί ένα αρχείο **Excel** να μετατραπεί σε μια **διαδραστική, επαγγελματική αναφορά,** την οποία ο παραλήπτης μπορεί να εξερευνήσει χωρίς να χρειάζεται **Excel**; Στη συνάντηση του Excel Greeks Hub, **ο συνδιοργανωτής της κοινότητάς μας, Γιώργος Μπλιάτσος**, θα μας παρουσιάσει το **Report Studio,** ένα **Excel add-in** που έχει αναπτύξει ο ίδιος για τη δημιουργία διαδραστικών αναφορών HTML απευθείας από το Excel. Θα ανακαλύψουμε πώς μπορούμε να αξιοποιήσουμε τα δεδομένα, τους πίνακες, τα γραφήματα και τις αναλύσεις μας, μετατρέποντάς τα σε επαγγελματικές αναφορές με λιγότερη χειροκίνητη εργασία. Τι θα δούμε: 🔹 Από το παραδοσιακό reporting στο interactive reporting 🔹 Δημιουργία διαδραστικών…&lt;/p&gt;</description>
-</item>
-<item>
-<title>[31 Dec] Last meetup party of 2026, International people with locals together</title>
-<link>https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317792093/</link>
-<guid isPermaLink="false">url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317792093</guid>
-<pubDate>Fri, 25 Dec 2026 01:24:12 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 31 December 2026, 20:30&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;🎆 NEW YEAR'S EVE – LET'S WELCOME 2027 TOGETHER! 🥂❤️ Some nights are better when they're shared with people. And what better night to get together than the last night of the year? On Thursday, December 31st, let's meet at Mint Bar, bring together familiar faces and new people, have some drinks, laugh, make memories and welcome 2027 together! 🌍 🎉 100% FREE ENTRY! No tickets, no entrance fees, no payment to join. Just come and enjoy the night! 🎁 NEW YEAR'S GIFT EXCHANGE Bring a small gift (€5–10, nothing expensive!). We'll collect everyone's gifts in one big bag, mix them up and randomly distribute them later in the evening. We did this last year and it was honestly so much fun! Completely opti…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[14 Jan] Jan 14 - MCP, Agents and Skills Meetup</title>
@@ -223,15 +232,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 11 January 2027, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;In this first session, we set everything up together and build something small. **What happens** * We set up an AI agent (Claude Code) in a folder it can't leave. Then you try to break it yourself, and see that it holds. * We build your first small thing together, in plain words. * You leave with the setup on your own computer, ready to keep going. **Who it's for** Anyone curious. No coding skills needed. What you need * A laptop or desktop running on Mac, Windows or Linux * A paid Claude plan (Claude Code comes with it) As it is with any AI environment: what the AI reads is sent to a company (in this case: Anthropic). So we only work with things that aren't private.&lt;/p&gt;</description>
-</item>
-<item>
-<title>[06 Jan] Online Networking for Woman in Tech (Europe)</title>
-<link>https://www.meetup.com/woman-in-technogy-barcelona/events/316661392/</link>
-<guid isPermaLink="false">url:https://meetup.com/woman-in-technogy-barcelona/events/316661392</guid>
-<pubDate>Mon, 21 Dec 2026 00:27:11 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 06 January 2027, 19:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;**Event Summary** 5 minutes. Two women. One spark. Online. Rotate through 1-on-1 video conversations with 15+ women in tech and find your next partner, mentor, co-founder, or collaborator, from wherever you are. **Description** Want to meet interesting women in tech without the pressure, and without leaving home? This is online speed networking: a gentle, human format where you have 1-on-1 conversations with women you’d actually want to know. No pitches. No performing. Just real talks with real people. **How it works:** We all meet in a group video call to say hello and set the tone. Then the platform pairs you with another woman in a private video room. You have 5 minutes to talk. Ask each …&lt;/p&gt;</description>
 </item>
 <item>
 <title>[19 Jan] The NSA was right: 20 ways your C++ can be hacked</title>
