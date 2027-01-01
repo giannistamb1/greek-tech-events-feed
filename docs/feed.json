@@ -1,7 +1,33 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2026-12-31T23:40:38.813369+00:00",
+ "built": "2027-01-01T07:05:35.902632+00:00",
  "items": [
+  {
+   "key": "url:https://meetup.com/the-ai-business-society/events/317811792",
+   "title": "Build a Custom App for Your Business with AI, Live [ONLINE]",
+   "link": "https://www.meetup.com/the-ai-business-society/events/317811792/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-14T18:00:00+02:00",
+   "location": "Online",
+   "summary": "Every business has one task that no off-the-shelf tool handles well. Monisha builds a small app for exactly that with London owners. **What we'll cover:** • Finding the one job in your business worth an app • Describing it to Claude in plain English • Building a first version and improving it step by step • Saving it, sharing it and using it with your team **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** business owners and founders who want their own simple tools and don't write code. **Bring:** a laptop, a Claude account and one task you do by hand today. **Hosted …",
+   "first_seen": "2027-01-01T07:05:35.902632+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/databricks-practitioners-uk/events/317859762",
+   "title": "Databricks Retro 2026",
+   "link": "https://www.meetup.com/databricks-practitioners-uk/events/317859762/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "starts": "2027-01-13T14:00:00+02:00",
+   "location": "Online",
+   "summary": "Two Databricks MVPs look back on the past year: what worked, what didn't, and what we'd do differently. Speakers • Bianca Stratulat\\, Chief Data Officer and Co\\-founder\\, Unifeye \\| Databricks MVP • Vitalija Bartusevičiūtė\\, Manager\\, Capgemini Invent \\| Databricks MVP 2026 brought a lot of new Databricks features, but the questions we hear from teams haven't changed. In this session we will reflect on our year in 2026 in Databricks. What worked, what didn’t and where do we move in 2027. We'll cover • What worked, and why • Genie, made simple • Data engineering: what actually saved time • Keeping up with the pace of new features • What we wish we'd known • What's next, including the Genie On…",
+   "first_seen": "2027-01-01T07:05:35.902632+00:00"
+  },
   {
    "key": "url:https://businessvoice.gr/epicheiriseis/1011412/xcel-energy-ependysi-8-dis-dolarion-data-center",
    "title": "Xcel Energy: Ενεργειακή επένδυση 8 δισ. δολαρίων για data center",
@@ -68,26 +94,13 @@
    "first_seen": "2026-12-31T08:32:28+00:00"
   },
   {
-   "key": "url:https://startupper.gr/ai/293636/stochos-chaker-kai-i-anthropic-meta-ti-google-to-kabanaki-amontei-gia-tin-ai",
-   "title": "Στόχος χάκερ και η Anthropic μετά τη Google: Το καμπανάκι Αμοντέι για την AI",
-   "link": "https://startupper.gr/ai/293636/stochos-chaker-kai-i-anthropic-meta-ti-google-to-kabanaki-amontei-gia-tin-ai/",
-   "kind": "news",
-   "category": "Startups",
-   "source": "Startupper",
-   "source_url": "https://startupper.gr/",
-   "starts": null,
-   "location": "",
-   "summary": "Ευρύτερη εκστρατεία κυβερνοκατασκοπείας κατά των κορυφαίων εργαστηρίων Τεχνητής Νοημοσύνης αποκαλύπτει το Reuters, καθώς η Anthropic εντόπισε και απέτρεψε απόπειρες παραβίασης των συστημάτων της παρόμοιες με εκείνες που έπληξαν τη Google The post Στόχος χάκερ και η Anthropic μετά τη Google: Το καμπανάκι Αμοντέι για την AI appeared first on STARTUPPER .",
-   "first_seen": "2026-12-31T08:05:38+00:00"
-  },
-  {
    "key": "url:https://meetup.com/agent-builders/events/317395348",
    "title": "Build with Claude Code",
    "link": "https://www.meetup.com/agent-builders/events/317395348/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
    "starts": "2027-01-21T20:00:00+02:00",
    "location": "Online",
    "summary": "We've got a really exciting Claude Code session coming in January, the date may change but we'll let everyone know well in advance. If you have anything you want to explore or build please leave it in the comments. Lets the new year with some great builds🎉",
@@ -105,32 +118,6 @@
    "location": "",
    "summary": "Με 82 δια ζώσης και 20 διαδικτυακά εργαστήρια ξεκινά το 2027 η ΔΥΠΑ, προσφέροντας συμβουλευτική υποστήριξη για την αναζήτηση εργασίας, την ανάπτυξη επαγγελματικών δεξιοτήτων και τη δημιουργία επιχειρήσεων.",
    "first_seen": "2026-12-30T13:42:30+00:00"
-  },
-  {
-   "key": "url:https://fortunegreece.com/article/evropaikes-metoxes-to-megalitero-anodiko-seri-ton-teleftaion-19-minon-gia-ton-stoxx-600-pos-epireazoun-oi-geopolitikes-exelixeis",
-   "title": "Ευρωπαϊκές μετοχές: Το μεγαλύτερο ανοδικό σερί των τελευταίων 19 μηνών για τον STOXX 600 – Πώς επηρεάζουν οι γεωπολιτικές εξελίξεις",
-   "link": "https://www.fortunegreece.com/article/evropaikes-metoxes-to-megalitero-anodiko-seri-ton-teleftaion-19-minon-gia-ton-stoxx-600-pos-epireazoun-oi-geopolitikes-exelixeis/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Ο πανευρωπαϊκός δείκτης STOXX 600 συμπλήρωσε οκτώ διαδοχικές ανοδικές συνεδριάσεις, με τις ενεργειακές μετοχές να πρωταγωνιστούν και τους επενδυτές να σταθμίζουν τις γεωπολιτικές εξελίξεις και τις προοπτικές της τεχνητής νοημοσύνης.",
-   "first_seen": "2026-12-29T20:32:17+00:00"
-  },
-  {
-   "key": "url:https://fortunegreece.com/article/psifiako-pelatologio-ekdiloseon-pote-ginetai-ipoxreotiko-poious-afora-kai-poies-oi-exaireseis",
-   "title": "Ψηφιακό Πελατολόγιο Εκδηλώσεων: Πότε γίνεται υποχρεωτικό, ποιους αφορά και ποιες οι εξαιρέσεις",
-   "link": "https://www.fortunegreece.com/article/psifiako-pelatologio-ekdiloseon-pote-ginetai-ipoxreotiko-poious-afora-kai-poies-oi-exaireseis/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Ο στόχος είναι η ενίσχυση της φορολογικής συμμόρφωσης και των ελεγκτικών διασταυρώσεων.",
-   "first_seen": "2026-12-29T17:20:38.901628+00:00"
   },
   {
    "key": "url:https://techgear.gr/agibot-nora-to-neo-anthropoeides-ai-idol-poy-choreyei-paizei-piano-kai-stocheyei-se-events-to-2027-51925",
@@ -159,22 +146,9 @@
    "first_seen": "2026-12-29T07:17:17.174976+00:00"
   },
   {
-   "key": "url:https://meetup.com/databricks-practitioners-uk/events/317605932",
-   "title": "Where Should You Write Your Databricks Code in 2027?",
-   "link": "https://www.meetup.com/databricks-practitioners-uk/events/317605932/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2027-01-06T14:00:00+02:00",
-   "location": "Online",
-   "summary": "**Genie Code vs Claude Code: From Prototype to Production** AI coding assistants are changing the way data engineers write, test, debug and deploy code. But with more tools available than ever, **where should you actually develop your Databricks solutions?** Should you work directly inside the Databricks workspace with Genie Code? Develop locally using Claude Code? Or is the best approach a combination of both? The answer isn't as straightforward as choosing your favourite AI assistant. Join Bianca Stratulat and Stephen Nicholson for a practical, demo-driven session exploring two approaches to AI-assisted Databricks development, from initial experimentation to production-ready engineering. W…",
-   "first_seen": "2026-12-28T22:35:44.850302+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317901125",
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317901101",
    "title": "🔥 Don't Spend Saturday Alone! Meet People & Make Friends in Athens",
-   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317901125/",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317901101/",
    "kind": "events",
    "category": "Meetup",
    "source": "Meetup — Athens tech",
@@ -182,7 +156,20 @@
    "starts": "2027-01-09T21:30:00+02:00",
    "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
    "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🌍 ATHENS INTERNATIONAL SATURDAY – MEET PEOPLE, MAKE FRIENDS! ✨ No plans for Saturday? New in Athens? Travelling solo? Don't spend another Saturday at home! Get out, meet new people and enjoy an international night in the heart of Athens. Join locals, expats and travellers from different parts of the world for a relaxed evening of conversations, drinks, music and new connections. Come alone, bring friends or come as a couple. Whether you're outgoing, shy or introverted, you'll find frie…",
-   "first_seen": "2026-12-27T19:50:51.749935+00:00"
+   "first_seen": "2026-12-28T11:43:12.952927+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317981737",
+   "title": "🔥 Don't Spend Saturday Alone! Meet People & Make Friends in Athens",
+   "link": "https://www.meetup.com/digital-nomads-and-socialites-in-athens/events/317981737/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2027-01-16T21:30:00+02:00",
+   "location": "Mint bar, Mint Music Bar, Ag. Anargiron 3, Athina 105 54, Athens, Athens",
+   "summary": "Jump in our whtsapp group,introduce yourself, start connect,put your ideas and lets hangout and make friends [https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt](https://chat.whatsapp.com/EDf4HaUjK4gLMMQeiOsllt) 🌍 ATHENS INTERNATIONAL SATURDAY – MEET PEOPLE, MAKE FRIENDS! ✨ No plans for Saturday? New in Athens? Travelling solo? Don't spend another Saturday at home! Get out, meet new people and enjoy an international night in the heart of Athens. Join locals, expats and travellers from different parts of the world for a relaxed evening of conversations, drinks, music and new connections. Come alone, bring friends or come as a couple. Whether you're outgoing, shy or introverted, you'll find frie…",
+   "first_seen": "2026-12-28T11:43:12.952927+00:00"
   },
   {
    "key": "url:https://meetup.com/digital-nomads-and-socialites-in-athens/events/317814208",
@@ -289,19 +276,6 @@
    "first_seen": "2026-12-23T08:15:54+00:00"
   },
   {
-   "key": "url:https://meetup.com/london-women-on-the-rise-meetup-group/events/316269584",
-   "title": "Women On the RISE Speed Networking",
-   "link": "https://www.meetup.com/london-women-on-the-rise-meetup-group/events/316269584/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
-   "starts": "2027-01-11T20:00:00+02:00",
-   "location": "Online",
-   "summary": "Grab a beverage of your choice and join us for our Monthly Speed Networking Meeting. You will get time to network and meet new friends and get a 10 min wisdom of the month session. Who you know beats what you know! Come , learn, networked and help each other RISE!",
-   "first_seen": "2026-12-21T21:07:32.280761+00:00"
-  },
-  {
    "key": "url:https://meetup.com/the-ai-business-society/events/317789695",
    "title": "A Calmer Monday: Plan Your Week with AI, Live [ONLINE]",
    "link": "https://www.meetup.com/the-ai-business-society/events/317789695/",
@@ -359,8 +333,8 @@
    "link": "https://www.meetup.com/aws-user-group-krakow/events/317735951/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
    "starts": "2027-01-13T19:00:00+02:00",
    "location": "Online",
    "summary": "AWS meetup is back at the beginning of 2027. Once both sessions have wrapped up, there'll be ample time for activities that AI can't take from us yet: pizza, beer and banter. 🗓 **Save the Date** **🍔** + 🍺 = Let's gather around appetizers and beverages at **Hevre** or Watch the stream on [YouTube (Link](https://youtube.com/live/bL8wDOAd0Io)) Hosted by: AWS Community Builders: **Maria Kmita & Paweł Kusiński** 🎤 **Speakers**: 〰️ **Rafał Król**, Head of AWS Technologies, Trek2Summit *It's dangerous to go alone! Take this.* 〰️ **Rafał Gądek,** Cloud & AI Engineer, Trek2Summit *Kiro as your platform engineer: teaching an AI agent your landing zone, IaC standards and IAM policies.* 💡 Details about …",
