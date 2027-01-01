@@ -6,7 +6,7 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-events.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 17:31:24 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:47:41 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>[14 Jan] Build a Custom App for Your Business with AI, Live [ONLINE]</title>
@@ -16,15 +16,6 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Thursday 14 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Every business has one task that no off-the-shelf tool handles well. Monisha builds a small app for exactly that with London owners. **What we'll cover:** • Finding the one job in your business worth an app • Describing it to Claude in plain English • Building a first version and improving it step by step • Saving it, sharing it and using it with your team **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** business owners and founders who want their own simple tools and don't write code. **Bring:** a laptop, a Claude account and one task you do by hand today. **Hosted …&lt;/p&gt;</description>
-</item>
-<item>
-<title>[13 Jan] Databricks Retro 2026</title>
-<link>https://www.meetup.com/databricks-practitioners-uk/events/317859762/</link>
-<guid isPermaLink="false">url:https://meetup.com/databricks-practitioners-uk/events/317859762</guid>
-<pubDate>Fri, 01 Jan 2027 07:05:35 +0000</pubDate>
-<category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 13 January 2027, 14:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Two Databricks MVPs look back on the past year: what worked, what didn't, and what we'd do differently. Speakers • Bianca Stratulat\, Chief Data Officer and Co\-founder\, Unifeye \| Databricks MVP • Vitalija Bartusevičiūtė\, Manager\, Capgemini Invent \| Databricks MVP 2026 brought a lot of new Databricks features, but the questions we hear from teams haven't changed. In this session we will reflect on our year in 2026 in Databricks. What worked, what didn’t and where do we move in 2027. We'll cover • What worked, and why • Genie, made simple • Data engineering: what actually saved time • Keeping up with the pace of new features • What we wish we'd known • What's next, including the Genie On…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[21 Jan] Build with Claude Code</title>
@@ -113,8 +104,8 @@
 <guid isPermaLink="false">url:https://meetup.com/the-ai-business-society/events/317789695</guid>
 <pubDate>Mon, 21 Dec 2026 10:45:14 +0000</pubDate>
 <category>Meetup</category>
-<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
-<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 04 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;Admin has a way of filling every gap in the day. Monisha shows London owners, live on screen, how to pass drafts, summaries and planning to Claude. **What we'll cover:** • Spot the tasks that eat your week and which ones AI can take • Turn meeting notes, emails and to-dos into a plan in minutes • Create reusable prompts for the jobs you repeat every week • Walk away with a weekly routine you can start tomorrow **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, founders and managers who feel buried in admin and want hours back each week. **Bring:** a laptop, a f…&lt;/p&gt;</description>
+<source url="https://www.meetup.com/find/?location=gr--Thessaloniki&amp;source=EVENTS&amp;categoryId=546">Meetup — Thessaloniki tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Monday 04 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Thessaloniki tech · Meetup&lt;/p&gt;&lt;p&gt;Admin has a way of filling every gap in the day. Monisha shows London owners, live on screen, how to pass drafts, summaries and planning to Claude. **What we'll cover:** • Spot the tasks that eat your week and which ones AI can take • Turn meeting notes, emails and to-dos into a plan in minutes • Create reusable prompts for the jobs you repeat every week • Walk away with a weekly routine you can start tomorrow **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, founders and managers who feel buried in admin and want hours back each week. **Bring:** a laptop, a f…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[11 Jan] First session: set it up safely, build your first real thing</title>
@@ -142,6 +133,15 @@
 <category>Meetup</category>
 <source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
 <description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Wednesday 13 January 2027, 18:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;**Beginner course · Online · 5 × 90 min · No coding needed** This five-part course goes beyond prompting: you learn to give AI the context, tools and a clearly defined task so it can carry out real work, not just answer questions. Over five monthly sessions, you move from using AI as a chatbot to directing AI agents as practical collaborators, with Claude Code as the main tool throughout. Each session adds one building block to your own AI setup and leaves you with something you can use straight away. Your teachers demo their own real setups, and you build your version alongside them. Each session ends with an optional 30-minute open space for setup help and questions. **Sessions** * **13 Ja…&lt;/p&gt;</description>
+</item>
+<item>
+<title>[02 Jan] AI Meets Quantum: The Battle for the Future of Digital Trust</title>
+<link>https://www.meetup.com/owasp-cairo-chapter/events/317712745/</link>
+<guid isPermaLink="false">url:https://meetup.com/owasp-cairo-chapter/events/317712745</guid>
+<pubDate>Sat, 19 Dec 2026 23:54:40 +0000</pubDate>
+<category>Meetup</category>
+<source url="https://www.meetup.com/find/?location=gr--Athens&amp;source=EVENTS&amp;categoryId=546">Meetup — Athens tech</source>
+<description>&lt;p&gt;&lt;b&gt;When:&lt;/b&gt; Saturday 02 January 2027, 10:00&lt;br&gt;&lt;b&gt;Where:&lt;/b&gt; Online&lt;br&gt;&lt;b&gt;Source:&lt;/b&gt; Meetup — Athens tech · Meetup&lt;/p&gt;&lt;p&gt;### AI Meets Quantum: The Battle for the Future of Digital Trust 📅 **Saturday, 2 January 2027** 💻 **Online** Join **OWASP Cairo Chapter**, in collaboration with **ITI**, for a forward-looking exploration of how Artificial Intelligence and Quantum Computing are reshaping the future of cybersecurity and digital trust. This event will examine the emerging security challenges introduced by these technologies, from understanding the science behind quantum threats to exploring strategies for building quantum-resistant security. **Sessions:** * **The Science Behind the Threat** * **The Road to Quantum-Safe Security** 🎤 **Speaker:** Ahmed Abdullah Discover what the convergence of AI and quantum tech…&lt;/p&gt;</description>
 </item>
 <item>
 <title>[13 Jan] AWS User Group KRK meetup #79 with Trek2Summit</title>

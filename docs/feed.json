@@ -1,7 +1,46 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2027-01-01T17:31:24.742437+00:00",
+ "built": "2027-01-01T23:47:41.492897+00:00",
  "items": [
+  {
+   "key": "url:https://fortunegreece.com/article/i-meta-gnorize-oti-i-ai-borouse-na-plixei-tous-ekdotes-ti-apokaliptoun-dikastika-engrafa",
+   "title": "Η Meta γνώριζε ότι η AI μπορούσε να πλήξει τους εκδότες – Τι αποκαλύπτουν δικαστικά έγγραφα",
+   "link": "https://www.fortunegreece.com/article/i-meta-gnorize-oti-i-ai-borouse-na-plixei-tous-ekdotes-ti-apokaliptoun-dikastika-engrafa/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Fortune Greece",
+   "source_url": "https://www.fortunegreece.com/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Νέα δικαστικά έγγραφα που αποκαλύπτουν εσωτερικές επικοινωνίες εργαζομένων της Meta αναδεικνύουν τη σύγκρουση συμφερόντων μεταξύ της βιομηχανίας της τεχνητής νοημοσύνης και των δημιουργών πρωτογενούς περιεχομένου.",
+   "first_seen": "2027-01-01T22:00:12+00:00"
+  },
+  {
+   "key": "url:https://techgear.gr/optimus-gen-3-ta-anthropoeidi-rompot-tis-tesla-paizoyn-podosfairo-choris-tilecheirismo-51964",
+   "title": "Optimus Gen 3: Τα ανθρωποειδή ρομπότ της Tesla παίζουν ποδόσφαιρο χωρίς τηλεχειρισμό",
+   "link": "https://www.techgear.gr/optimus-gen-3-ta-anthropoeidi-rompot-tis-tesla-paizoyn-podosfairo-choris-tilecheirismo-51964",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techgear",
+   "source_url": "https://www.techgear.gr/",
+   "starts": null,
+   "location": "",
+   "summary": "Η Tesla παρουσίασε το Optimus Gen 3 σε αυτόνομο αγώνα ποδοσφαίρου χωρίς τηλεχειρισμό, αλλά το ρομπότ δεν έχει τιμή, ημερομηνία ή ανεξάρτητη επαλήθευση.",
+   "first_seen": "2027-01-01T18:18:00+00:00"
+  },
+  {
+   "key": "url:https://businessvoice.gr/news/1011693/anthropic-paradechetai-oti-diavivaze-dedomena-tou-claude-sti-sift",
+   "title": "Anthropic: Παραδέχεται ότι διαβίβαζε δεδομένα του Claude στη Sift",
+   "link": "https://businessvoice.gr/news/1011693/anthropic-paradechetai-oti-diavivaze-dedomena-tou-claude-sti-sift/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Η εταιρεία του Claude αναγνώρισε ότι διαβίβαζε στη Sift περισσότερα δεδομένα από όσα απαιτούνται για την πρόληψη απάτης. Η Anthropic διευκρινίζει ότι δεν κοινοποιήθηκαν ολόκληρες συνομιλίες, ανακοινώνει διόρθωση του προβλήματος και επανεξετάζει τα δεδομένα που μοιράζεται με άλλους παρόχους υπηρεσιών.",
+   "first_seen": "2027-01-01T17:58:03+00:00"
+  },
   {
    "key": "url:https://businessvoice.gr/news/1011670/stoub-i-rosia-paramenei-i-megalyteri-apeili-gia-ti-finlandia",
    "title": "Στουμπ: Η Ρωσία παραμένει η μεγαλύτερη απειλή για τη Φινλανδία",
@@ -66,32 +105,6 @@
    "location": "Online",
    "summary": "Every business has one task that no off-the-shelf tool handles well. Monisha builds a small app for exactly that with London owners. **What we'll cover:** • Finding the one job in your business worth an app • Describing it to Claude in plain English • Building a first version and improving it step by step • Saving it, sharing it and using it with your team **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** business owners and founders who want their own simple tools and don't write code. **Bring:** a laptop, a Claude account and one task you do by hand today. **Hosted …",
    "first_seen": "2027-01-01T07:05:35.902632+00:00"
-  },
-  {
-   "key": "url:https://meetup.com/databricks-practitioners-uk/events/317859762",
-   "title": "Databricks Retro 2026",
-   "link": "https://www.meetup.com/databricks-practitioners-uk/events/317859762/",
-   "kind": "events",
-   "category": "Meetup",
-   "source": "Meetup — Thessaloniki tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
-   "starts": "2027-01-13T14:00:00+02:00",
-   "location": "Online",
-   "summary": "Two Databricks MVPs look back on the past year: what worked, what didn't, and what we'd do differently. Speakers • Bianca Stratulat\\, Chief Data Officer and Co\\-founder\\, Unifeye \\| Databricks MVP • Vitalija Bartusevičiūtė\\, Manager\\, Capgemini Invent \\| Databricks MVP 2026 brought a lot of new Databricks features, but the questions we hear from teams haven't changed. In this session we will reflect on our year in 2026 in Databricks. What worked, what didn’t and where do we move in 2027. We'll cover • What worked, and why • Genie, made simple • Data engineering: what actually saved time • Keeping up with the pace of new features • What we wish we'd known • What's next, including the Genie On…",
-   "first_seen": "2027-01-01T07:05:35.902632+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/galaxy-s27-unpacked-17-fevrouariou-2027",
-   "title": "Galaxy S27 στις 17 Φεβρουαρίου: Επιβεβαιώνεται το αποκλειστικό του Techmaniacs",
-   "link": "https://techmaniacs.gr/galaxy-s27-unpacked-17-fevrouariou-2027/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η Samsung φαίνεται πως κλείδωσε την ημερομηνία παρουσίασης για τις επόμενες ναυαρχίδες της. Νεότερη διαρροή τοποθετεί το Galaxy Unpacked της σειράς Galaxy S27 την Τετάρτη 17 Φεβρουαρίου 2027, με τέσσερα μοντέλα στη σκηνή. Η ημερομηνία κουμπώνει ακριβώς πάνω στο αποκλειστικό ρεπορτάζ του Techmaniacs από τις 3 Δεκεμβρίου. Είχαμε γράψει πρώτοι τότε ότι η Samsung αφήνει […] The post Galaxy S27 στις 17 Φεβρουαρίου: Επιβεβαιώνεται το αποκλειστικό του Techmaniacs appeared first on Techmaniacs .",
-   "first_seen": "2026-12-31T16:48:14+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/25i-ekthesi-iltm-cannes-ti-xerei-o-anthropos-gia-ta-taxidia-pou-den-xerei-i-texniti-noimosini",
@@ -307,8 +320,8 @@
    "link": "https://www.meetup.com/the-ai-business-society/events/317789695/",
    "kind": "events",
    "category": "Meetup",
-   "source": "Meetup — Athens tech",
-   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "source": "Meetup — Thessaloniki tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Thessaloniki&source=EVENTS&categoryId=546",
    "starts": "2027-01-04T18:00:00+02:00",
    "location": "Online",
    "summary": "Admin has a way of filling every gap in the day. Monisha shows London owners, live on screen, how to pass drafts, summaries and planning to Claude. **What we'll cover:** • Spot the tasks that eat your week and which ones AI can take • Turn meeting notes, emails and to-dos into a plan in minutes • Create reusable prompts for the jobs you repeat every week • Walk away with a weekly routine you can start tomorrow **Format:** Live online with business owners from London and the Bridges Network. We work through it together on screen, and questions are answered as we go. **Who it's for:** owners, founders and managers who feel buried in admin and want hours back each week. **Bring:** a laptop, a f…",
@@ -352,6 +365,19 @@
    "location": "Online",
    "summary": "**Beginner course · Online · 5 × 90 min · No coding needed** This five-part course goes beyond prompting: you learn to give AI the context, tools and a clearly defined task so it can carry out real work, not just answer questions. Over five monthly sessions, you move from using AI as a chatbot to directing AI agents as practical collaborators, with Claude Code as the main tool throughout. Each session adds one building block to your own AI setup and leaves you with something you can use straight away. Your teachers demo their own real setups, and you build your version alongside them. Each session ends with an optional 30-minute open space for setup help and questions. **Sessions** * **13 Ja…",
    "first_seen": "2026-12-20T12:29:18.500691+00:00"
+  },
+  {
+   "key": "url:https://meetup.com/owasp-cairo-chapter/events/317712745",
+   "title": "AI Meets Quantum: The Battle for the Future of Digital Trust",
+   "link": "https://www.meetup.com/owasp-cairo-chapter/events/317712745/",
+   "kind": "events",
+   "category": "Meetup",
+   "source": "Meetup — Athens tech",
+   "source_url": "https://www.meetup.com/find/?location=gr--Athens&source=EVENTS&categoryId=546",
+   "starts": "2027-01-02T10:00:00+02:00",
+   "location": "Online",
+   "summary": "### AI Meets Quantum: The Battle for the Future of Digital Trust 📅 **Saturday, 2 January 2027** 💻 **Online** Join **OWASP Cairo Chapter**, in collaboration with **ITI**, for a forward-looking exploration of how Artificial Intelligence and Quantum Computing are reshaping the future of cybersecurity and digital trust. This event will examine the emerging security challenges introduced by these technologies, from understanding the science behind quantum threats to exploring strategies for building quantum-resistant security. **Sessions:** * **The Science Behind the Threat** * **The Road to Quantum-Safe Security** 🎤 **Speaker:** Ahmed Abdullah Discover what the convergence of AI and quantum tech…",
+   "first_seen": "2026-12-19T23:54:40.270785+00:00"
   },
   {
    "key": "url:https://meetup.com/aws-user-group-krakow/events/317735951",

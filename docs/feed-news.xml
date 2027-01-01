@@ -6,8 +6,35 @@
 <atom:link href="https://giannistamb1.github.io/greek-tech-events-feed/feed-news.xml" rel="self" type="application/rss+xml"/>
 <description>Tech, startup, AI, developer and innovation events across Greece, merged from event platforms, community calendars and Greek tech media.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 17:31:24 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:47:41 +0000</lastBuildDate>
 <ttl>180</ttl>
+<item>
+<title>Η Meta γνώριζε ότι η AI μπορούσε να πλήξει τους εκδότες – Τι αποκαλύπτουν δικαστικά έγγραφα</title>
+<link>https://www.fortunegreece.com/article/i-meta-gnorize-oti-i-ai-borouse-na-plixei-tous-ekdotes-ti-apokaliptoun-dikastika-engrafa/</link>
+<guid isPermaLink="false">url:https://fortunegreece.com/article/i-meta-gnorize-oti-i-ai-borouse-na-plixei-tous-ekdotes-ti-apokaliptoun-dikastika-engrafa</guid>
+<pubDate>Fri, 01 Jan 2027 22:00:12 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.fortunegreece.com/feed/">Fortune Greece</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Fortune Greece · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Νέα δικαστικά έγγραφα που αποκαλύπτουν εσωτερικές επικοινωνίες εργαζομένων της Meta αναδεικνύουν τη σύγκρουση συμφερόντων μεταξύ της βιομηχανίας της τεχνητής νοημοσύνης και των δημιουργών πρωτογενούς περιεχομένου.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Optimus Gen 3: Τα ανθρωποειδή ρομπότ της Tesla παίζουν ποδόσφαιρο χωρίς τηλεχειρισμό</title>
+<link>https://www.techgear.gr/optimus-gen-3-ta-anthropoeidi-rompot-tis-tesla-paizoyn-podosfairo-choris-tilecheirismo-51964</link>
+<guid isPermaLink="false">url:https://techgear.gr/optimus-gen-3-ta-anthropoeidi-rompot-tis-tesla-paizoyn-podosfairo-choris-tilecheirismo-51964</guid>
+<pubDate>Fri, 01 Jan 2027 18:18:00 +0000</pubDate>
+<category>Tech media</category>
+<source url="https://www.techgear.gr/">Techgear</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techgear · Tech media&lt;/p&gt;&lt;p&gt;Η Tesla παρουσίασε το Optimus Gen 3 σε αυτόνομο αγώνα ποδοσφαίρου χωρίς τηλεχειρισμό, αλλά το ρομπότ δεν έχει τιμή, ημερομηνία ή ανεξάρτητη επαλήθευση.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Anthropic: Παραδέχεται ότι διαβίβαζε δεδομένα του Claude στη Sift</title>
+<link>https://businessvoice.gr/news/1011693/anthropic-paradechetai-oti-diavivaze-dedomena-tou-claude-sti-sift/</link>
+<guid isPermaLink="false">url:https://businessvoice.gr/news/1011693/anthropic-paradechetai-oti-diavivaze-dedomena-tou-claude-sti-sift</guid>
+<pubDate>Fri, 01 Jan 2027 17:58:03 +0000</pubDate>
+<category>Business &amp; tech media</category>
+<source url="https://www.emea.gr/feed/">EMEA.gr</source>
+<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; EMEA.gr · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η εταιρεία του Claude αναγνώρισε ότι διαβίβαζε στη Sift περισσότερα δεδομένα από όσα απαιτούνται για την πρόληψη απάτης. Η Anthropic διευκρινίζει ότι δεν κοινοποιήθηκαν ολόκληρες συνομιλίες, ανακοινώνει διόρθωση του προβλήματος και επανεξετάζει τα δεδομένα που μοιράζεται με άλλους παρόχους υπηρεσιών.&lt;/p&gt;</description>
+</item>
 <item>
 <title>Στουμπ: Η Ρωσία παραμένει η μεγαλύτερη απειλή για τη Φινλανδία</title>
 <link>https://businessvoice.gr/news/1011670/stoub-i-rosia-paramenei-i-megalyteri-apeili-gia-ti-finlandia/</link>
@@ -43,15 +70,6 @@
 <category>Business &amp; tech media</category>
 <source url="https://www.businessdaily.gr/rss.xml">Business Daily</source>
 <description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Business Daily · Business &amp;amp; tech media&lt;/p&gt;&lt;p&gt;Η ομοβροντία κυβερνοεπιθέσεων και οι απαιτήσεις της NIS2 μετατρέπουν την κυβερνοασφάλεια σε σημαντικό κόστος για τις ελληνικές επιχειρήσεις το 2027...&lt;/p&gt;</description>
-</item>
-<item>
-<title>Galaxy S27 στις 17 Φεβρουαρίου: Επιβεβαιώνεται το αποκλειστικό του Techmaniacs</title>
-<link>https://techmaniacs.gr/galaxy-s27-unpacked-17-fevrouariou-2027/</link>
-<guid isPermaLink="false">url:https://techmaniacs.gr/galaxy-s27-unpacked-17-fevrouariou-2027</guid>
-<pubDate>Thu, 31 Dec 2026 16:48:14 +0000</pubDate>
-<category>Tech media</category>
-<source url="https://techmaniacs.gr/feed/">Techmaniacs</source>
-<description>&lt;p&gt;&lt;b&gt;Source:&lt;/b&gt; Techmaniacs · Tech media&lt;/p&gt;&lt;p&gt;Η Samsung φαίνεται πως κλείδωσε την ημερομηνία παρουσίασης για τις επόμενες ναυαρχίδες της. Νεότερη διαρροή τοποθετεί το Galaxy Unpacked της σειράς Galaxy S27 την Τετάρτη 17 Φεβρουαρίου 2027, με τέσσερα μοντέλα στη σκηνή. Η ημερομηνία κουμπώνει ακριβώς πάνω στο αποκλειστικό ρεπορτάζ του Techmaniacs από τις 3 Δεκεμβρίου. Είχαμε γράψει πρώτοι τότε ότι η Samsung αφήνει […] The post Galaxy S27 στις 17 Φεβρουαρίου: Επιβεβαιώνεται το αποκλειστικό του Techmaniacs appeared first on Techmaniacs .&lt;/p&gt;</description>
 </item>
 <item>
 <title>25η Έκθεση ILTM Cannes: Τι ξέρει ο άνθρωπος για τα ταξίδια που δεν ξέρει η Τεχνητή Νοημοσύνη</title>

@@ -1,6 +1,6 @@
 {
-  "built": "2027-01-01T17:31:24.742437+00:00",
-  "items": 33,
+  "built": "2027-01-01T23:47:41.492897+00:00",
+  "items": 35,
   "sources": [
     {
       "name": "Meetup — Athens tech",
@@ -59,7 +59,7 @@
     {
       "name": "Techgear",
       "fetched": 50,
-      "kept": 1,
+      "kept": 2,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
     {
       "name": "EMEA.gr",
       "fetched": 15,
-      "kept": 1,
+      "kept": 2,
       "error": ""
     },
     {
@@ -88,8 +88,8 @@
     },
     {
       "name": "Fortune Greece",
-      "fetched": 132,
-      "kept": 2,
+      "fetched": 135,
+      "kept": 3,
       "error": ""
     },
     {
@@ -107,7 +107,7 @@
     {
       "name": "Techmaniacs",
       "fetched": 12,
-      "kept": 3,
+      "kept": 2,
       "error": ""
     },
     {
