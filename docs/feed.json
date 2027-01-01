@@ -1,7 +1,59 @@
 {
  "title": "Greek Tech Events & Meetups",
- "built": "2027-01-01T07:05:35.902632+00:00",
+ "built": "2027-01-01T17:31:24.742437+00:00",
  "items": [
+  {
+   "key": "url:https://businessvoice.gr/news/1011670/stoub-i-rosia-paramenei-i-megalyteri-apeili-gia-ti-finlandia",
+   "title": "Στουμπ: Η Ρωσία παραμένει η μεγαλύτερη απειλή για τη Φινλανδία",
+   "link": "https://businessvoice.gr/news/1011670/stoub-i-rosia-paramenei-i-megalyteri-apeili-gia-ti-finlandia/",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "EMEA.gr",
+   "source_url": "https://www.emea.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Στο σημερινό πρωτοχρονιάτικο μήνυμά του, ο Αλεξάντερ Στουμπ εκτίμησε ότι ο πόλεμος στην Ουκρανία δεν θα τερματιστεί σύντομα. Παράλληλα, παρουσίασε την τεχνητή νοημοσύνη ως ευκαιρία για την οικονομία, αλλά και ζήτημα εθνικής ασφάλειας, ανταγωνιστικότητας και κοινωνικής συνοχής για τη Φινλανδία.",
+   "first_seen": "2027-01-01T16:28:22+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/vodafone-me-ayxiseis-xekinaei-to-2027",
+   "title": "Vodafone: Με αυξήσεις ξεκινάει το 2027",
+   "link": "https://techmaniacs.gr/vodafone-me-ayxiseis-xekinaei-to-2027/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Ως χρονιά αυξήσεων θα μπορούσε να χαρακτηριστεί το 2027, αν κρίνουμε από τις ανακοινώσεις τόσο της Vodafone όσο και της ίδιας της Nova. Συγκεκριμένα, όπως έχουμε δει, η Nova από το 2027 πραγματοποιεί αυξήσεις σε κινητή και καρτοκινητή τηλεφωνία και αυξάνει τις ελάχιστες κάρτες ανανέωσης χρόνου ομιλίας. Οι αυξήσεις της Vodafone το 2027 Αντίστοιχες αυξήσεις […] The post Vodafone: Με αυξήσεις ξεκινάει το 2027 appeared first on Techmaniacs .",
+   "first_seen": "2027-01-01T13:28:53+00:00"
+  },
+  {
+   "key": "url:https://techmaniacs.gr/galaxy-s27-ultra-kai-s27-pro-aytos-einai-o-neos-schediasmos-tis-samsung",
+   "title": "Galaxy S27 Ultra και S27 Pro: Αυτός είναι ο νέος σχεδιασμός της Samsung",
+   "link": "https://techmaniacs.gr/galaxy-s27-ultra-kai-s27-pro-aytos-einai-o-neos-schediasmos-tis-samsung/",
+   "kind": "news",
+   "category": "Tech media",
+   "source": "Techmaniacs",
+   "source_url": "https://techmaniacs.gr/feed/",
+   "starts": null,
+   "location": "",
+   "summary": "Τα Galaxy S27 Ultra και Galaxy S27 Pro έκαναν την εμφάνισή τους σε νέα hands on παρουσίαση, μέσα από δύο dummies, αποκαλύπτοντας αρκετές σχεδιαστικές λεπτομέρειες των συσκευών. Οι αλλαγές στον σχεδιασμό κάνουν ό,τι ακριβώς έκανε και η Apple, αλλάζοντας απλά το σχήμα της νησίδας των καμερών (με το Ultra μάλιστα να φέρεται να χάνει τον […] The post Galaxy S27 Ultra και S27 Pro: Αυτός είναι ο νέος σχεδιασμός της Samsung appeared first on Techmaniacs .",
+   "first_seen": "2027-01-01T12:36:38+00:00"
+  },
+  {
+   "key": "url:https://businessdaily.gr/oikonomia/251729_kybernoasfaleia-o-neos-ypohreotikos-logariasmos-ton-epiheiriseon",
+   "title": "Από τις κυβερνοεπιθέσεις στη NIS2: Το νέο κόστος για τις επιχειρήσεις",
+   "link": "https://www.businessdaily.gr/oikonomia/251729_kybernoasfaleia-o-neos-ypohreotikos-logariasmos-ton-epiheiriseon",
+   "kind": "news",
+   "category": "Business & tech media",
+   "source": "Business Daily",
+   "source_url": "https://www.businessdaily.gr/rss.xml",
+   "starts": null,
+   "location": "",
+   "summary": "Η ομοβροντία κυβερνοεπιθέσεων και οι απαιτήσεις της NIS2 μετατρέπουν την κυβερνοασφάλεια σε σημαντικό κόστος για τις ελληνικές επιχειρήσεις το 2027...",
+   "first_seen": "2027-01-01T12:04:03+00:00"
+  },
   {
    "key": "url:https://meetup.com/the-ai-business-society/events/317811792",
    "title": "Build a Custom App for Your Business with AI, Live [ONLINE]",
@@ -29,19 +81,6 @@
    "first_seen": "2027-01-01T07:05:35.902632+00:00"
   },
   {
-   "key": "url:https://businessvoice.gr/epicheiriseis/1011412/xcel-energy-ependysi-8-dis-dolarion-data-center",
-   "title": "Xcel Energy: Ενεργειακή επένδυση 8 δισ. δολαρίων για data center",
-   "link": "https://businessvoice.gr/epicheiriseis/1011412/xcel-energy-ependysi-8-dis-dolarion-data-center/",
-   "kind": "news",
-   "category": "Business & tech media",
-   "source": "EMEA.gr",
-   "source_url": "https://www.emea.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η Xcel Energy σχεδιάζει πρόσθετες κεφαλαιουχικές επενδύσεις ύψους περίπου 8 δισ. δολαρίων για την κάλυψη των ενεργειακών αναγκών ενός data center, με τον πελάτη να αναλαμβάνει το πρόσθετο κόστος ηλεκτροδότησης και τις αιτήσεις για ρυθμιστική έγκριση να αναμένονται το 2027.",
-   "first_seen": "2026-12-31T20:12:47+00:00"
-  },
-  {
    "key": "url:https://techmaniacs.gr/galaxy-s27-unpacked-17-fevrouariou-2027",
    "title": "Galaxy S27 στις 17 Φεβρουαρίου: Επιβεβαιώνεται το αποκλειστικό του Techmaniacs",
    "link": "https://techmaniacs.gr/galaxy-s27-unpacked-17-fevrouariou-2027/",
@@ -53,19 +92,6 @@
    "location": "",
    "summary": "Η Samsung φαίνεται πως κλείδωσε την ημερομηνία παρουσίασης για τις επόμενες ναυαρχίδες της. Νεότερη διαρροή τοποθετεί το Galaxy Unpacked της σειράς Galaxy S27 την Τετάρτη 17 Φεβρουαρίου 2027, με τέσσερα μοντέλα στη σκηνή. Η ημερομηνία κουμπώνει ακριβώς πάνω στο αποκλειστικό ρεπορτάζ του Techmaniacs από τις 3 Δεκεμβρίου. Είχαμε γράψει πρώτοι τότε ότι η Samsung αφήνει […] The post Galaxy S27 στις 17 Φεβρουαρίου: Επιβεβαιώνεται το αποκλειστικό του Techmaniacs appeared first on Techmaniacs .",
    "first_seen": "2026-12-31T16:48:14+00:00"
-  },
-  {
-   "key": "url:https://techmaniacs.gr/vodafone-kathe-mina-ekptosi-5-eyro-epistrofi-sto-logariasmo-me-snappi",
-   "title": "Vodafone: Κάθε μήνα έκπτωση 5 ευρώ επιστροφή στο λογαριασμό με Snappi",
-   "link": "https://techmaniacs.gr/vodafone-kathe-mina-ekptosi-5-eyro-epistrofi-sto-logariasmo-me-snappi/",
-   "kind": "news",
-   "category": "Tech media",
-   "source": "Techmaniacs",
-   "source_url": "https://techmaniacs.gr/feed/",
-   "starts": null,
-   "location": "",
-   "summary": "Η Vodafone δίνει τη δυνατότητα στους συνδρομητές της να αποκτήσουν σταθερή μηνιαία επιστροφή 5 ευρώ για τον λογαριασμό της Vodafone, με την προϋπόθεση να εγγραφούν στη Snappi. Για να μπορέσουν να το κάνουν όμως, θα πρέπει να πληρώνουν με τη χρεωστική τους κάρτα Snappi Mastercard. Πώς λειτουργεί; Η διαδικασία είναι απλή. Ο χρήστης θα πρέπει […] The post Vodafone: Κάθε μήνα έκπτωση 5 ευρώ επιστροφή στο λογαριασμό με Snappi appeared first on Techmaniacs .",
-   "first_seen": "2026-12-31T12:10:45+00:00"
   },
   {
    "key": "url:https://fortunegreece.com/article/25i-ekthesi-iltm-cannes-ti-xerei-o-anthropos-gia-ta-taxidia-pou-den-xerei-i-texniti-noimosini",
